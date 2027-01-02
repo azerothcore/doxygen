@@ -602,7 +602,7 @@ Additional Inherited Members</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  168</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
+<div class="fragment"><div class="line"><span class="lineno">  172</span>: <a class="code hl_struct" href="../../db/dc8/structScriptedAI.html">ScriptedAI</a>(creature) { }</div>
 <div class="ttc" id="astructScriptedAI_html"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html">ScriptedAI</a></div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:203</div></div>
 </div><!-- fragment -->
 </div>
@@ -635,7 +635,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Called for reaction when initially engaged - this happens <em>after</em> JustEnteredCombat. </p>
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a15f691c9137273cd5c3d5ba6f0762300">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  186</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno">  190</span>{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -664,7 +664,7 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d5/d79/classCreatureAI.html#a1280f8bcf72254ad31c453b810615f87">CreatureAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  188</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno">  192</span>{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -692,31 +692,31 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="../../d0/ddd/classUnitAI.html#a43eb9ef68b977d98f6618d69a0d62115">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  171</span>        {</div>
-<div class="line"><span class="lineno">  172</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad9f2d48b20f62e17abf5c1892cebe296">SetUnitFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
-<div class="line"><span class="lineno">  173</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6548d4bfff73fad6df63a0bd0d806e2e">SetHealth</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac6fc3f50b72cb6f2fd8bb988d48a8dba">CountPctFromMaxHealth</a>(15));</div>
-<div class="line"><span class="lineno">  174</span>            <span class="keywordflow">switch</span> (<a class="code hl_function" href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a>(0, 1))</div>
-<div class="line"><span class="lineno">  175</span>            {</div>
-<div class="line"><span class="lineno">  176</span>                <span class="keywordflow">case</span> 0:</div>
-<div class="line"><span class="lineno">  177</span>                    <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a>);</div>
-<div class="line"><span class="lineno">  178</span>                    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  179</span> </div>
-<div class="line"><span class="lineno">  180</span>                <span class="keywordflow">case</span> 1:</div>
-<div class="line"><span class="lineno">  181</span>                    <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  175</span>        {</div>
+<div class="line"><span class="lineno">  176</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ad9f2d48b20f62e17abf5c1892cebe296">SetUnitFlag</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a>);</div>
+<div class="line"><span class="lineno">  177</span>            <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6548d4bfff73fad6df63a0bd0d806e2e">SetHealth</a>(<a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac6fc3f50b72cb6f2fd8bb988d48a8dba">CountPctFromMaxHealth</a>(15));</div>
+<div class="line"><span class="lineno">  178</span>            <span class="keywordflow">switch</span> (<a class="code hl_function" href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a>(0, 1))</div>
+<div class="line"><span class="lineno">  179</span>            {</div>
+<div class="line"><span class="lineno">  180</span>                <span class="keywordflow">case</span> 0:</div>
+<div class="line"><span class="lineno">  181</span>                    <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a>);</div>
 <div class="line"><span class="lineno">  182</span>                    <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  183</span>            }</div>
-<div class="line"><span class="lineno">  184</span>        }</div>
+<div class="line"><span class="lineno">  183</span> </div>
+<div class="line"><span class="lineno">  184</span>                <span class="keywordflow">case</span> 1:</div>
+<div class="line"><span class="lineno">  185</span>                    <a class="code hl_variable" href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">me</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">SetStandState</a>(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a>);</div>
+<div class="line"><span class="lineno">  186</span>                    <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  187</span>            }</div>
+<div class="line"><span class="lineno">  188</span>        }</div>
 <div class="ttc" id="aRandom_8cpp_html_ab17def34ccbbd868dc87a16bf35acdbd"><div class="ttname"><a href="../../d4/dde/Random_8cpp.html#ab17def34ccbbd868dc87a16bf35acdbd">urand</a></div><div class="ttdeci">uint32 urand(uint32 min, uint32 max)</div><div class="ttdef"><b>Definition</b> Random.cpp:44</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1a05e8449eb681731f65fe60937dfc7f8f">UNIT_STAND_STATE_SLEEP</a></div><div class="ttdeci">@ UNIT_STAND_STATE_SLEEP</div><div class="ttdef"><b>Definition</b> UnitDefines.h:38</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#a809d475cf0ffeaa1ddad86f73e24a7c1af96be269aa2444d2b7108eb4e531c9f1">UNIT_STAND_STATE_SIT</a></div><div class="ttdeci">@ UNIT_STAND_STATE_SIT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:36</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934a4126a52e61912b60b131ebf6c0ccf384">UNIT_FLAG_IN_COMBAT</a></div><div class="ttdeci">@ UNIT_FLAG_IN_COMBAT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:278</div></div>
-<div class="ttc" id="aclassUnit_html_a6548d4bfff73fad6df63a0bd0d806e2e"><div class="ttname"><a href="../../df/dd9/classUnit.html#a6548d4bfff73fad6df63a0bd0d806e2e">Unit::SetHealth</a></div><div class="ttdeci">void SetHealth(uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13094</div></div>
+<div class="ttc" id="aclassUnit_html_a6548d4bfff73fad6df63a0bd0d806e2e"><div class="ttname"><a href="../../df/dd9/classUnit.html#a6548d4bfff73fad6df63a0bd0d806e2e">Unit::SetHealth</a></div><div class="ttdeci">void SetHealth(uint32 val)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13102</div></div>
 <div class="ttc" id="aclassUnit_html_ac6fc3f50b72cb6f2fd8bb988d48a8dba"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac6fc3f50b72cb6f2fd8bb988d48a8dba">Unit::CountPctFromMaxHealth</a></div><div class="ttdeci">uint32 CountPctFromMaxHealth(int32 pct) const</div><div class="ttdef"><b>Definition</b> Unit.h:1187</div></div>
 <div class="ttc" id="aclassUnit_html_ad9f2d48b20f62e17abf5c1892cebe296"><div class="ttname"><a href="../../df/dd9/classUnit.html#ad9f2d48b20f62e17abf5c1892cebe296">Unit::SetUnitFlag</a></div><div class="ttdeci">void SetUnitFlag(UnitFlags flags)</div><div class="ttdoc">UnitFlags available in UnitDefines.h.</div><div class="ttdef"><b>Definition</b> Unit.h:785</div></div>
-<div class="ttc" id="aclassUnit_html_aeae261b4b6d3ccacc8819ca19b4ef0cc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">Unit::SetStandState</a></div><div class="ttdeci">void SetStandState(uint8 state)</div><div class="ttdef"><b>Definition</b> Unit.cpp:14015</div></div>
+<div class="ttc" id="aclassUnit_html_aeae261b4b6d3ccacc8819ca19b4ef0cc"><div class="ttname"><a href="../../df/dd9/classUnit.html#aeae261b4b6d3ccacc8819ca19b4ef0cc">Unit::SetStandState</a></div><div class="ttdeci">void SetStandState(uint8 state)</div><div class="ttdef"><b>Definition</b> Unit.cpp:14023</div></div>
 <div class="ttc" id="astructScriptedAI_html_a5da7193f0a8713b8fa5e7ff2f19ac3bb"><div class="ttname"><a href="../../db/dc8/structScriptedAI.html#a5da7193f0a8713b8fa5e7ff2f19ac3bb">ScriptedAI::me</a></div><div class="ttdeci">Creature * me</div><div class="ttdef"><b>Definition</b> ScriptedCreature.h:293</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01187">Unit::CountPctFromMaxHealth()</a>, <a class="el" href="../../#l00293">ScriptedAI::me</a>, <a class="el" href="../../#l13094">Unit::SetHealth()</a>, <a class="el" href="../../#l14015">Unit::SetStandState()</a>, <a class="el" href="../../#l00785">Unit::SetUnitFlag()</a>, <a class="el" href="../../#l00278">UNIT_FLAG_IN_COMBAT</a>, <a class="el" href="../../#l00036">UNIT_STAND_STATE_SIT</a>, <a class="el" href="../../#l00038">UNIT_STAND_STATE_SLEEP</a>, and <a class="el" href="../../#l00044">urand()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01187">Unit::CountPctFromMaxHealth()</a>, <a class="el" href="../../#l00293">ScriptedAI::me</a>, <a class="el" href="../../#l13102">Unit::SetHealth()</a>, <a class="el" href="../../#l14023">Unit::SetStandState()</a>, <a class="el" href="../../#l00785">Unit::SetUnitFlag()</a>, <a class="el" href="../../#l00278">UNIT_FLAG_IN_COMBAT</a>, <a class="el" href="../../#l00036">UNIT_STAND_STATE_SIT</a>, <a class="el" href="../../#l00038">UNIT_STAND_STATE_SLEEP</a>, and <a class="el" href="../../#l00044">urand()</a>.</p>
 
 </div>
 </div>
@@ -747,7 +747,7 @@ Additional Inherited Members</h2></td></tr>
 <p>Use to start attacking a target. Called just before <a class="el" href="../../d4/dda/structnpc__injured__draenei_1_1npc__injured__draeneiAI.html#adcc5750f0ab037a7ac38b9fa64b75a74" title="Called for reaction when initially engaged - this happens after JustEnteredCombat.">JustEngagedWith()</a> </p>
 
 <p>Implements <a class="el" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UnitAI</a>.</p>
-<div class="fragment"><div class="line"><span class="lineno">  190</span>{ }</div>
+<div class="fragment"><div class="line"><span class="lineno">  194</span>{ }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -760,7 +760,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d8/d6f/classnpc__injured__draenei.html">npc_injured_draenei</a></li><li class="navelem"><a class="el" href="../../d4/dda/structnpc__injured__draenei_1_1npc__injured__draeneiAI.html">npc_injured_draeneiAI</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:13 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:32 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

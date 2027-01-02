@@ -134,6 +134,8 @@ Protected Member Functions</h2></td></tr>
 <tr class="separator:a741ac2fb32b7de51c594d4cbb6a6417d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ace28a77bb1d70bb080cf7594a9971a81" id="r_ace28a77bb1d70bb080cf7594a9971a81"><td class="memItemLeft" align="right" valign="top">ExecuteLogTestPet *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dcc/classSpellExecuteLogTest.html#ace28a77bb1d70bb080cf7594a9971a81">AttachSummonedPet</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> entry)</td></tr>
 <tr class="separator:ace28a77bb1d70bb080cf7594a9971a81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acbe4b30e6da2b5f7d0ff895072a7a6c9" id="r_acbe4b30e6da2b5f7d0ff895072a7a6c9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/dcc/classSpellExecuteLogTest.html#acbe4b30e6da2b5f7d0ff895072a7a6c9">ExpectSingleCreateItemLog</a> (<a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> expectedSpell, <a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> expectedItem)</td></tr>
+<tr class="separator:acbe4b30e6da2b5f7d0ff895072a7a6c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_classIntegrationTestFixture"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classIntegrationTestFixture')"><img src="../../closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="../../d2/de4/classIntegrationTestFixture.html">IntegrationTestFixture</a></td></tr>
 <tr class="memitem:a8ae97cc2fe6cec6678fc68828bb78311 inherit pro_methods_classIntegrationTestFixture" id="r_a8ae97cc2fe6cec6678fc68828bb78311"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">SetUp</a> () override</td></tr>
 <tr class="separator:a8ae97cc2fe6cec6678fc68828bb78311 inherit pro_methods_classIntegrationTestFixture"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -203,26 +205,26 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  344</span>    {</div>
-<div class="line"><span class="lineno">  345</span>        <span class="keyword">auto</span>* lootTemplate = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
-<div class="line"><span class="lineno">  346</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemId : itemIds)</div>
-<div class="line"><span class="lineno">  347</span>        {</div>
-<div class="line"><span class="lineno">  348</span>            <span class="keyword">auto</span>* storeItem = <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(itemId, 0, 100.0f, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1);</div>
-<div class="line"><span class="lineno">  349</span>            lootTemplate-&gt;AddEntry(storeItem);</div>
-<div class="line"><span class="lineno">  350</span>        }</div>
-<div class="line"><span class="lineno">  351</span> </div>
-<div class="line"><span class="lineno">  352</span>        <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>[spellId] = lootTemplate;</div>
-<div class="line"><span class="lineno">  353</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">_addedSpellLoots</a>.push_back(spellId);</div>
-<div class="line"><span class="lineno">  354</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  356</span>    {</div>
+<div class="line"><span class="lineno">  357</span>        <span class="keyword">auto</span>* lootTemplate = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
+<div class="line"><span class="lineno">  358</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemId : itemIds)</div>
+<div class="line"><span class="lineno">  359</span>        {</div>
+<div class="line"><span class="lineno">  360</span>            <span class="keyword">auto</span>* storeItem = <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(itemId, 0, 100.0f, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1);</div>
+<div class="line"><span class="lineno">  361</span>            lootTemplate-&gt;AddEntry(storeItem);</div>
+<div class="line"><span class="lineno">  362</span>        }</div>
+<div class="line"><span class="lineno">  363</span> </div>
+<div class="line"><span class="lineno">  364</span>        <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>[spellId] = lootTemplate;</div>
+<div class="line"><span class="lineno">  365</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">_addedSpellLoots</a>.push_back(spellId);</div>
+<div class="line"><span class="lineno">  366</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aLootMgr_8cpp_html_a12b8cff5bc25ff6a80a044a72d037aaa"><div class="ttname"><a href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a></div><div class="ttdeci">LootStore LootTemplates_Spell(&quot;spell_loot_template&quot;, &quot;spell id (random item creating)&quot;, false)</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a></div><div class="ttdeci">@ LOOT_MODE_DEFAULT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:43</div></div>
-<div class="ttc" id="aclassLootStore_html_a58cf63357ad373aaf5866f5f2dcb23a8"><div class="ttname"><a href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">LootStore::m_LootTemplates</a></div><div class="ttdeci">LootTemplateMap m_LootTemplates</div><div class="ttdef"><b>Definition</b> LootMgr.h:250</div></div>
-<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:257</div></div>
-<div class="ttc" id="aclassSpellExecuteLogTest_html_a07144308232d129572f79898f96f0435"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">SpellExecuteLogTest::_addedSpellLoots</a></div><div class="ttdeci">std::vector&lt; uint32 &gt; _addedSpellLoots</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:378</div></div>
-<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:135</div></div>
+<div class="ttc" id="aclassLootStore_html_abc7b12f985696b6fd9633f8dd1e6427b"><div class="ttname"><a href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">LootStore::_lootTemplates</a></div><div class="ttdeci">LootTemplateMap _lootTemplates</div><div class="ttdef"><b>Definition</b> LootStore.h:75</div></div>
+<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootStore.h:82</div></div>
+<div class="ttc" id="aclassSpellExecuteLogTest_html_a07144308232d129572f79898f96f0435"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">SpellExecuteLogTest::_addedSpellLoots</a></div><div class="ttdeci">std::vector&lt; uint32 &gt; _addedSpellLoots</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:412</div></div>
+<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:133</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00378">_addedSpellLoots</a>, <a class="el" href="../../#l00043">LOOT_MODE_DEFAULT</a>, <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>, and <a class="el" href="../../#l00250">LootStore::m_LootTemplates</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00412">_addedSpellLoots</a>, <a class="el" href="../../#l00075">LootStore::_lootTemplates</a>, <a class="el" href="../../#l00043">LOOT_MODE_DEFAULT</a>, and <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.</p>
 
 </div>
 </div>
@@ -249,38 +251,101 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  357</span>    {</div>
-<div class="line"><span class="lineno">  358</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a> = <span class="keyword">new</span> <a class="code hl_struct" href="../../d1/d61/structCreatureTemplate.html">CreatureTemplate</a>();</div>
-<div class="line"><span class="lineno">  359</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>-&gt;<a class="code hl_variable" href="../../d1/d61/structCreatureTemplate.html#a3f6f92f27a268bc4e3f4d349c633c9f8">Entry</a> = entry;</div>
-<div class="line"><span class="lineno">  360</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>-&gt;<a class="code hl_variable" href="../../d1/d61/structCreatureTemplate.html#a41b5b566ed4467063839cc328f31befe">type</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a5bc40f1116d89138cda8ebd1a04694dfa9795d23efa94fecad1bdddbea85e436f">CREATURE_TYPE_DEMON</a>;</div>
-<div class="line"><span class="lineno">  361</span> </div>
-<div class="line"><span class="lineno">  362</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a> = <span class="keyword">new</span> ExecuteLogTestPet(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>);</div>
-<div class="line"><span class="lineno">  363</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;ForceInitValues(9801, <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>);</div>
-<div class="line"><span class="lineno">  364</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;SetMap(<a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289">GetTestMap</a>());</div>
-<div class="line"><span class="lineno">  365</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;Relocate(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad5577c934d9e845b44759b67c534c3e8">GetPositionX</a>(), <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ae79fc664f6cd027f5d49f6c7df8e4c9e">GetPositionY</a>(), <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a4e813a59345a6275e8b87b96be03e60b">GetPositionZ</a>(), 0.0f);</div>
-<div class="line"><span class="lineno">  366</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289">GetTestMap</a>()-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a1bef904cde2aa309f70873821f164630">GetObjectsStore</a>().<a class="code hl_function" href="../../d9/d63/classTypeUnorderedMapContainer.html#ad61d9aa314133d8eba934fe56cff48e0">Insert</a>&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;GetGUID(), <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>);</div>
-<div class="line"><span class="lineno">  367</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a6d311e9c851be9c80455de68e3fe65d9">AddToWorld</a>();</div>
-<div class="line"><span class="lineno">  368</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a04761e1ca5da7ae844483fabda56d432">SetMinion</a>(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  369</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>;</div>
-<div class="line"><span class="lineno">  370</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  369</span>    {</div>
+<div class="line"><span class="lineno">  370</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a> = <span class="keyword">new</span> <a class="code hl_struct" href="../../d1/d61/structCreatureTemplate.html">CreatureTemplate</a>();</div>
+<div class="line"><span class="lineno">  371</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>-&gt;<a class="code hl_variable" href="../../d1/d61/structCreatureTemplate.html#a3f6f92f27a268bc4e3f4d349c633c9f8">Entry</a> = entry;</div>
+<div class="line"><span class="lineno">  372</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>-&gt;<a class="code hl_variable" href="../../d1/d61/structCreatureTemplate.html#a41b5b566ed4467063839cc328f31befe">type</a> = <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a5bc40f1116d89138cda8ebd1a04694dfa9795d23efa94fecad1bdddbea85e436f">CREATURE_TYPE_DEMON</a>;</div>
+<div class="line"><span class="lineno">  373</span> </div>
+<div class="line"><span class="lineno">  374</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a> = <span class="keyword">new</span> ExecuteLogTestPet(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>);</div>
+<div class="line"><span class="lineno">  375</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;ForceInitValues(9801, <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>);</div>
+<div class="line"><span class="lineno">  376</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;SetMap(<a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289">GetTestMap</a>());</div>
+<div class="line"><span class="lineno">  377</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;Relocate(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ad5577c934d9e845b44759b67c534c3e8">GetPositionX</a>(), <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#ae79fc664f6cd027f5d49f6c7df8e4c9e">GetPositionY</a>(), <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../d0/df4/structPosition.html#a4e813a59345a6275e8b87b96be03e60b">GetPositionZ</a>(), 0.0f);</div>
+<div class="line"><span class="lineno">  378</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289">GetTestMap</a>()-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a1bef904cde2aa309f70873821f164630">GetObjectsStore</a>().<a class="code hl_function" href="../../d9/d63/classTypeUnorderedMapContainer.html#ad61d9aa314133d8eba934fe56cff48e0">Insert</a>&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;GetGUID(), <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>);</div>
+<div class="line"><span class="lineno">  379</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a6d311e9c851be9c80455de68e3fe65d9">AddToWorld</a>();</div>
+<div class="line"><span class="lineno">  380</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a04761e1ca5da7ae844483fabda56d432">SetMinion</a>(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  381</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>;</div>
+<div class="line"><span class="lineno">  382</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a5bc40f1116d89138cda8ebd1a04694dfa9795d23efa94fecad1bdddbea85e436f"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a5bc40f1116d89138cda8ebd1a04694dfa9795d23efa94fecad1bdddbea85e436f">CREATURE_TYPE_DEMON</a></div><div class="ttdeci">@ CREATURE_TYPE_DEMON</div><div class="ttdef"><b>Definition</b> SharedDefines.h:2625</div></div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
-<div class="ttc" id="aclassCreature_html_a6d311e9c851be9c80455de68e3fe65d9"><div class="ttname"><a href="../../db/dd5/classCreature.html#a6d311e9c851be9c80455de68e3fe65d9">Creature::AddToWorld</a></div><div class="ttdeci">void AddToWorld() override</div><div class="ttdef"><b>Definition</b> Creature.cpp:309</div></div>
+<div class="ttc" id="aclassCreature_html_a6d311e9c851be9c80455de68e3fe65d9"><div class="ttname"><a href="../../db/dd5/classCreature.html#a6d311e9c851be9c80455de68e3fe65d9">Creature::AddToWorld</a></div><div class="ttdeci">void AddToWorld() override</div><div class="ttdef"><b>Definition</b> Creature.cpp:306</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_ae4ec7240a978801c7b0e680bd8072289"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289">IntegrationTestFixture::GetTestMap</a></div><div class="ttdeci">TestMap * GetTestMap()</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:55</div></div>
-<div class="ttc" id="aclassMap_html_a1bef904cde2aa309f70873821f164630"><div class="ttname"><a href="../../d7/db0/classMap.html#a1bef904cde2aa309f70873821f164630">Map::GetObjectsStore</a></div><div class="ttdeci">MapStoredObjectTypesContainer &amp; GetObjectsStore()</div><div class="ttdef"><b>Definition</b> Map.h:387</div></div>
-<div class="ttc" id="aclassSpellExecuteLogTest_html_a09efefd72165458734df966f5418b5af"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">SpellExecuteLogTest::_testPet</a></div><div class="ttdeci">ExecuteLogTestPet * _testPet</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:380</div></div>
-<div class="ttc" id="aclassSpellExecuteLogTest_html_a37b55156c23c27667e57007d3430e149"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">SpellExecuteLogTest::_petTemplate</a></div><div class="ttdeci">CreatureTemplate * _petTemplate</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:379</div></div>
-<div class="ttc" id="aclassSpellExecuteLogTest_html_ae5017448110f4e295353ce7735574e48"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">SpellExecuteLogTest::Caster</a></div><div class="ttdeci">TestPlayer * Caster</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:372</div></div>
+<div class="ttc" id="aclassMap_html_a1bef904cde2aa309f70873821f164630"><div class="ttname"><a href="../../d7/db0/classMap.html#a1bef904cde2aa309f70873821f164630">Map::GetObjectsStore</a></div><div class="ttdeci">MapStoredObjectTypesContainer &amp; GetObjectsStore()</div><div class="ttdef"><b>Definition</b> Map.h:392</div></div>
+<div class="ttc" id="aclassSpellExecuteLogTest_html_a09efefd72165458734df966f5418b5af"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">SpellExecuteLogTest::_testPet</a></div><div class="ttdeci">ExecuteLogTestPet * _testPet</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:414</div></div>
+<div class="ttc" id="aclassSpellExecuteLogTest_html_a37b55156c23c27667e57007d3430e149"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">SpellExecuteLogTest::_petTemplate</a></div><div class="ttdeci">CreatureTemplate * _petTemplate</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:413</div></div>
+<div class="ttc" id="aclassSpellExecuteLogTest_html_ae5017448110f4e295353ce7735574e48"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">SpellExecuteLogTest::Caster</a></div><div class="ttdeci">TestPlayer * Caster</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:406</div></div>
 <div class="ttc" id="aclassTypeUnorderedMapContainer_html_ad61d9aa314133d8eba934fe56cff48e0"><div class="ttname"><a href="../../d9/d63/classTypeUnorderedMapContainer.html#ad61d9aa314133d8eba934fe56cff48e0">TypeUnorderedMapContainer::Insert</a></div><div class="ttdeci">bool Insert(KEY_TYPE const &amp;handle, SPECIFIC_TYPE *obj)</div><div class="ttdef"><b>Definition</b> TypeContainer.h:177</div></div>
-<div class="ttc" id="aclassUnit_html_a04761e1ca5da7ae844483fabda56d432"><div class="ttname"><a href="../../df/dd9/classUnit.html#a04761e1ca5da7ae844483fabda56d432">Unit::SetMinion</a></div><div class="ttdeci">void SetMinion(Minion *minion, bool apply)</div><div class="ttdef"><b>Definition</b> Unit.cpp:8564</div></div>
-<div class="ttc" id="astructCreatureTemplate_html"><div class="ttname"><a href="../../d1/d61/structCreatureTemplate.html">CreatureTemplate</a></div><div class="ttdef"><b>Definition</b> CreatureData.h:187</div></div>
-<div class="ttc" id="astructCreatureTemplate_html_a3f6f92f27a268bc4e3f4d349c633c9f8"><div class="ttname"><a href="../../d1/d61/structCreatureTemplate.html#a3f6f92f27a268bc4e3f4d349c633c9f8">CreatureTemplate::Entry</a></div><div class="ttdeci">uint32 Entry</div><div class="ttdef"><b>Definition</b> CreatureData.h:188</div></div>
-<div class="ttc" id="astructCreatureTemplate_html_a41b5b566ed4467063839cc328f31befe"><div class="ttname"><a href="../../d1/d61/structCreatureTemplate.html#a41b5b566ed4467063839cc328f31befe">CreatureTemplate::type</a></div><div class="ttdeci">uint32 type</div><div class="ttdef"><b>Definition</b> CreatureData.h:218</div></div>
-<div class="ttc" id="astructPosition_html_a4e813a59345a6275e8b87b96be03e60b"><div class="ttname"><a href="../../d0/df4/structPosition.html#a4e813a59345a6275e8b87b96be03e60b">Position::GetPositionZ</a></div><div class="ttdeci">float GetPositionZ() const</div><div class="ttdef"><b>Definition</b> Position.h:123</div></div>
-<div class="ttc" id="astructPosition_html_ad5577c934d9e845b44759b67c534c3e8"><div class="ttname"><a href="../../d0/df4/structPosition.html#ad5577c934d9e845b44759b67c534c3e8">Position::GetPositionX</a></div><div class="ttdeci">float GetPositionX() const</div><div class="ttdef"><b>Definition</b> Position.h:121</div></div>
-<div class="ttc" id="astructPosition_html_ae79fc664f6cd027f5d49f6c7df8e4c9e"><div class="ttname"><a href="../../d0/df4/structPosition.html#ae79fc664f6cd027f5d49f6c7df8e4c9e">Position::GetPositionY</a></div><div class="ttdeci">float GetPositionY() const</div><div class="ttdef"><b>Definition</b> Position.h:122</div></div>
+<div class="ttc" id="aclassUnit_html_a04761e1ca5da7ae844483fabda56d432"><div class="ttname"><a href="../../df/dd9/classUnit.html#a04761e1ca5da7ae844483fabda56d432">Unit::SetMinion</a></div><div class="ttdeci">void SetMinion(Minion *minion, bool apply)</div><div class="ttdef"><b>Definition</b> Unit.cpp:8570</div></div>
+<div class="ttc" id="astructCreatureTemplate_html"><div class="ttname"><a href="../../d1/d61/structCreatureTemplate.html">CreatureTemplate</a></div><div class="ttdef"><b>Definition</b> CreatureData.h:193</div></div>
+<div class="ttc" id="astructCreatureTemplate_html_a3f6f92f27a268bc4e3f4d349c633c9f8"><div class="ttname"><a href="../../d1/d61/structCreatureTemplate.html#a3f6f92f27a268bc4e3f4d349c633c9f8">CreatureTemplate::Entry</a></div><div class="ttdeci">uint32 Entry</div><div class="ttdef"><b>Definition</b> CreatureData.h:194</div></div>
+<div class="ttc" id="astructCreatureTemplate_html_a41b5b566ed4467063839cc328f31befe"><div class="ttname"><a href="../../d1/d61/structCreatureTemplate.html#a41b5b566ed4467063839cc328f31befe">CreatureTemplate::type</a></div><div class="ttdeci">uint32 type</div><div class="ttdef"><b>Definition</b> CreatureData.h:224</div></div>
+<div class="ttc" id="astructPosition_html_a4e813a59345a6275e8b87b96be03e60b"><div class="ttname"><a href="../../d0/df4/structPosition.html#a4e813a59345a6275e8b87b96be03e60b">Position::GetPositionZ</a></div><div class="ttdeci">float GetPositionZ() const</div><div class="ttdef"><b>Definition</b> Position.h:124</div></div>
+<div class="ttc" id="astructPosition_html_ad5577c934d9e845b44759b67c534c3e8"><div class="ttname"><a href="../../d0/df4/structPosition.html#ad5577c934d9e845b44759b67c534c3e8">Position::GetPositionX</a></div><div class="ttdeci">float GetPositionX() const</div><div class="ttdef"><b>Definition</b> Position.h:122</div></div>
+<div class="ttc" id="astructPosition_html_ae79fc664f6cd027f5d49f6c7df8e4c9e"><div class="ttname"><a href="../../d0/df4/structPosition.html#ae79fc664f6cd027f5d49f6c7df8e4c9e">Position::GetPositionY</a></div><div class="ttdeci">float GetPositionY() const</div><div class="ttdef"><b>Definition</b> Position.h:123</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00379">_petTemplate</a>, <a class="el" href="../../#l00380">_testPet</a>, <a class="el" href="../../#l00309">Creature::AddToWorld()</a>, <a class="el" href="../../#l00372">Caster</a>, <a class="el" href="../../#l02625">CREATURE_TYPE_DEMON</a>, <a class="el" href="../../#l00188">CreatureTemplate::Entry</a>, <a class="el" href="../../#l00387">Map::GetObjectsStore()</a>, <a class="el" href="../../#l00121">Position::GetPositionX()</a>, <a class="el" href="../../#l00122">Position::GetPositionY()</a>, <a class="el" href="../../#l00123">Position::GetPositionZ()</a>, <a class="el" href="../../#l00055">IntegrationTestFixture::GetTestMap()</a>, <a class="el" href="../../#l00177">TypeUnorderedMapContainer&lt; OBJECT_TYPES, KEY_TYPE &gt;::Insert()</a>, <a class="el" href="../../#l08564">Unit::SetMinion()</a>, and <a class="el" href="../../#l00218">CreatureTemplate::type</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00413">_petTemplate</a>, <a class="el" href="../../#l00414">_testPet</a>, <a class="el" href="../../#l00306">Creature::AddToWorld()</a>, <a class="el" href="../../#l00406">Caster</a>, <a class="el" href="../../#l02625">CREATURE_TYPE_DEMON</a>, <a class="el" href="../../#l00194">CreatureTemplate::Entry</a>, <a class="el" href="../../#l00392">Map::GetObjectsStore()</a>, <a class="el" href="../../#l00122">Position::GetPositionX()</a>, <a class="el" href="../../#l00123">Position::GetPositionY()</a>, <a class="el" href="../../#l00124">Position::GetPositionZ()</a>, <a class="el" href="../../#l00055">IntegrationTestFixture::GetTestMap()</a>, <a class="el" href="../../#l00177">TypeUnorderedMapContainer&lt; OBJECT_TYPES, KEY_TYPE &gt;::Insert()</a>, <a class="el" href="../../#l08570">Unit::SetMinion()</a>, and <a class="el" href="../../#l00224">CreatureTemplate::type</a>.</p>
+
+</div>
+</div>
+<a id="acbe4b30e6da2b5f7d0ff895072a7a6c9" name="acbe4b30e6da2b5f7d0ff895072a7a6c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbe4b30e6da2b5f7d0ff895072a7a6c9">&#9670;&#160;</a></span>ExpectSingleCreateItemLog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SpellExecuteLogTest::ExpectSingleCreateItemLog </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>expectedSpell</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&#160;</td>
+          <td class="paramname"><em>expectedItem</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  385</span>    {</div>
+<div class="line"><span class="lineno">  386</span>        std::vector&lt;WorldPacket&gt; packets = ExecuteLogPacketCapture::Get(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5ad793f4246ce905e7c0e7461c1f8a6a">SMSG_SPELLLOGEXECUTE</a>);</div>
+<div class="line"><span class="lineno">  387</span>        ASSERT_EQ(packets.size(), 1u);</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>        <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> casterGuid;</div>
+<div class="line"><span class="lineno">  390</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> spellId = 0;</div>
+<div class="line"><span class="lineno">  391</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> effectCount = 0;</div>
+<div class="line"><span class="lineno">  392</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> effect = 0;</div>
+<div class="line"><span class="lineno">  393</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> targetCount = 0;</div>
+<div class="line"><span class="lineno">  394</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemId = 0;</div>
+<div class="line"><span class="lineno">  395</span>        packets[0] &gt;&gt; casterGuid.<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ReadAsPacked</a>() &gt;&gt; spellId &gt;&gt; effectCount &gt;&gt; effect &gt;&gt; targetCount &gt;&gt; itemId;</div>
+<div class="line"><span class="lineno">  396</span> </div>
+<div class="line"><span class="lineno">  397</span>        EXPECT_EQ(casterGuid, <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  398</span>        EXPECT_EQ(spellId, expectedSpell);</div>
+<div class="line"><span class="lineno">  399</span>        EXPECT_EQ(effectCount, 1u);</div>
+<div class="line"><span class="lineno">  400</span>        EXPECT_EQ(effect, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97af5abf258b008fbff818ad32ac7a95fbb">SPELL_EFFECT_CREATE_ITEM</a>));</div>
+<div class="line"><span class="lineno">  401</span>        EXPECT_EQ(targetCount, 1u);</div>
+<div class="line"><span class="lineno">  402</span>        EXPECT_EQ(itemId, expectedItem);</div>
+<div class="line"><span class="lineno">  403</span>        EXPECT_EQ(packets[0].rpos(), packets[0].size());</div>
+<div class="line"><span class="lineno">  404</span>    }</div>
+<div class="ttc" id="aSharedDefines_8h_html_a292c893150c454dd75628b719db1fe97af5abf258b008fbff818ad32ac7a95fbb"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a292c893150c454dd75628b719db1fe97af5abf258b008fbff818ad32ac7a95fbb">SPELL_EFFECT_CREATE_ITEM</a></div><div class="ttdeci">@ SPELL_EFFECT_CREATE_ITEM</div><div class="ttdef"><b>Definition</b> SharedDefines.h:790</div></div>
+<div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
+<div class="ttc" id="aclassObjectGuid_html_af2b5cd8ff82b26233adb50a1d8b6cbd9"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#af2b5cd8ff82b26233adb50a1d8b6cbd9">ObjectGuid::ReadAsPacked</a></div><div class="ttdeci">PackedGuidReader ReadAsPacked()</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:141</div></div>
+<div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba5ad793f4246ce905e7c0e7461c1f8a6a"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba5ad793f4246ce905e7c0e7461c1f8a6a">SMSG_SPELLLOGEXECUTE</a></div><div class="ttdeci">@ SMSG_SPELLLOGEXECUTE</div><div class="ttdef"><b>Definition</b> Opcodes.h:618</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00406">Caster</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00141">ObjectGuid::ReadAsPacked()</a>, <a class="el" href="../../#l00618">SMSG_SPELLLOGEXECUTE</a>, and <a class="el" href="../../#l00790">SPELL_EFFECT_CREATE_ITEM</a>.</p>
 
 </div>
 </div>
@@ -306,71 +371,71 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  255</span>    {</div>
-<div class="line"><span class="lineno">  256</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a>();</div>
-<div class="line"><span class="lineno">  257</span>        ExecuteLogPacketCapture::EnsureRegistered();</div>
-<div class="line"><span class="lineno">  258</span>        ExecuteLogPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  259</span> </div>
-<div class="line"><span class="lineno">  260</span>        <span class="keyword">auto</span>* templates = <span class="keyword">const_cast&lt;</span>std::vector&lt;ItemTemplate*&gt;*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetItemTemplateStoreFast());</div>
-<div class="line"><span class="lineno">  261</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">_oldTemplateSize</a> = templates-&gt;size();</div>
-<div class="line"><span class="lineno">  262</span> </div>
-<div class="line"><span class="lineno">  263</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxItemId = 0;</div>
-<div class="line"><span class="lineno">  264</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemId : TEST_ITEM_IDS)</div>
-<div class="line"><span class="lineno">  265</span>            if (itemId &gt; maxItemId)</div>
-<div class="line"><span class="lineno">  266</span>                maxItemId = itemId;</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>        <span class="keywordflow">if</span> (templates-&gt;size() &lt;= maxItemId)</div>
-<div class="line"><span class="lineno">  269</span>            templates-&gt;resize(maxItemId + 1, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  270</span> </div>
-<div class="line"><span class="lineno">  271</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; TEST_ITEM_IDS.size(); ++i)</div>
-<div class="line"><span class="lineno">  272</span>        {</div>
-<div class="line"><span class="lineno">  273</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a6133d68ded8037bda9a62fcf36cd3cde">_savedTemplates</a>[i] = (*templates)[TEST_ITEM_IDS[i]];</div>
-<div class="line"><span class="lineno">  274</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aeb0bc8655919580a64fba80e22f621f8">_itemTemplates</a>[i] = MakeItemTemplate(TEST_ITEM_IDS[i]);</div>
-<div class="line"><span class="lineno">  275</span>            (*templates)[TEST_ITEM_IDS[i]] = &amp;<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aeb0bc8655919580a64fba80e22f621f8">_itemTemplates</a>[i];</div>
-<div class="line"><span class="lineno">  276</span>        }</div>
-<div class="line"><span class="lineno">  277</span> </div>
-<div class="line"><span class="lineno">  278</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ad0b42bda41ffb2268e8508a210352eb9">sCreatureModelDataStore</a>.LookupEntry(TEST_DISPLAY_ID))</div>
-<div class="line"><span class="lineno">  279</span>        {</div>
-<div class="line"><span class="lineno">  280</span>            <span class="keyword">auto</span>* model = <span class="keyword">new</span> <a class="code hl_struct" href="../../d2/d03/structCreatureModelDataEntry.html">CreatureModelDataEntry</a>{};</div>
-<div class="line"><span class="lineno">  281</span>            model-&gt;<a class="code hl_variable" href="../../d2/d03/structCreatureModelDataEntry.html#aa19fec147703c7542be260c8ec5a0446">Id</a> = TEST_DISPLAY_ID;</div>
-<div class="line"><span class="lineno">  282</span>            model-&gt;Scale = 1.0f;</div>
-<div class="line"><span class="lineno">  283</span>            model-&gt;CollisionWidth = 1.0f;</div>
-<div class="line"><span class="lineno">  284</span>            model-&gt;CollisionHeight = 2.0f;</div>
-<div class="line"><span class="lineno">  285</span>            <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ad0b42bda41ffb2268e8508a210352eb9">sCreatureModelDataStore</a>.SetEntry(TEST_DISPLAY_ID, model);</div>
-<div class="line"><span class="lineno">  286</span>        }</div>
-<div class="line"><span class="lineno">  287</span> </div>
-<div class="line"><span class="lineno">  288</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a5bc78bd7e237f74c7558459e7783aaec">sCreatureDisplayInfoStore</a>.LookupEntry(TEST_DISPLAY_ID))</div>
-<div class="line"><span class="lineno">  289</span>        {</div>
-<div class="line"><span class="lineno">  290</span>            <span class="keyword">auto</span>* display = <span class="keyword">new</span> <a class="code hl_struct" href="../../d5/dd6/structCreatureDisplayInfoEntry.html">CreatureDisplayInfoEntry</a>{};</div>
-<div class="line"><span class="lineno">  291</span>            display-&gt;<a class="code hl_variable" href="../../d5/dd6/structCreatureDisplayInfoEntry.html#adc5aee11b1e27752576b0b98156d3b3c">Displayid</a> = TEST_DISPLAY_ID;</div>
-<div class="line"><span class="lineno">  292</span>            display-&gt;ModelId = TEST_DISPLAY_ID;</div>
-<div class="line"><span class="lineno">  293</span>            display-&gt;scale = 1.0f;</div>
-<div class="line"><span class="lineno">  294</span>            <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a5bc78bd7e237f74c7558459e7783aaec">sCreatureDisplayInfoStore</a>.SetEntry(TEST_DISPLAY_ID, display);</div>
-<div class="line"><span class="lineno">  295</span>        }</div>
-<div class="line"><span class="lineno">  296</span> </div>
-<div class="line"><span class="lineno">  297</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a> = <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a6419bf25da27ee490712daa877adbd72">CreateTestPlayer</a>(1, <span class="stringliteral">&quot;Crafter&quot;</span>);</div>
-<div class="line"><span class="lineno">  298</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">SetLevel</a>(80);</div>
-<div class="line"><span class="lineno">  299</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6bf7e5f4ddae81b02bae97d126fc459f">SetNativeDisplayId</a>(TEST_DISPLAY_ID);</div>
-<div class="line"><span class="lineno">  300</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(TEST_DISPLAY_ID);</div>
-<div class="line"><span class="lineno">  301</span>        ExecuteLogPacketCapture::Capturing = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  302</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  267</span>    {</div>
+<div class="line"><span class="lineno">  268</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a>();</div>
+<div class="line"><span class="lineno">  269</span>        ExecuteLogPacketCapture::EnsureRegistered();</div>
+<div class="line"><span class="lineno">  270</span>        ExecuteLogPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  271</span> </div>
+<div class="line"><span class="lineno">  272</span>        <span class="keyword">auto</span>* templates = <span class="keyword">const_cast&lt;</span>std::vector&lt;ItemTemplate*&gt;*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetItemTemplateStoreFast());</div>
+<div class="line"><span class="lineno">  273</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">_oldTemplateSize</a> = templates-&gt;size();</div>
+<div class="line"><span class="lineno">  274</span> </div>
+<div class="line"><span class="lineno">  275</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> maxItemId = 0;</div>
+<div class="line"><span class="lineno">  276</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> itemId : TEST_ITEM_IDS)</div>
+<div class="line"><span class="lineno">  277</span>            if (itemId &gt; maxItemId)</div>
+<div class="line"><span class="lineno">  278</span>                maxItemId = itemId;</div>
+<div class="line"><span class="lineno">  279</span> </div>
+<div class="line"><span class="lineno">  280</span>        <span class="keywordflow">if</span> (templates-&gt;size() &lt;= maxItemId)</div>
+<div class="line"><span class="lineno">  281</span>            templates-&gt;resize(maxItemId + 1, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  282</span> </div>
+<div class="line"><span class="lineno">  283</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; TEST_ITEM_IDS.size(); ++i)</div>
+<div class="line"><span class="lineno">  284</span>        {</div>
+<div class="line"><span class="lineno">  285</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a6133d68ded8037bda9a62fcf36cd3cde">_savedTemplates</a>[i] = (*templates)[TEST_ITEM_IDS[i]];</div>
+<div class="line"><span class="lineno">  286</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aeb0bc8655919580a64fba80e22f621f8">_itemTemplates</a>[i] = MakeItemTemplate(TEST_ITEM_IDS[i]);</div>
+<div class="line"><span class="lineno">  287</span>            (*templates)[TEST_ITEM_IDS[i]] = &amp;<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aeb0bc8655919580a64fba80e22f621f8">_itemTemplates</a>[i];</div>
+<div class="line"><span class="lineno">  288</span>        }</div>
+<div class="line"><span class="lineno">  289</span> </div>
+<div class="line"><span class="lineno">  290</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ad0b42bda41ffb2268e8508a210352eb9">sCreatureModelDataStore</a>.LookupEntry(TEST_DISPLAY_ID))</div>
+<div class="line"><span class="lineno">  291</span>        {</div>
+<div class="line"><span class="lineno">  292</span>            <span class="keyword">auto</span>* model = <span class="keyword">new</span> <a class="code hl_struct" href="../../d2/d03/structCreatureModelDataEntry.html">CreatureModelDataEntry</a>{};</div>
+<div class="line"><span class="lineno">  293</span>            model-&gt;<a class="code hl_variable" href="../../d2/d03/structCreatureModelDataEntry.html#aa19fec147703c7542be260c8ec5a0446">Id</a> = TEST_DISPLAY_ID;</div>
+<div class="line"><span class="lineno">  294</span>            model-&gt;Scale = 1.0f;</div>
+<div class="line"><span class="lineno">  295</span>            model-&gt;CollisionWidth = 1.0f;</div>
+<div class="line"><span class="lineno">  296</span>            model-&gt;CollisionHeight = 2.0f;</div>
+<div class="line"><span class="lineno">  297</span>            <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ad0b42bda41ffb2268e8508a210352eb9">sCreatureModelDataStore</a>.SetEntry(TEST_DISPLAY_ID, model);</div>
+<div class="line"><span class="lineno">  298</span>        }</div>
+<div class="line"><span class="lineno">  299</span> </div>
+<div class="line"><span class="lineno">  300</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a5bc78bd7e237f74c7558459e7783aaec">sCreatureDisplayInfoStore</a>.LookupEntry(TEST_DISPLAY_ID))</div>
+<div class="line"><span class="lineno">  301</span>        {</div>
+<div class="line"><span class="lineno">  302</span>            <span class="keyword">auto</span>* display = <span class="keyword">new</span> <a class="code hl_struct" href="../../d5/dd6/structCreatureDisplayInfoEntry.html">CreatureDisplayInfoEntry</a>{};</div>
+<div class="line"><span class="lineno">  303</span>            display-&gt;<a class="code hl_variable" href="../../d5/dd6/structCreatureDisplayInfoEntry.html#adc5aee11b1e27752576b0b98156d3b3c">Displayid</a> = TEST_DISPLAY_ID;</div>
+<div class="line"><span class="lineno">  304</span>            display-&gt;ModelId = TEST_DISPLAY_ID;</div>
+<div class="line"><span class="lineno">  305</span>            display-&gt;scale = 1.0f;</div>
+<div class="line"><span class="lineno">  306</span>            <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#a5bc78bd7e237f74c7558459e7783aaec">sCreatureDisplayInfoStore</a>.SetEntry(TEST_DISPLAY_ID, display);</div>
+<div class="line"><span class="lineno">  307</span>        }</div>
+<div class="line"><span class="lineno">  308</span> </div>
+<div class="line"><span class="lineno">  309</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a> = <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a6419bf25da27ee490712daa877adbd72">CreateTestPlayer</a>(1, <span class="stringliteral">&quot;Crafter&quot;</span>);</div>
+<div class="line"><span class="lineno">  310</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">SetLevel</a>(80);</div>
+<div class="line"><span class="lineno">  311</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6bf7e5f4ddae81b02bae97d126fc459f">SetNativeDisplayId</a>(TEST_DISPLAY_ID);</div>
+<div class="line"><span class="lineno">  312</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">SetDisplayId</a>(TEST_DISPLAY_ID);</div>
+<div class="line"><span class="lineno">  313</span>        ExecuteLogPacketCapture::Capturing = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  314</span>    }</div>
 <div class="ttc" id="aDBCStores_8cpp_html_a5bc78bd7e237f74c7558459e7783aaec"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#a5bc78bd7e237f74c7558459e7783aaec">sCreatureDisplayInfoStore</a></div><div class="ttdeci">DBCStorage&lt; CreatureDisplayInfoEntry &gt; sCreatureDisplayInfoStore(CreatureDisplayInfofmt)</div></div>
 <div class="ttc" id="aDBCStores_8cpp_html_ad0b42bda41ffb2268e8508a210352eb9"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#ad0b42bda41ffb2268e8508a210352eb9">sCreatureModelDataStore</a></div><div class="ttdeci">DBCStorage&lt; CreatureModelDataEntry &gt; sCreatureModelDataStore(CreatureModelDatafmt)</div></div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1835</div></div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1844</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_a6419bf25da27ee490712daa877adbd72"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#a6419bf25da27ee490712daa877adbd72">IntegrationTestFixture::CreateTestPlayer</a></div><div class="ttdeci">TestPlayer * CreateTestPlayer(ObjectGuid::LowType guidLow=1, std::string const &amp;name=&quot;TestPlayer&quot;, AccountTypes security=SEC_PLAYER)</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:93</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_a8ae97cc2fe6cec6678fc68828bb78311"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a></div><div class="ttdeci">void SetUp() override</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:37</div></div>
-<div class="ttc" id="aclassSpellExecuteLogTest_html_a6133d68ded8037bda9a62fcf36cd3cde"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a6133d68ded8037bda9a62fcf36cd3cde">SpellExecuteLogTest::_savedTemplates</a></div><div class="ttdeci">std::array&lt; ItemTemplate *, TEST_ITEM_IDS.size()&gt; _savedTemplates</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:377</div></div>
-<div class="ttc" id="aclassSpellExecuteLogTest_html_aa0da74516bad0dd52a76e3129e7ca406"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">SpellExecuteLogTest::_oldTemplateSize</a></div><div class="ttdeci">size_t _oldTemplateSize</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:375</div></div>
-<div class="ttc" id="aclassSpellExecuteLogTest_html_aeb0bc8655919580a64fba80e22f621f8"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#aeb0bc8655919580a64fba80e22f621f8">SpellExecuteLogTest::_itemTemplates</a></div><div class="ttdeci">std::array&lt; ItemTemplate, TEST_ITEM_IDS.size()&gt; _itemTemplates</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:376</div></div>
-<div class="ttc" id="aclassUnit_html_a53272c8e2c7356a9d42271d0889e7433"><div class="ttname"><a href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">Unit::SetDisplayId</a></div><div class="ttdeci">virtual void SetDisplayId(uint32 modelId, std::optional&lt; float &gt; displayScale={})</div><div class="ttdef"><b>Definition</b> Unit.cpp:14051</div></div>
-<div class="ttc" id="aclassUnit_html_a6bf7e5f4ddae81b02bae97d126fc459f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a6bf7e5f4ddae81b02bae97d126fc459f">Unit::SetNativeDisplayId</a></div><div class="ttdeci">void SetNativeDisplayId(uint32 displayId)</div><div class="ttdef"><b>Definition</b> Unit.h:2078</div></div>
-<div class="ttc" id="aclassUnit_html_a815ff6e664524d768b65cc0428ad4d1f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">Unit::SetLevel</a></div><div class="ttdeci">void SetLevel(uint8 lvl, bool showLevelChange=true)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13070</div></div>
+<div class="ttc" id="aclassSpellExecuteLogTest_html_a6133d68ded8037bda9a62fcf36cd3cde"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#a6133d68ded8037bda9a62fcf36cd3cde">SpellExecuteLogTest::_savedTemplates</a></div><div class="ttdeci">std::array&lt; ItemTemplate *, TEST_ITEM_IDS.size()&gt; _savedTemplates</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:411</div></div>
+<div class="ttc" id="aclassSpellExecuteLogTest_html_aa0da74516bad0dd52a76e3129e7ca406"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">SpellExecuteLogTest::_oldTemplateSize</a></div><div class="ttdeci">size_t _oldTemplateSize</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:409</div></div>
+<div class="ttc" id="aclassSpellExecuteLogTest_html_aeb0bc8655919580a64fba80e22f621f8"><div class="ttname"><a href="../../db/dcc/classSpellExecuteLogTest.html#aeb0bc8655919580a64fba80e22f621f8">SpellExecuteLogTest::_itemTemplates</a></div><div class="ttdeci">std::array&lt; ItemTemplate, TEST_ITEM_IDS.size()&gt; _itemTemplates</div><div class="ttdef"><b>Definition</b> SpellExecuteLogTest.cpp:410</div></div>
+<div class="ttc" id="aclassUnit_html_a53272c8e2c7356a9d42271d0889e7433"><div class="ttname"><a href="../../df/dd9/classUnit.html#a53272c8e2c7356a9d42271d0889e7433">Unit::SetDisplayId</a></div><div class="ttdeci">virtual void SetDisplayId(uint32 modelId, std::optional&lt; float &gt; displayScale={})</div><div class="ttdef"><b>Definition</b> Unit.cpp:14059</div></div>
+<div class="ttc" id="aclassUnit_html_a6bf7e5f4ddae81b02bae97d126fc459f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a6bf7e5f4ddae81b02bae97d126fc459f">Unit::SetNativeDisplayId</a></div><div class="ttdeci">void SetNativeDisplayId(uint32 displayId)</div><div class="ttdef"><b>Definition</b> Unit.h:2079</div></div>
+<div class="ttc" id="aclassUnit_html_a815ff6e664524d768b65cc0428ad4d1f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">Unit::SetLevel</a></div><div class="ttdeci">void SetLevel(uint8 lvl, bool showLevelChange=true)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13078</div></div>
 <div class="ttc" id="astructCreatureDisplayInfoEntry_html"><div class="ttname"><a href="../../d5/dd6/structCreatureDisplayInfoEntry.html">CreatureDisplayInfoEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:761</div></div>
 <div class="ttc" id="astructCreatureDisplayInfoEntry_html_adc5aee11b1e27752576b0b98156d3b3c"><div class="ttname"><a href="../../d5/dd6/structCreatureDisplayInfoEntry.html#adc5aee11b1e27752576b0b98156d3b3c">CreatureDisplayInfoEntry::Displayid</a></div><div class="ttdeci">uint32 Displayid</div><div class="ttdef"><b>Definition</b> DBCStructure.h:762</div></div>
 <div class="ttc" id="astructCreatureModelDataEntry_html"><div class="ttname"><a href="../../d2/d03/structCreatureModelDataEntry.html">CreatureModelDataEntry</a></div><div class="ttdef"><b>Definition</b> DBCStructure.h:815</div></div>
 <div class="ttc" id="astructCreatureModelDataEntry_html_aa19fec147703c7542be260c8ec5a0446"><div class="ttname"><a href="../../d2/d03/structCreatureModelDataEntry.html#aa19fec147703c7542be260c8ec5a0446">CreatureModelDataEntry::Id</a></div><div class="ttdeci">uint32 Id</div><div class="ttdef"><b>Definition</b> DBCStructure.h:816</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00376">_itemTemplates</a>, <a class="el" href="../../#l00375">_oldTemplateSize</a>, <a class="el" href="../../#l00377">_savedTemplates</a>, <a class="el" href="../../#l00372">Caster</a>, <a class="el" href="../../#l00093">IntegrationTestFixture::CreateTestPlayer()</a>, <a class="el" href="../../#l00762">CreatureDisplayInfoEntry::Displayid</a>, <a class="el" href="../../#l00816">CreatureModelDataEntry::Id</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a5bc78bd7e237f74c7558459e7783aaec">sCreatureDisplayInfoStore</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ad0b42bda41ffb2268e8508a210352eb9">sCreatureModelDataStore</a>, <a class="el" href="../../#l14051">Unit::SetDisplayId()</a>, <a class="el" href="../../#l13070">Unit::SetLevel()</a>, <a class="el" href="../../#l02078">Unit::SetNativeDisplayId()</a>, <a class="el" href="../../#l00037">IntegrationTestFixture::SetUp()</a>, and <a class="el" href="../../#l01835">sObjectMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00410">_itemTemplates</a>, <a class="el" href="../../#l00409">_oldTemplateSize</a>, <a class="el" href="../../#l00411">_savedTemplates</a>, <a class="el" href="../../#l00406">Caster</a>, <a class="el" href="../../#l00093">IntegrationTestFixture::CreateTestPlayer()</a>, <a class="el" href="../../#l00762">CreatureDisplayInfoEntry::Displayid</a>, <a class="el" href="../../#l00816">CreatureModelDataEntry::Id</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#a5bc78bd7e237f74c7558459e7783aaec">sCreatureDisplayInfoStore</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ad0b42bda41ffb2268e8508a210352eb9">sCreatureModelDataStore</a>, <a class="el" href="../../#l14059">Unit::SetDisplayId()</a>, <a class="el" href="../../#l13078">Unit::SetLevel()</a>, <a class="el" href="../../#l02079">Unit::SetNativeDisplayId()</a>, <a class="el" href="../../#l00037">IntegrationTestFixture::SetUp()</a>, and <a class="el" href="../../#l01844">sObjectMgr</a>.</p>
 
 </div>
 </div>
@@ -396,48 +461,48 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  305</span>    {</div>
-<div class="line"><span class="lineno">  306</span>        ExecuteLogPacketCapture::Capturing = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  307</span>        ExecuteLogPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  308</span>        CraftSkillCallCounter::Target = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  309</span>        CraftSkillCallCounter::Calls = 0;</div>
-<div class="line"><span class="lineno">  310</span> </div>
-<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>)</div>
-<div class="line"><span class="lineno">  312</span>        {</div>
-<div class="line"><span class="lineno">  313</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a04761e1ca5da7ae844483fabda56d432">SetMinion</a>(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  314</span>            <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289">GetTestMap</a>()-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a1bef904cde2aa309f70873821f164630">GetObjectsStore</a>().<a class="code hl_function" href="../../d9/d63/classTypeUnorderedMapContainer.html#a5a9666fc5f0136a778d8c542a386d4bf">Remove</a>&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  315</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a5e3a0a2c171f9b056431b86fdafe8993">RemoveFromWorld</a>();</div>
-<div class="line"><span class="lineno">  316</span>            <span class="keyword">delete</span> <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>;</div>
-<div class="line"><span class="lineno">  317</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  318</span>        }</div>
-<div class="line"><span class="lineno">  319</span> </div>
-<div class="line"><span class="lineno">  320</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>;</div>
-<div class="line"><span class="lineno">  321</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a> = <span class="keyword">nullptr</span>;</div>
+<div class="fragment"><div class="line"><span class="lineno">  317</span>    {</div>
+<div class="line"><span class="lineno">  318</span>        ExecuteLogPacketCapture::Capturing = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  319</span>        ExecuteLogPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  320</span>        CraftSkillCallCounter::Target = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  321</span>        CraftSkillCallCounter::Calls = 0;</div>
 <div class="line"><span class="lineno">  322</span> </div>
-<div class="line"><span class="lineno">  323</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> lootId : <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">_addedSpellLoots</a>)</div>
+<div class="line"><span class="lineno">  323</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>)</div>
 <div class="line"><span class="lineno">  324</span>        {</div>
-<div class="line"><span class="lineno">  325</span>            <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>.find(lootId);</div>
-<div class="line"><span class="lineno">  326</span>            <span class="keywordflow">if</span> (it != <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>.end())</div>
-<div class="line"><span class="lineno">  327</span>            {</div>
-<div class="line"><span class="lineno">  328</span>                <span class="keyword">delete</span> it-&gt;second;</div>
-<div class="line"><span class="lineno">  329</span>                <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>.erase(it);</div>
-<div class="line"><span class="lineno">  330</span>            }</div>
-<div class="line"><span class="lineno">  331</span>        }</div>
-<div class="line"><span class="lineno">  332</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">_addedSpellLoots</a>.clear();</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a>();</div>
-<div class="line"><span class="lineno">  335</span> </div>
-<div class="line"><span class="lineno">  336</span>        <span class="keyword">auto</span>* templates = <span class="keyword">const_cast&lt;</span>std::vector&lt;ItemTemplate*&gt;*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetItemTemplateStoreFast());</div>
-<div class="line"><span class="lineno">  337</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; TEST_ITEM_IDS.size(); ++i)</div>
-<div class="line"><span class="lineno">  338</span>            (*templates)[TEST_ITEM_IDS[i]] = <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a6133d68ded8037bda9a62fcf36cd3cde">_savedTemplates</a>[i];</div>
-<div class="line"><span class="lineno">  339</span> </div>
-<div class="line"><span class="lineno">  340</span>        templates-&gt;resize(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">_oldTemplateSize</a>);</div>
-<div class="line"><span class="lineno">  341</span>    }</div>
-<div class="ttc" id="aclassCreature_html_a5e3a0a2c171f9b056431b86fdafe8993"><div class="ttname"><a href="../../db/dd5/classCreature.html#a5e3a0a2c171f9b056431b86fdafe8993">Creature::RemoveFromWorld</a></div><div class="ttdeci">void RemoveFromWorld() override</div><div class="ttdef"><b>Definition</b> Creature.cpp:345</div></div>
+<div class="line"><span class="lineno">  325</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#ae5017448110f4e295353ce7735574e48">Caster</a>-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a04761e1ca5da7ae844483fabda56d432">SetMinion</a>(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  326</span>            <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#ae4ec7240a978801c7b0e680bd8072289">GetTestMap</a>()-&gt;<a class="code hl_function" href="../../d7/db0/classMap.html#a1bef904cde2aa309f70873821f164630">GetObjectsStore</a>().<a class="code hl_function" href="../../d9/d63/classTypeUnorderedMapContainer.html#a5a9666fc5f0136a778d8c542a386d4bf">Remove</a>&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  327</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a5e3a0a2c171f9b056431b86fdafe8993">RemoveFromWorld</a>();</div>
+<div class="line"><span class="lineno">  328</span>            <span class="keyword">delete</span> <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a>;</div>
+<div class="line"><span class="lineno">  329</span>            <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a09efefd72165458734df966f5418b5af">_testPet</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  330</span>        }</div>
+<div class="line"><span class="lineno">  331</span> </div>
+<div class="line"><span class="lineno">  332</span>        <span class="keyword">delete</span> <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a>;</div>
+<div class="line"><span class="lineno">  333</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a37b55156c23c27667e57007d3430e149">_petTemplate</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  334</span> </div>
+<div class="line"><span class="lineno">  335</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> lootId : <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">_addedSpellLoots</a>)</div>
+<div class="line"><span class="lineno">  336</span>        {</div>
+<div class="line"><span class="lineno">  337</span>            <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>.find(lootId);</div>
+<div class="line"><span class="lineno">  338</span>            <span class="keywordflow">if</span> (it != <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>.end())</div>
+<div class="line"><span class="lineno">  339</span>            {</div>
+<div class="line"><span class="lineno">  340</span>                <span class="keyword">delete</span> it-&gt;second;</div>
+<div class="line"><span class="lineno">  341</span>                <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>.erase(it);</div>
+<div class="line"><span class="lineno">  342</span>            }</div>
+<div class="line"><span class="lineno">  343</span>        }</div>
+<div class="line"><span class="lineno">  344</span>        <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435">_addedSpellLoots</a>.clear();</div>
+<div class="line"><span class="lineno">  345</span> </div>
+<div class="line"><span class="lineno">  346</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a>();</div>
+<div class="line"><span class="lineno">  347</span> </div>
+<div class="line"><span class="lineno">  348</span>        <span class="keyword">auto</span>* templates = <span class="keyword">const_cast&lt;</span>std::vector&lt;ItemTemplate*&gt;*<span class="keyword">&gt;</span>(<a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetItemTemplateStoreFast());</div>
+<div class="line"><span class="lineno">  349</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; TEST_ITEM_IDS.size(); ++i)</div>
+<div class="line"><span class="lineno">  350</span>            (*templates)[TEST_ITEM_IDS[i]] = <a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#a6133d68ded8037bda9a62fcf36cd3cde">_savedTemplates</a>[i];</div>
+<div class="line"><span class="lineno">  351</span> </div>
+<div class="line"><span class="lineno">  352</span>        templates-&gt;resize(<a class="code hl_variable" href="../../db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">_oldTemplateSize</a>);</div>
+<div class="line"><span class="lineno">  353</span>    }</div>
+<div class="ttc" id="aclassCreature_html_a5e3a0a2c171f9b056431b86fdafe8993"><div class="ttname"><a href="../../db/dd5/classCreature.html#a5e3a0a2c171f9b056431b86fdafe8993">Creature::RemoveFromWorld</a></div><div class="ttdeci">void RemoveFromWorld() override</div><div class="ttdef"><b>Definition</b> Creature.cpp:342</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_abd9650e94915e9c9b2c00d0f5883012a"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a></div><div class="ttdeci">void TearDown() override</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:59</div></div>
 <div class="ttc" id="aclassTypeUnorderedMapContainer_html_a5a9666fc5f0136a778d8c542a386d4bf"><div class="ttname"><a href="../../d9/d63/classTypeUnorderedMapContainer.html#a5a9666fc5f0136a778d8c542a386d4bf">TypeUnorderedMapContainer::Remove</a></div><div class="ttdeci">bool Remove(KEY_TYPE const &amp;handle)</div><div class="ttdef"><b>Definition</b> TypeContainer.h:183</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00378">_addedSpellLoots</a>, <a class="el" href="../../#l00375">_oldTemplateSize</a>, <a class="el" href="../../#l00379">_petTemplate</a>, <a class="el" href="../../#l00377">_savedTemplates</a>, <a class="el" href="../../#l00380">_testPet</a>, <a class="el" href="../../#l00372">Caster</a>, <a class="el" href="../../#l00387">Map::GetObjectsStore()</a>, <a class="el" href="../../#l00055">IntegrationTestFixture::GetTestMap()</a>, <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>, <a class="el" href="../../#l00250">LootStore::m_LootTemplates</a>, <a class="el" href="../../#l00183">TypeUnorderedMapContainer&lt; OBJECT_TYPES, KEY_TYPE &gt;::Remove()</a>, <a class="el" href="../../#l00345">Creature::RemoveFromWorld()</a>, <a class="el" href="../../#l08564">Unit::SetMinion()</a>, <a class="el" href="../../#l01835">sObjectMgr</a>, and <a class="el" href="../../#l00059">IntegrationTestFixture::TearDown()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00412">_addedSpellLoots</a>, <a class="el" href="../../#l00075">LootStore::_lootTemplates</a>, <a class="el" href="../../#l00409">_oldTemplateSize</a>, <a class="el" href="../../#l00413">_petTemplate</a>, <a class="el" href="../../#l00411">_savedTemplates</a>, <a class="el" href="../../#l00414">_testPet</a>, <a class="el" href="../../#l00406">Caster</a>, <a class="el" href="../../#l00392">Map::GetObjectsStore()</a>, <a class="el" href="../../#l00055">IntegrationTestFixture::GetTestMap()</a>, <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a12b8cff5bc25ff6a80a044a72d037aaa">LootTemplates_Spell</a>, <a class="el" href="../../#l00183">TypeUnorderedMapContainer&lt; OBJECT_TYPES, KEY_TYPE &gt;::Remove()</a>, <a class="el" href="../../#l00342">Creature::RemoveFromWorld()</a>, <a class="el" href="../../#l08570">Unit::SetMinion()</a>, <a class="el" href="../../#l01844">sObjectMgr</a>, and <a class="el" href="../../#l00059">IntegrationTestFixture::TearDown()</a>.</p>
 
 </div>
 </div>
@@ -462,7 +527,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00343">AddSpellLoot()</a>, and <a class="el" href="../../#l00304">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00355">AddSpellLoot()</a>, and <a class="el" href="../../#l00316">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -485,9 +550,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  376</span>{};</div>
+<div class="fragment"><div class="line"><span class="lineno">  410</span>{};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00254">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00266">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -511,7 +576,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00254">SetUp()</a>, and <a class="el" href="../../#l00304">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00266">SetUp()</a>, and <a class="el" href="../../#l00316">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -535,7 +600,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00356">AttachSummonedPet()</a>, and <a class="el" href="../../#l00304">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00368">AttachSummonedPet()</a>, and <a class="el" href="../../#l00316">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -558,9 +623,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  377</span>{};</div>
+<div class="fragment"><div class="line"><span class="lineno">  411</span>{};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00254">SetUp()</a>, and <a class="el" href="../../#l00304">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00266">SetUp()</a>, and <a class="el" href="../../#l00316">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -584,7 +649,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00356">AttachSummonedPet()</a>, and <a class="el" href="../../#l00304">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00368">AttachSummonedPet()</a>, and <a class="el" href="../../#l00316">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -608,7 +673,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00356">AttachSummonedPet()</a>, <a class="el" href="../../#l00254">SetUp()</a>, and <a class="el" href="../../#l00304">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00368">AttachSummonedPet()</a>, <a class="el" href="../../#l00384">ExpectSingleCreateItemLog()</a>, <a class="el" href="../../#l00266">SetUp()</a>, and <a class="el" href="../../#l00316">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -621,7 +686,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/dcc/classSpellExecuteLogTest.html">SpellExecuteLogTest</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:09:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

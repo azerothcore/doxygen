@@ -1,16 +1,13 @@
 var classMMAP_1_1TileBuilder =
 [
-    [ "TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#a11941bfac809a75cc1b523fe0ce25c55", null ],
-    [ "TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#ac7ed1b1c9fdff7fc933fa6029fa9ff9d", null ],
-    [ "~TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#a7fabcd86a5679f19ad69e9c69f1d5885", null ],
-    [ "buildMoveMapTile", "dd/d2d/classMMAP_1_1TileBuilder.html#add45abc9c1f79f95dae9d7616b100dc0", null ],
-    [ "buildTile", "dd/d2d/classMMAP_1_1TileBuilder.html#ab7eca8778fd61ecbfe5f07bba0b38857", null ],
-    [ "shouldSkipTile", "dd/d2d/classMMAP_1_1TileBuilder.html#a77ecbab0c34dfe69c414304768b20ea3", null ],
-    [ "WaitCompletion", "dd/d2d/classMMAP_1_1TileBuilder.html#ae386f742fed7d2b66bcf3750abf91daf", null ],
-    [ "WorkerThread", "dd/d2d/classMMAP_1_1TileBuilder.html#a4c0497cde74883557ec841233376f95c", null ],
-    [ "m_debugOutput", "dd/d2d/classMMAP_1_1TileBuilder.html#a4c881a6e6ec66b315f72f84da5c534c2", null ],
-    [ "m_mapBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#aa83fbc484835a6d1a4c7bf6201b46639", null ],
-    [ "m_rcContext", "dd/d2d/classMMAP_1_1TileBuilder.html#a160c3ad76146488175c6ae228ad4ef83", null ],
-    [ "m_terrainBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#ade1605fb1b68693516c9fb27f94b278d", null ],
-    [ "m_workerThread", "dd/d2d/classMMAP_1_1TileBuilder.html#a4e03cb818b108400737e3a54df24945d", null ]
+    [ "TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#a8d09f341063ea54a607215b07cae5e81", null ],
+    [ "TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#a3ae2ab74c4512dfb66f14905173a8af8", null ],
+    [ "TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#ad194eea9845fcc864dd62e67892a66b2", null ],
+    [ "~TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html#acdcb4fd69c99229e059a77b4b72c77e5", null ],
+    [ "BuildMoveMapTile", "dd/d2d/classMMAP_1_1TileBuilder.html#a9860248cbd885b2542ef2ccb972dabc0", null ],
+    [ "GetRecastConfig", "dd/d2d/classMMAP_1_1TileBuilder.html#a0e9f2405e719aa2bc5a1ce8da58557f9", null ],
+    [ "GetTileBounds", "dd/d2d/classMMAP_1_1TileBuilder.html#a37de78a701dc00f9d4b56ed061b01eda", null ],
+    [ "operator=", "dd/d2d/classMMAP_1_1TileBuilder.html#a26908b2b07daf34578ce3fa323859856", null ],
+    [ "operator=", "dd/d2d/classMMAP_1_1TileBuilder.html#ae70b2bf9b430183cfbdc2aa6f75c175f", null ],
+    [ "_rcContext", "dd/d2d/classMMAP_1_1TileBuilder.html#ad127c0024ea329061d79aeeba6e8ebdd", null ]
 ];

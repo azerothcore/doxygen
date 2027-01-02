@@ -165,9 +165,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  752</span>: <a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#a2cc23e9fbd7beee5314b72036cba9ebf">i_caster</a>(caster), <a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#ace009546c2dcc6dac5de98b3c34152a5">i_focusId</a>(focusId) {}</div>
-<div class="ttc" id="aclassAcore_1_1GameObjectFocusCheck_html_a2cc23e9fbd7beee5314b72036cba9ebf"><div class="ttname"><a href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#a2cc23e9fbd7beee5314b72036cba9ebf">Acore::GameObjectFocusCheck::i_caster</a></div><div class="ttdeci">WorldObject const  * i_caster</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:769</div></div>
-<div class="ttc" id="aclassAcore_1_1GameObjectFocusCheck_html_ace009546c2dcc6dac5de98b3c34152a5"><div class="ttname"><a href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#ace009546c2dcc6dac5de98b3c34152a5">Acore::GameObjectFocusCheck::i_focusId</a></div><div class="ttdeci">uint32 i_focusId</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:770</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  753</span>: <a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#a2cc23e9fbd7beee5314b72036cba9ebf">i_caster</a>(caster), <a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#ace009546c2dcc6dac5de98b3c34152a5">i_focusId</a>(focusId) {}</div>
+<div class="ttc" id="aclassAcore_1_1GameObjectFocusCheck_html_a2cc23e9fbd7beee5314b72036cba9ebf"><div class="ttname"><a href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#a2cc23e9fbd7beee5314b72036cba9ebf">Acore::GameObjectFocusCheck::i_caster</a></div><div class="ttdeci">WorldObject const  * i_caster</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:770</div></div>
+<div class="ttc" id="aclassAcore_1_1GameObjectFocusCheck_html_ace009546c2dcc6dac5de98b3c34152a5"><div class="ttname"><a href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#ace009546c2dcc6dac5de98b3c34152a5">Acore::GameObjectFocusCheck::i_focusId</a></div><div class="ttdeci">uint32 i_focusId</div><div class="ttdef"><b>Definition</b> GridNotifiers.h:771</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -195,30 +195,30 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  754</span>        {</div>
-<div class="line"><span class="lineno">  755</span>            <span class="keywordflow">if</span> (go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a1415b5cb9b3b3f4f6691584c5b6d7324">GetGOInfo</a>()-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a1c78664b7272010dac83e9f4ea132330">type</a> != <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a19da3e0d6d3baeb2f62b2f2fc8b35405">GAMEOBJECT_TYPE_SPELL_FOCUS</a>)</div>
-<div class="line"><span class="lineno">  756</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  757</span> </div>
-<div class="line"><span class="lineno">  758</span>            <span class="keywordflow">if</span> (!go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a462386b3457bdd1da4821cd6e6f9c64c">isSpawned</a>()) <span class="comment">// xinef: dont allow to count deactivated objects</span></div>
-<div class="line"><span class="lineno">  759</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  760</span> </div>
-<div class="line"><span class="lineno">  761</span>            <span class="keywordflow">if</span> (go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a1415b5cb9b3b3f4f6691584c5b6d7324">GetGOInfo</a>()-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#ac0927c342a93c0fdbd09f55d36cf0763">spellFocus</a>.<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#aba1538c08713a616500b51650896cd5b">focusId</a> != <a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#ace009546c2dcc6dac5de98b3c34152a5">i_focusId</a>)</div>
-<div class="line"><span class="lineno">  762</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  763</span> </div>
-<div class="line"><span class="lineno">  764</span>            <span class="keywordtype">float</span> <span class="keyword">const</span> dist = go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a1415b5cb9b3b3f4f6691584c5b6d7324">GetGOInfo</a>()-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#ac0927c342a93c0fdbd09f55d36cf0763">spellFocus</a>.<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a0ac32f94eef325076f8c17868af2559e">dist</a>;</div>
-<div class="line"><span class="lineno">  765</span> </div>
-<div class="line"><span class="lineno">  766</span>            <span class="keywordflow">return</span> go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a0e472403802c7a862e22c769ef4f8378">IsWithinDistInMap</a>(<a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#a2cc23e9fbd7beee5314b72036cba9ebf">i_caster</a>, dist);</div>
-<div class="line"><span class="lineno">  767</span>        }</div>
+<div class="fragment"><div class="line"><span class="lineno">  755</span>        {</div>
+<div class="line"><span class="lineno">  756</span>            <span class="keywordflow">if</span> (go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a1415b5cb9b3b3f4f6691584c5b6d7324">GetGOInfo</a>()-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a1c78664b7272010dac83e9f4ea132330">type</a> != <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a19da3e0d6d3baeb2f62b2f2fc8b35405">GAMEOBJECT_TYPE_SPELL_FOCUS</a>)</div>
+<div class="line"><span class="lineno">  757</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  758</span> </div>
+<div class="line"><span class="lineno">  759</span>            <span class="keywordflow">if</span> (!go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a462386b3457bdd1da4821cd6e6f9c64c">isSpawned</a>()) <span class="comment">// xinef: dont allow to count deactivated objects</span></div>
+<div class="line"><span class="lineno">  760</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  761</span> </div>
+<div class="line"><span class="lineno">  762</span>            <span class="keywordflow">if</span> (go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a1415b5cb9b3b3f4f6691584c5b6d7324">GetGOInfo</a>()-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#ac0927c342a93c0fdbd09f55d36cf0763">spellFocus</a>.<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#aba1538c08713a616500b51650896cd5b">focusId</a> != <a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#ace009546c2dcc6dac5de98b3c34152a5">i_focusId</a>)</div>
+<div class="line"><span class="lineno">  763</span>                <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  764</span> </div>
+<div class="line"><span class="lineno">  765</span>            <span class="keywordtype">float</span> <span class="keyword">const</span> dist = go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a1415b5cb9b3b3f4f6691584c5b6d7324">GetGOInfo</a>()-&gt;<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#ac0927c342a93c0fdbd09f55d36cf0763">spellFocus</a>.<a class="code hl_variable" href="../../dd/d3b/structGameObjectTemplate.html#a0ac32f94eef325076f8c17868af2559e">dist</a>;</div>
+<div class="line"><span class="lineno">  766</span> </div>
+<div class="line"><span class="lineno">  767</span>            <span class="keywordflow">return</span> go-&gt;<a class="code hl_function" href="../../de/d1c/classGameObject.html#a0e472403802c7a862e22c769ef4f8378">IsWithinDistInMap</a>(<a class="code hl_variable" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html#a2cc23e9fbd7beee5314b72036cba9ebf">i_caster</a>, dist);</div>
+<div class="line"><span class="lineno">  768</span>        }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a0233096c29a8a39f15373e06434985f9a19da3e0d6d3baeb2f62b2f2fc8b35405"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a0233096c29a8a39f15373e06434985f9a19da3e0d6d3baeb2f62b2f2fc8b35405">GAMEOBJECT_TYPE_SPELL_FOCUS</a></div><div class="ttdeci">@ GAMEOBJECT_TYPE_SPELL_FOCUS</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1572</div></div>
-<div class="ttc" id="aclassGameObject_html_a0e472403802c7a862e22c769ef4f8378"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a0e472403802c7a862e22c769ef4f8378">GameObject::IsWithinDistInMap</a></div><div class="ttdeci">bool IsWithinDistInMap(Player const *player) const</div><div class="ttdef"><b>Definition</b> GameObject.cpp:3365</div></div>
+<div class="ttc" id="aclassGameObject_html_a0e472403802c7a862e22c769ef4f8378"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a0e472403802c7a862e22c769ef4f8378">GameObject::IsWithinDistInMap</a></div><div class="ttdeci">bool IsWithinDistInMap(Player const *player) const</div><div class="ttdef"><b>Definition</b> GameObject.cpp:3378</div></div>
 <div class="ttc" id="aclassGameObject_html_a1415b5cb9b3b3f4f6691584c5b6d7324"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a1415b5cb9b3b3f4f6691584c5b6d7324">GameObject::GetGOInfo</a></div><div class="ttdeci">GameObjectTemplate const * GetGOInfo() const</div><div class="ttdef"><b>Definition</b> GameObject.h:141</div></div>
-<div class="ttc" id="aclassGameObject_html_a462386b3457bdd1da4821cd6e6f9c64c"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a462386b3457bdd1da4821cd6e6f9c64c">GameObject::isSpawned</a></div><div class="ttdeci">bool isSpawned() const</div><div class="ttdef"><b>Definition</b> GameObject.h:196</div></div>
+<div class="ttc" id="aclassGameObject_html_a462386b3457bdd1da4821cd6e6f9c64c"><div class="ttname"><a href="../../de/d1c/classGameObject.html#a462386b3457bdd1da4821cd6e6f9c64c">GameObject::isSpawned</a></div><div class="ttdeci">bool isSpawned() const</div><div class="ttdef"><b>Definition</b> GameObject.h:197</div></div>
 <div class="ttc" id="astructGameObjectTemplate_html_a0ac32f94eef325076f8c17868af2559e"><div class="ttname"><a href="../../dd/d3b/structGameObjectTemplate.html#a0ac32f94eef325076f8c17868af2559e">GameObjectTemplate::dist</a></div><div class="ttdeci">uint32 dist</div><div class="ttdef"><b>Definition</b> GameObjectData.h:145</div></div>
 <div class="ttc" id="astructGameObjectTemplate_html_a1c78664b7272010dac83e9f4ea132330"><div class="ttname"><a href="../../dd/d3b/structGameObjectTemplate.html#a1c78664b7272010dac83e9f4ea132330">GameObjectTemplate::type</a></div><div class="ttdeci">uint32 type</div><div class="ttdef"><b>Definition</b> GameObjectData.h:35</div></div>
 <div class="ttc" id="astructGameObjectTemplate_html_aba1538c08713a616500b51650896cd5b"><div class="ttname"><a href="../../dd/d3b/structGameObjectTemplate.html#aba1538c08713a616500b51650896cd5b">GameObjectTemplate::focusId</a></div><div class="ttdeci">uint32 focusId</div><div class="ttdef"><b>Definition</b> GameObjectData.h:144</div></div>
 <div class="ttc" id="astructGameObjectTemplate_html_ac0927c342a93c0fdbd09f55d36cf0763"><div class="ttname"><a href="../../dd/d3b/structGameObjectTemplate.html#ac0927c342a93c0fdbd09f55d36cf0763">GameObjectTemplate::spellFocus</a></div><div class="ttdeci">struct GameObjectTemplate::@239::@248 spellFocus</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00145">GameObjectTemplate::dist</a>, <a class="el" href="../../#l00144">GameObjectTemplate::focusId</a>, <a class="el" href="../../#l01572">GAMEOBJECT_TYPE_SPELL_FOCUS</a>, <a class="el" href="../../#l00141">GameObject::GetGOInfo()</a>, <a class="el" href="../../#l00769">i_caster</a>, <a class="el" href="../../#l00770">i_focusId</a>, <a class="el" href="../../#l00196">GameObject::isSpawned()</a>, <a class="el" href="../../#l03365">GameObject::IsWithinDistInMap()</a>, <a class="el" href="../../dd/d3b/structGameObjectTemplate.html#ac0927c342a93c0fdbd09f55d36cf0763">GameObjectTemplate::spellFocus</a>, and <a class="el" href="../../#l00035">GameObjectTemplate::type</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00145">GameObjectTemplate::dist</a>, <a class="el" href="../../#l00144">GameObjectTemplate::focusId</a>, <a class="el" href="../../#l01572">GAMEOBJECT_TYPE_SPELL_FOCUS</a>, <a class="el" href="../../#l00141">GameObject::GetGOInfo()</a>, <a class="el" href="../../#l00770">i_caster</a>, <a class="el" href="../../#l00771">i_focusId</a>, <a class="el" href="../../#l00197">GameObject::isSpawned()</a>, <a class="el" href="../../#l03378">GameObject::IsWithinDistInMap()</a>, <a class="el" href="../../dd/d3b/structGameObjectTemplate.html#ac0927c342a93c0fdbd09f55d36cf0763">GameObjectTemplate::spellFocus</a>, and <a class="el" href="../../#l00035">GameObjectTemplate::type</a>.</p>
 
 </div>
 </div>
@@ -243,7 +243,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00753">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00754">operator()()</a>.</p>
 
 </div>
 </div>
@@ -267,7 +267,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00753">operator()()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00754">operator()()</a>.</p>
 
 </div>
 </div>
@@ -280,7 +280,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d3/d0b/namespaceAcore.html">Acore</a></li><li class="navelem"><a class="el" href="../../dd/d1b/classAcore_1_1GameObjectFocusCheck.html">GameObjectFocusCheck</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:44 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:09:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

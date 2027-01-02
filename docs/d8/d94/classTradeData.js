@@ -2,6 +2,7 @@ var classTradeData =
 [
     [ "SentSlot", "d0/dbb/structTradeData_1_1SentSlot.html", "d0/dbb/structTradeData_1_1SentSlot" ],
     [ "TradeData", "d8/d94/classTradeData.html#ad57449e7a74aa09a3fa6131ff5cd69b3", null ],
+    [ "ClearAccepted", "d8/d94/classTradeData.html#a3d6dfe223b914d6c03c31a354917cb63", null ],
     [ "ClearMissingItems", "d8/d94/classTradeData.html#a8d32aeb997b56ee3a6fe0261c1f619ec", null ],
     [ "ClearSpell", "d8/d94/classTradeData.html#a67a2894fa1c2c5c545a9e0174b8440b3", null ],
     [ "GetClientStateIndex", "d8/d94/classTradeData.html#a468812c0f23fe30e4c33748808b2cd81", null ],

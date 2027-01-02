@@ -911,7 +911,7 @@ var classUnit =
     [ "StopAttackFaction", "df/dd9/classUnit.html#aa655b9b66c027ff7a6e2f1775cc2dfd8", null ],
     [ "StopAttackingInvalidTarget", "df/dd9/classUnit.html#a69c4b13a3884a1f134d766d62ac121e6", null ],
     [ "StopClientMovement", "df/dd9/classUnit.html#a6cb5fc4e872112a76e1d8d65fdfd1f7e", null ],
-    [ "StopMoving", "df/dd9/classUnit.html#a61edf6ab694fa8f7ed6ef194fd4dd103", null ],
+    [ "StopMoving", "df/dd9/classUnit.html#a3cde66d577f07bc351b5c9a71f138147", null ],
     [ "StopMovingOnCurrentPos", "df/dd9/classUnit.html#ab0d06fbb085c35ada94d747f41e52fa7", null ],
     [ "SyncProcAuras", "df/dd9/classUnit.html#a6b8c13996b16b689e747cf03f0d389fe", null ],
     [ "Talk", "df/dd9/classUnit.html#ae8d06a5f17712b7bea48648cf08e1dfb", null ],

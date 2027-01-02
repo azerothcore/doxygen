@@ -3,6 +3,8 @@ var LootRollValidationTest_8cpp =
     [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a83e7c86a21350b0e3dcc3bcdca88b660", null ],
     [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a01191fdc90b20dc19b77b1a55902501f", null ],
     [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a4858e20e91df8474fa913e4a4f06c492", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a643d102bb409d806b50c5f1a4aeed67c", null ],
+    [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a086a5b176026a27db54973012109544c", null ],
     [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a0a8b444c0e9b971bf5a3aac3e7cda20b", null ],
     [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a3fed8b6b28bb39552087a0f6fa0b60a0", null ],
     [ "TEST_F", "db/dbb/LootRollValidationTest_8cpp.html#a7cd12e0e03f03ee483ed5f61d02f7a39", null ],

@@ -7,6 +7,8 @@ var structmap__fileheader =
     [ "heightMapSize", "df/d52/structmap__fileheader.html#a71c9cd42801697a927543e3acd4c3daf", null ],
     [ "holesOffset", "df/d52/structmap__fileheader.html#a876d70dcd6ccec9ad09de77718c02150", null ],
     [ "holesSize", "df/d52/structmap__fileheader.html#a3c3cc1895a47dc69265f4b58166c3f6b", null ],
+    [ "impassableOffset", "df/d52/structmap__fileheader.html#a66996bb5769f439df127a0a43895b6a1", null ],
+    [ "impassableSize", "df/d52/structmap__fileheader.html#a34eb6f09d523e61f0ae2d20ca0dd19c6", null ],
     [ "liquidMapOffset", "df/d52/structmap__fileheader.html#ac62deafcc7b435caf4a0f6aafd3d85be", null ],
     [ "liquidMapSize", "df/d52/structmap__fileheader.html#a5aa18af3a8e029e8842ddf72fc5d5267", null ],
     [ "mapMagic", "df/d52/structmap__fileheader.html#a2691fbc981b2ed5e1d748cd9c0859548", null ],

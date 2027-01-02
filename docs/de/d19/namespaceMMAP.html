@@ -120,6 +120,8 @@ $(document).ready(function(){initNavTree('de/d19/namespaceMMAP.html','../../'); 
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/da7/classMMAP_1_1Config.html">Config</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d0d/structMMAP_1_1DetourDataDeleter.html">DetourDataDeleter</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d79/structMMAP_1_1IntermediateValues.html">IntermediateValues</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/dab/classMMAP_1_1MapBuilder.html">MapBuilder</a></td></tr>
@@ -138,17 +140,21 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/dfe/classMMAP_1_1TerrainBuilder.html">TerrainBuilder</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/dc0/structMMAP_1_1Tile.html">Tile</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2d/classMMAP_1_1TileBuilder.html">TileBuilder</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d9d/structMMAP_1_1TileInfo.html">TileInfo</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d2f/structMMAP_1_1TileResult.html">TileResult</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d06/classMMAP_1_1TileWorker.html">TileWorker</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:aa9864ce68a669d59d8baee4cb742900b" id="r_aa9864ce68a669d59d8baee4cb742900b"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#aa9864ce68a669d59d8baee4cb742900b">ManagedNavMeshQuery</a> = std::unique_ptr&lt; dtNavMeshQuery, <a class="el" href="../../d2/d9a/structMMAP_1_1NavMeshQueryDeleter.html">NavMeshQueryDeleter</a> &gt;</td></tr>
 <tr class="separator:aa9864ce68a669d59d8baee4cb742900b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a562c61c76b9e2704eba331499bc70ebb" id="r_a562c61c76b9e2704eba331499bc70ebb"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#a562c61c76b9e2704eba331499bc70ebb">DetourDataPtr</a> = std::unique_ptr&lt; unsigned char, <a class="el" href="../../d1/d0d/structMMAP_1_1DetourDataDeleter.html">DetourDataDeleter</a> &gt;</td></tr>
+<tr class="separator:a562c61c76b9e2704eba331499bc70ebb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2aae6f254337f29866a5d240d5ec2b1" id="r_aa2aae6f254337f29866a5d240d5ec2b1"><td class="memItemLeft" align="right" valign="top">typedef std::list&lt; <a class="el" href="../../df/d51/structMMAP_1_1MapTiles.html">MapTiles</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#aa2aae6f254337f29866a5d240d5ec2b1">TileList</a></td></tr>
 <tr class="separator:aa2aae6f254337f29866a5d240d5ec2b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -163,13 +169,6 @@ Enumerations</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:a329271d76c3ed7ad6d255d45094b4868"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a030b28c9f552c0de4a4b4844fc5e6101" id="r_a030b28c9f552c0de4a4b4844fc5e6101"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#a030b28c9f552c0de4a4b4844fc5e6101">ListFilesResult</a> { <br />
-&#160;&#160;<a class="el" href="../../de/d19/namespaceMMAP.html#a030b28c9f552c0de4a4b4844fc5e6101a868c0f60f6afa222577730606ed493a6">LISTFILE_DIRECTORY_NOT_FOUND</a> = 0
-, <br />
-&#160;&#160;<a class="el" href="../../de/d19/namespaceMMAP.html#a030b28c9f552c0de4a4b4844fc5e6101a952e90f65bfd2eefbd80a8b830eb5687">LISTFILE_OK</a> = 1
-<br />
- }</td></tr>
-<tr class="separator:a030b28c9f552c0de4a4b4844fc5e6101"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa0140172b3856ff5a4e0db0227a41165" id="r_aa0140172b3856ff5a4e0db0227a41165"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165">Spot</a> { <br />
 &#160;&#160;<a class="el" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165aecf8447d11b71464b1a20efa4b87cef1">TOP</a> = 1
 , <br />
@@ -190,6 +189,13 @@ Enumerations</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:a6ddcf7a168396ad1ecedfc4e5fe04c09"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a030b28c9f552c0de4a4b4844fc5e6101" id="r_a030b28c9f552c0de4a4b4844fc5e6101"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#a030b28c9f552c0de4a4b4844fc5e6101">ListFilesResult</a> { <br />
+&#160;&#160;<a class="el" href="../../de/d19/namespaceMMAP.html#a030b28c9f552c0de4a4b4844fc5e6101a868c0f60f6afa222577730606ed493a6">LISTFILE_DIRECTORY_NOT_FOUND</a> = 0
+, <br />
+&#160;&#160;<a class="el" href="../../de/d19/namespaceMMAP.html#a030b28c9f552c0de4a4b4844fc5e6101a952e90f65bfd2eefbd80a8b830eb5687">LISTFILE_OK</a> = 1
+<br />
+ }</td></tr>
+<tr class="separator:a030b28c9f552c0de4a4b4844fc5e6101"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -212,9 +218,7 @@ Variables</h2></td></tr>
 <tr class="separator:a1d57d156046bda88886b7488ab0b83bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27e34ce3b8808f2aa889e5c4e623059a" id="r_a27e34ce3b8808f2aa889e5c4e623059a"><td class="memItemLeft" align="right" valign="top">static char const  *const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#a27e34ce3b8808f2aa889e5c4e623059a">TILE_FILE_NAME_FORMAT</a> = &quot;{}/mmaps/{:03}{:02}{:02}.mmtile&quot;</td></tr>
 <tr class="separator:a27e34ce3b8808f2aa889e5c4e623059a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1d57d156046bda88886b7488ab0b83bc" id="r_a1d57d156046bda88886b7488ab0b83bc"><td class="memItemLeft" align="right" valign="top">static char const  *const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#a1d57d156046bda88886b7488ab0b83bc">MAP_FILE_NAME_FORMAT</a> = &quot;{}/{:03}{:02}{:02}.map&quot;</td></tr>
-<tr class="separator:a1d57d156046bda88886b7488ab0b83bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aee23c8e21c084824373ce587f8fe1f04" id="r_aee23c8e21c084824373ce587f8fe1f04"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#aee23c8e21c084824373ce587f8fe1f04">MAP_VERSION_MAGIC</a> = 9</td></tr>
+<tr class="memitem:aee23c8e21c084824373ce587f8fe1f04" id="r_aee23c8e21c084824373ce587f8fe1f04"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> const&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#aee23c8e21c084824373ce587f8fe1f04">MAP_VERSION_MAGIC</a> = 10</td></tr>
 <tr class="separator:aee23c8e21c084824373ce587f8fe1f04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abeb39e913287295598939165f99abe3b" id="r_abeb39e913287295598939165f99abe3b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d19/namespaceMMAP.html#abeb39e913287295598939165f99abe3b">holetab_h</a> [4] = {0x1111, 0x2222, 0x4444, 0x8888}</td></tr>
 <tr class="separator:abeb39e913287295598939165f99abe3b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -238,6 +242,20 @@ Variables</h2></td></tr>
 <tr class="separator:a26a6da9ce81eb096651bf47cb90f947f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Typedef Documentation</h2>
+<a id="a562c61c76b9e2704eba331499bc70ebb" name="a562c61c76b9e2704eba331499bc70ebb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a562c61c76b9e2704eba331499bc70ebb">&#9670;&#160;</a></span>DetourDataPtr</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="../../de/d19/namespaceMMAP.html#a562c61c76b9e2704eba331499bc70ebb">MMAP::DetourDataPtr</a> = typedef std::unique_ptr&lt;unsigned char, <a class="el" href="../../d1/d0d/structMMAP_1_1DetourDataDeleter.html">DetourDataDeleter</a>&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa9864ce68a669d59d8baee4cb742900b" name="aa9864ce68a669d59d8baee4cb742900b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa9864ce68a669d59d8baee4cb742900b">&#9670;&#160;</a></span>ManagedNavMeshQuery</h2>
 
@@ -282,12 +300,12 @@ Variables</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b" name="a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b"></a>GRID_V8&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289" name="a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289"></a>GRID_V9&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   39</span>    {</div>
-<div class="line"><span class="lineno">   40</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b">GRID_V8</a>,</div>
-<div class="line"><span class="lineno">   41</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289">GRID_V9</a></div>
-<div class="line"><span class="lineno">   42</span>    };</div>
-<div class="ttc" id="anamespaceMMAP_html_a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b">MMAP::GRID_V8</a></div><div class="ttdeci">@ GRID_V8</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:40</div></div>
-<div class="ttc" id="anamespaceMMAP_html_a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289">MMAP::GRID_V9</a></div><div class="ttdeci">@ GRID_V9</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:41</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   41</span>    {</div>
+<div class="line"><span class="lineno">   42</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b">GRID_V8</a>,</div>
+<div class="line"><span class="lineno">   43</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289">GRID_V9</a></div>
+<div class="line"><span class="lineno">   44</span>    };</div>
+<div class="ttc" id="anamespaceMMAP_html_a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a1b3d969edeab4d39be8a3a59ebca6e0b">MMAP::GRID_V8</a></div><div class="ttdeci">@ GRID_V8</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:42</div></div>
+<div class="ttc" id="anamespaceMMAP_html_a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09a90e846a47ab162703bf2dc5664a61289">MMAP::GRID_V9</a></div><div class="ttdeci">@ GRID_V9</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:43</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -360,18 +378,18 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04" name="aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04"></a>BOTTOM&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12" name="aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12"></a>ENTIRE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   30</span>    {</div>
-<div class="line"><span class="lineno">   31</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165aecf8447d11b71464b1a20efa4b87cef1">TOP</a>     = 1,</div>
-<div class="line"><span class="lineno">   32</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a7ba16840bb5803d51ebe597bc881851e">RIGHT</a>   = 2,</div>
-<div class="line"><span class="lineno">   33</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a5bf23f4bd225a5f4caadf6820404332b">LEFT</a>    = 3,</div>
-<div class="line"><span class="lineno">   34</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04">BOTTOM</a>  = 4,</div>
-<div class="line"><span class="lineno">   35</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12">ENTIRE</a>  = 5</div>
-<div class="line"><span class="lineno">   36</span>    };</div>
-<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12">MMAP::ENTIRE</a></div><div class="ttdeci">@ ENTIRE</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:35</div></div>
-<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a5bf23f4bd225a5f4caadf6820404332b"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a5bf23f4bd225a5f4caadf6820404332b">MMAP::LEFT</a></div><div class="ttdeci">@ LEFT</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:33</div></div>
-<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a7ba16840bb5803d51ebe597bc881851e"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a7ba16840bb5803d51ebe597bc881851e">MMAP::RIGHT</a></div><div class="ttdeci">@ RIGHT</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:32</div></div>
-<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04">MMAP::BOTTOM</a></div><div class="ttdeci">@ BOTTOM</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:34</div></div>
-<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165aecf8447d11b71464b1a20efa4b87cef1"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165aecf8447d11b71464b1a20efa4b87cef1">MMAP::TOP</a></div><div class="ttdeci">@ TOP</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:31</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>    {</div>
+<div class="line"><span class="lineno">   33</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165aecf8447d11b71464b1a20efa4b87cef1">TOP</a>     = 1,</div>
+<div class="line"><span class="lineno">   34</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a7ba16840bb5803d51ebe597bc881851e">RIGHT</a>   = 2,</div>
+<div class="line"><span class="lineno">   35</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a5bf23f4bd225a5f4caadf6820404332b">LEFT</a>    = 3,</div>
+<div class="line"><span class="lineno">   36</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04">BOTTOM</a>  = 4,</div>
+<div class="line"><span class="lineno">   37</span>        <a class="code hl_enumvalue" href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12">ENTIRE</a>  = 5</div>
+<div class="line"><span class="lineno">   38</span>    };</div>
+<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a333ed540d45ff2a6bc5ac8a954e93f12">MMAP::ENTIRE</a></div><div class="ttdeci">@ ENTIRE</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:37</div></div>
+<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a5bf23f4bd225a5f4caadf6820404332b"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a5bf23f4bd225a5f4caadf6820404332b">MMAP::LEFT</a></div><div class="ttdeci">@ LEFT</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:35</div></div>
+<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a7ba16840bb5803d51ebe597bc881851e"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a7ba16840bb5803d51ebe597bc881851e">MMAP::RIGHT</a></div><div class="ttdeci">@ RIGHT</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:34</div></div>
+<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165a8f0736dff0eeeaeeb131796615680d04">MMAP::BOTTOM</a></div><div class="ttdeci">@ BOTTOM</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:36</div></div>
+<div class="ttc" id="anamespaceMMAP_html_aa0140172b3856ff5a4e0db0227a41165aecf8447d11b71464b1a20efa4b87cef1"><div class="ttname"><a href="../../de/d19/namespaceMMAP.html#aa0140172b3856ff5a4e0db0227a41165aecf8447d11b71464b1a20efa4b87cef1">MMAP::TOP</a></div><div class="ttdeci">@ TOP</div><div class="ttdef"><b>Definition</b> TerrainBuilder.h:33</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -395,7 +413,7 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">   28</span>        <span class="keywordflow">return</span> GRID_SIZE / <span class="keyword">static_cast&lt;</span><span class="keywordtype">float</span><span class="keyword">&gt;</span>(vertexPerMapEdge);</div>
 <div class="line"><span class="lineno">   29</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00048">GRID_SIZE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00050">GRID_SIZE</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00075">MMAP::Config::GetConfigForTile()</a>.</p>
 
@@ -427,7 +445,7 @@ Variables</h2></td></tr>
 <div class="line"><span class="lineno">   41</span>        <span class="keywordflow">return</span> boost::dll::program_location().parent_path().string();</div>
 <div class="line"><span class="lineno">   42</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00060">handleArgs()</a>, and <a class="el" href="../../#l00158">MMAP::Config::LoadConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00061">handleArgs()</a>, and <a class="el" href="../../#l00158">MMAP::Config::LoadConfig()</a>.</p>
 
 </div>
 </div>
@@ -518,7 +536,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00078">LISTFILE_DIRECTORY_NOT_FOUND</a>, <a class="el" href="../../#l00079">LISTFILE_OK</a>, and <a class="el" href="../../#l00044">matchWildcardFilter()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00027">checkDirectories()</a>, and <a class="el" href="../../#l00096">MMAP::MapBuilder::discoverTiles()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00028">checkDirectories()</a>, and <a class="el" href="../../#l00087">MMAP::MapBuilder::discoverTiles()</a>.</p>
 
 </div>
 </div>
@@ -674,7 +692,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00554">MMAP::TerrainBuilder::getHeightCoord()</a>, <a class="el" href="../../#l00638">MMAP::TerrainBuilder::getLiquidCoord()</a>, <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>, and <a class="el" href="../../#l00677">MMAP::TerrainBuilder::loadVMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00593">MMAP::TerrainBuilder::getHeightCoord()</a>, <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>, and <a class="el" href="../../#l00745">MMAP::TerrainBuilder::loadVMapModel()</a>.</p>
 
 </div>
 </div>
@@ -698,7 +716,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00586">MMAP::TileBuilder::buildMoveMapTile()</a>, <a class="el" href="../../#l00508">MMAP::MapBuilder::buildNavMesh()</a>, <a class="el" href="../../#l00026">ComputeBaseUnitDim()</a>, <a class="el" href="../../#l00240">MMAP::MapBuilder::getGridBounds()</a>, <a class="el" href="../../#l00912">MMAP::MapBuilder::getTileBounds()</a>, <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>, and <a class="el" href="../../#l00677">MMAP::TerrainBuilder::loadVMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00066">MMAP::TileBuilder::BuildMoveMapTile()</a>, <a class="el" href="../../#l00496">MMAP::MapBuilder::buildNavMesh()</a>, <a class="el" href="../../#l00026">ComputeBaseUnitDim()</a>, <a class="el" href="../../#l00228">MMAP::MapBuilder::getGridBounds()</a>, <a class="el" href="../../#l00353">MMAP::TileBuilder::GetTileBounds()</a>, <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>, and <a class="el" href="../../#l00695">MMAP::TerrainBuilder::loadVMap()</a>.</p>
 
 </div>
 </div>
@@ -721,9 +739,9 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  647</span>{0x1111, 0x2222, 0x4444, 0x8888};</div>
+<div class="fragment"><div class="line"><span class="lineno">  676</span>{0x1111, 0x2222, 0x4444, 0x8888};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00651">MMAP::TerrainBuilder::isHole()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00680">MMAP::TerrainBuilder::isHole()</a>.</p>
 
 </div>
 </div>
@@ -746,9 +764,9 @@ Variables</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  648</span>{0x000F, 0x00F0, 0x0F00, 0xF000};</div>
+<div class="fragment"><div class="line"><span class="lineno">  677</span>{0x000F, 0x00F0, 0x0F00, 0xF000};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00651">MMAP::TerrainBuilder::isHole()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00680">MMAP::TerrainBuilder::isHole()</a>.</p>
 
 </div>
 </div>
@@ -772,7 +790,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>.</p>
 
 </div>
 </div>
@@ -796,12 +814,12 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>.</p>
 
 </div>
 </div>
 <a id="a1d57d156046bda88886b7488ab0b83bc" name="a1d57d156046bda88886b7488ab0b83bc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d57d156046bda88886b7488ab0b83bc">&#9670;&#160;</a></span>MAP_FILE_NAME_FORMAT <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d57d156046bda88886b7488ab0b83bc">&#9670;&#160;</a></span>MAP_FILE_NAME_FORMAT</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -820,29 +838,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00508">MMAP::MapBuilder::buildNavMesh()</a>, <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>, and <a class="el" href="../../#l00042">MMAP::MMapMgr::LoadNavMesh()</a>.</p>
-
-</div>
-</div>
-<a id="a1d57d156046bda88886b7488ab0b83bc" name="a1d57d156046bda88886b7488ab0b83bc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d57d156046bda88886b7488ab0b83bc">&#9670;&#160;</a></span>MAP_FILE_NAME_FORMAT <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">char const* const MMAP::MAP_FILE_NAME_FORMAT = &quot;{}/{:03}{:02}{:02}.map&quot;</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p class="reference">Referenced by <a class="el" href="../../#l00496">MMAP::MapBuilder::buildNavMesh()</a>, and <a class="el" href="../../#l00042">MMAP::MMapMgr::LoadNavMesh()</a>.</p>
 
 </div>
 </div>
@@ -853,12 +849,12 @@ Variables</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> const MMAP::MAP_VERSION_MAGIC = 9</td>
+          <td class="memname"><a class="el" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> const MMAP::MAP_VERSION_MAGIC = 10</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>.</p>
 
 </div>
 </div>
@@ -882,7 +878,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00586">MMAP::TileBuilder::buildMoveMapTile()</a>, <a class="el" href="../../#l00132">mmaps_commandscript::HandleMmapLocCommand()</a>, <a class="el" href="../../#l00083">MMAP::MMapMgr::LoadTile()</a>, and <a class="el" href="../../#l01033">MMAP::TileBuilder::shouldSkipTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00573">MMAP::TileWorker::buildMoveMapTile()</a>, <a class="el" href="../../#l00132">mmaps_commandscript::HandleMmapLocCommand()</a>, <a class="el" href="../../#l00083">MMAP::MMapMgr::LoadTile()</a>, and <a class="el" href="../../#l00755">MMAP::TileWorker::shouldSkipTile()</a>.</p>
 
 </div>
 </div>
@@ -906,7 +902,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00554">MMAP::TerrainBuilder::getHeightCoord()</a>, <a class="el" href="../../#l00574">MMAP::TerrainBuilder::getHeightTriangle()</a>, and <a class="el" href="../../#l00099">MMAP::TerrainBuilder::getLoopVars()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00593">MMAP::TerrainBuilder::getHeightCoord()</a>, <a class="el" href="../../#l00613">MMAP::TerrainBuilder::getHeightTriangle()</a>, <a class="el" href="../../#l00138">MMAP::TerrainBuilder::getLoopVars()</a>, and <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>.</p>
 
 </div>
 </div>
@@ -930,7 +926,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00099">MMAP::TerrainBuilder::getLoopVars()</a>, and <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00138">MMAP::TerrainBuilder::getLoopVars()</a>, and <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>.</p>
 
 </div>
 </div>
@@ -954,7 +950,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00554">MMAP::TerrainBuilder::getHeightCoord()</a>, <a class="el" href="../../#l00574">MMAP::TerrainBuilder::getHeightTriangle()</a>, <a class="el" href="../../#l00638">MMAP::TerrainBuilder::getLiquidCoord()</a>, and <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00593">MMAP::TerrainBuilder::getHeightCoord()</a>, and <a class="el" href="../../#l00613">MMAP::TerrainBuilder::getHeightTriangle()</a>.</p>
 
 </div>
 </div>
@@ -978,7 +974,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00574">MMAP::TerrainBuilder::getHeightTriangle()</a>, and <a class="el" href="../../#l00144">MMAP::TerrainBuilder::loadMap()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00613">MMAP::TerrainBuilder::getHeightTriangle()</a>, and <a class="el" href="../../#l00183">MMAP::TerrainBuilder::loadMap()</a>.</p>
 
 </div>
 </div>
@@ -988,7 +984,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../de/d19/namespaceMMAP.html">MMAP</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:09:06 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

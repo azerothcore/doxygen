@@ -4,6 +4,7 @@ var dir_d68c8764f6b69d1180b66c35742ddf05 =
     [ "ArenaDisbandedTeamTest.cpp", "d8/d73/ArenaDisbandedTeamTest_8cpp.html", "d8/d73/ArenaDisbandedTeamTest_8cpp" ],
     [ "ArenaHookDefaultsTest.cpp", "d1/d32/ArenaHookDefaultsTest_8cpp.html", "d1/d32/ArenaHookDefaultsTest_8cpp" ],
     [ "ArenaLogDataTest.cpp", "da/de5/ArenaLogDataTest_8cpp.html", "da/de5/ArenaLogDataTest_8cpp" ],
+    [ "ArenaResurrectWorldStateTest.cpp", "d4/d97/ArenaResurrectWorldStateTest_8cpp.html", "d4/d97/ArenaResurrectWorldStateTest_8cpp" ],
     [ "ArenaTeamInviteAndLockTest.cpp", "d3/db6/ArenaTeamInviteAndLockTest_8cpp.html", "d3/db6/ArenaTeamInviteAndLockTest_8cpp" ],
     [ "ArenaTeamMemberChecksTest.cpp", "db/d51/ArenaTeamMemberChecksTest_8cpp.html", "db/d51/ArenaTeamMemberChecksTest_8cpp" ],
     [ "ArenaTeamUpdatesTest.cpp", "d9/d60/ArenaTeamUpdatesTest_8cpp.html", "d9/d60/ArenaTeamUpdatesTest_8cpp" ],

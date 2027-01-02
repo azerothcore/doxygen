@@ -2,6 +2,9 @@ var DuelValidationTest_8cpp =
 [
     [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#a3f430979aea9a9e5b12bed309da40d04", null ],
     [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#a05a19d05bf099ce65b7f9497f3e2d8a0", null ],
+    [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#a8f096babbf58c1bae2a66c8420535c78", null ],
+    [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#ae195fae2755e1349875a5248106214c1", null ],
+    [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#a5caa7e5ff9b0fc05443c71b6cb67fa7d", null ],
     [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#ad74822d33e584140b1d6110a5ee2df3b", null ],
     [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#ac68f2b5c28f2037aea97e9db27264800", null ],
     [ "TEST_F", "dd/d04/DuelValidationTest_8cpp.html#aae4c3061f48abd66fd120a5bc14e9344", null ],

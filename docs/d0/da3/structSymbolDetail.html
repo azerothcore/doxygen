@@ -222,27 +222,27 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno"> 1691</span>{</div>
-<div class="line"><span class="lineno"> 1692</span>    <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a89231f1fafa96100d432ace9fc1f08c3">Logged</a> = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno"> 1693</span>    std::string formatted = <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a21fb89604255111403d1c0bf331d72fb">Prefix</a> + <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8cb6fb216847f8e1b669b9693ef017dc">Type</a> + <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#ab3e36a19236208f25dddaf0ff8ecec4f">Suffix</a>;</div>
-<div class="line"><span class="lineno"> 1694</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a>.empty())</div>
-<div class="line"><span class="lineno"> 1695</span>    {</div>
-<div class="line"><span class="lineno"> 1696</span>        <span class="keywordflow">if</span> (!formatted.empty())</div>
-<div class="line"><span class="lineno"> 1697</span>        {</div>
-<div class="line"><span class="lineno"> 1698</span>            formatted += <span class="stringliteral">&quot; &quot;</span>;</div>
-<div class="line"><span class="lineno"> 1699</span>        }</div>
-<div class="line"><span class="lineno"> 1700</span>        formatted += <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a>;</div>
-<div class="line"><span class="lineno"> 1701</span>    }</div>
-<div class="line"><span class="lineno"> 1702</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8a469bdb1f1ea087f5c0a95fc0431b55">Value</a>.empty())</div>
-<div class="line"><span class="lineno"> 1703</span>    {</div>
-<div class="line"><span class="lineno"> 1704</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a> == <span class="stringliteral">&quot;passwd&quot;</span> || <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a> == <span class="stringliteral">&quot;password&quot;</span>)</div>
-<div class="line"><span class="lineno"> 1705</span>        {</div>
-<div class="line"><span class="lineno"> 1706</span>            <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8a469bdb1f1ea087f5c0a95fc0431b55">Value</a> = <span class="stringliteral">&quot;&lt;sensitive data&gt;&quot;</span>;</div>
-<div class="line"><span class="lineno"> 1707</span>        }</div>
-<div class="line"><span class="lineno"> 1708</span>        formatted += <span class="stringliteral">&quot; = &quot;</span> + <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8a469bdb1f1ea087f5c0a95fc0431b55">Value</a>;</div>
-<div class="line"><span class="lineno"> 1709</span>    }</div>
-<div class="line"><span class="lineno"> 1710</span>    <span class="keywordflow">return</span> formatted;</div>
-<div class="line"><span class="lineno"> 1711</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno"> 1704</span>{</div>
+<div class="line"><span class="lineno"> 1705</span>    <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a89231f1fafa96100d432ace9fc1f08c3">Logged</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno"> 1706</span>    std::string formatted = <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a21fb89604255111403d1c0bf331d72fb">Prefix</a> + <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8cb6fb216847f8e1b669b9693ef017dc">Type</a> + <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#ab3e36a19236208f25dddaf0ff8ecec4f">Suffix</a>;</div>
+<div class="line"><span class="lineno"> 1707</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a>.empty())</div>
+<div class="line"><span class="lineno"> 1708</span>    {</div>
+<div class="line"><span class="lineno"> 1709</span>        <span class="keywordflow">if</span> (!formatted.empty())</div>
+<div class="line"><span class="lineno"> 1710</span>        {</div>
+<div class="line"><span class="lineno"> 1711</span>            formatted += <span class="stringliteral">&quot; &quot;</span>;</div>
+<div class="line"><span class="lineno"> 1712</span>        }</div>
+<div class="line"><span class="lineno"> 1713</span>        formatted += <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a>;</div>
+<div class="line"><span class="lineno"> 1714</span>    }</div>
+<div class="line"><span class="lineno"> 1715</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8a469bdb1f1ea087f5c0a95fc0431b55">Value</a>.empty())</div>
+<div class="line"><span class="lineno"> 1716</span>    {</div>
+<div class="line"><span class="lineno"> 1717</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a> == <span class="stringliteral">&quot;passwd&quot;</span> || <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#acb905ff2f54f69367de324b2bf33fbe7">Name</a> == <span class="stringliteral">&quot;password&quot;</span>)</div>
+<div class="line"><span class="lineno"> 1718</span>        {</div>
+<div class="line"><span class="lineno"> 1719</span>            <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8a469bdb1f1ea087f5c0a95fc0431b55">Value</a> = <span class="stringliteral">&quot;&lt;sensitive data&gt;&quot;</span>;</div>
+<div class="line"><span class="lineno"> 1720</span>        }</div>
+<div class="line"><span class="lineno"> 1721</span>        formatted += <span class="stringliteral">&quot; = &quot;</span> + <a class="code hl_variable" href="../../d0/da3/structSymbolDetail.html#a8a469bdb1f1ea087f5c0a95fc0431b55">Value</a>;</div>
+<div class="line"><span class="lineno"> 1722</span>    }</div>
+<div class="line"><span class="lineno"> 1723</span>    <span class="keywordflow">return</span> formatted;</div>
+<div class="line"><span class="lineno"> 1724</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00130">Logged</a>, <a class="el" href="../../#l00128">Name</a>, <a class="el" href="../../#l00125">Prefix</a>, <a class="el" href="../../#l00127">Suffix</a>, <a class="el" href="../../#l00126">Type</a>, and <a class="el" href="../../#l00129">Value</a>.</p>
 
@@ -277,7 +277,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01690">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01703">ToString()</a>.</p>
 
 </div>
 </div>
@@ -293,7 +293,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01690">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01703">ToString()</a>.</p>
 
 </div>
 </div>
@@ -309,7 +309,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01690">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01703">ToString()</a>.</p>
 
 </div>
 </div>
@@ -325,7 +325,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01690">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01703">ToString()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +341,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l01690">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l01703">ToString()</a>.</p>
 
 </div>
 </div>
@@ -357,7 +357,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00120">empty()</a>, and <a class="el" href="../../#l01690">ToString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00120">empty()</a>, and <a class="el" href="../../#l01703">ToString()</a>.</p>
 
 </div>
 </div>
@@ -371,7 +371,7 @@ Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d0/da3/structSymbolDetail.html">SymbolDetail</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:41 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:09:02 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

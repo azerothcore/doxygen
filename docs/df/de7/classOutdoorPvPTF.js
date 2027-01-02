@@ -1,11 +1,13 @@
 var classOutdoorPvPTF =
 [
     [ "OutdoorPvPTF", "df/de7/classOutdoorPvPTF.html#a66b822334b04a8a2d72b4fe24cb9c9d5", null ],
+    [ "ApplyZoneBuff", "df/de7/classOutdoorPvPTF.html#a8b35daa59e4ee34977e50625bc67c74f", null ],
     [ "FillInitialWorldStates", "df/de7/classOutdoorPvPTF.html#a54856e667989fda0c208783691acb3f5", null ],
     [ "GetAllianceTowersControlled", "df/de7/classOutdoorPvPTF.html#a45402ed7b4a58a6dcd94e7d4320fd313", null ],
     [ "GetHordeTowersControlled", "df/de7/classOutdoorPvPTF.html#a3ea3cd44ae7cbfc5b8dc641f2023e1ed", null ],
     [ "HandlePlayerEnterZone", "df/de7/classOutdoorPvPTF.html#a23ef36361746c9fae0a14b1094914d22", null ],
     [ "HandlePlayerLeaveZone", "df/de7/classOutdoorPvPTF.html#a6ff61d4338983b61f653d6780c96c8d0", null ],
+    [ "HandlePlayerResurrects", "df/de7/classOutdoorPvPTF.html#ae35f4f207708d29b2e0829c7a3c71411", null ],
     [ "IsLocked", "df/de7/classOutdoorPvPTF.html#a531956513de1703c5017193cd6d5f04b", null ],
     [ "RecalculateClientUILockTime", "df/de7/classOutdoorPvPTF.html#a025bf734eb6357a72f2286822f7cc7c6", null ],
     [ "ResetZoneToTeamControlled", "df/de7/classOutdoorPvPTF.html#aff6e736e4a6d9bd5868a3c0ad599cb5b", null ],

@@ -53,5 +53,7 @@ var searchData=
   ['exactsequence_50',['ExactSequence',['../d0/dbd/structAcore_1_1ChatCommands_1_1ExactSequence.html',1,'Acore::ChatCommands']]],
   ['exception_51',['Exception',['../dd/d96/classDBCFile_1_1Exception.html',1,'DBCFile']]],
   ['extraattackchainproctest_52',['ExtraAttackChainProcTest',['../d0/d17/classExtraAttackChainProcTest.html',1,'']]],
-  ['extraattackprocconfig_53',['ExtraAttackProcConfig',['../d5/d8f/structProcChanceTestHelper_1_1ExtraAttackProcConfig.html',1,'ProcChanceTestHelper']]]
+  ['extraattackprocconfig_53',['ExtraAttackProcConfig',['../d5/d8f/structProcChanceTestHelper_1_1ExtraAttackProcConfig.html',1,'ProcChanceTestHelper']]],
+  ['extractedliquidchunk_54',['ExtractedLiquidChunk',['../d5/d30/structExtractedLiquidChunk.html',1,'']]],
+  ['extractedliquidlayer_55',['ExtractedLiquidLayer',['../d2/d09/structExtractedLiquidLayer.html',1,'']]]
 ];

@@ -68,6 +68,7 @@ var classGuild =
     [ "GetMember", "de/d79/classGuild.html#a8c49d8c4cdfd3c2d7a7c046d003fe876", null ],
     [ "GetMember", "de/d79/classGuild.html#a496ade99e2972d09884e08c267925dea", null ],
     [ "GetMemberCount", "de/d79/classGuild.html#a499645830ed2b2b134c1b2fe98a30dc4", null ],
+    [ "GetMemberRemainingRepairMoney", "de/d79/classGuild.html#abf4e883e2b292bf640f95fbc2d462d7c", null ],
     [ "GetMemberSize", "de/d79/classGuild.html#aa9c535ebec717fc2f10ac53af306ba1d", null ],
     [ "GetMOTD", "de/d79/classGuild.html#acdab65957fef332bb9ea7f7510fda42d", null ],
     [ "GetName", "de/d79/classGuild.html#a73c93908066e72bf5519728bddd23d80", null ],

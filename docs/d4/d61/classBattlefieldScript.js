@@ -8,5 +8,6 @@ var classBattlefieldScript =
     [ "OnBattlefieldPlayerKill", "d4/d61/classBattlefieldScript.html#a835001d04260cafe35021108e2ede851", null ],
     [ "OnBattlefieldPlayerLeaveWar", "d4/d61/classBattlefieldScript.html#a3e88ff9ad3772d558ab72123127a550e", null ],
     [ "OnBattlefieldPlayerLeaveZone", "d4/d61/classBattlefieldScript.html#a3b274755aaded2d99bcf5e12a2f2de4c", null ],
-    [ "OnBattlefieldWarEnd", "d4/d61/classBattlefieldScript.html#ab4ed21627320723b18a09dbc4c7f6baa", null ]
+    [ "OnBattlefieldWarEnd", "d4/d61/classBattlefieldScript.html#ab4ed21627320723b18a09dbc4c7f6baa", null ],
+    [ "OnBattlefieldWarStart", "d4/d61/classBattlefieldScript.html#a9689e37aef87405bc3a8d292b7a916bf", null ]
 ];

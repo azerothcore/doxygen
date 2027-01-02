@@ -1,6 +1,7 @@
 var structMail =
 [
     [ "AddItem", "d0/d12/structMail.html#ab39b529b190bafe093a7931311c24626", null ],
+    [ "CanBeReturned", "d0/d12/structMail.html#a0369dd817d328674163bddb2f3b873aa", null ],
     [ "HasItems", "d0/d12/structMail.html#a0997971db668abca530f1869d71828dc", null ],
     [ "IsCODPayment", "d0/d12/structMail.html#a113aef1ace737f4bf119ee9cec9d69bd", null ],
     [ "IsReturnedMail", "d0/d12/structMail.html#adb7b77433c2ac76939d3fa9aa7ba5972", null ],

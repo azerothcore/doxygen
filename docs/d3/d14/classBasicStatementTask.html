@@ -197,7 +197,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">   28</span>    <span class="keywordflow">if</span> (async)</div>
 <div class="line"><span class="lineno">   29</span>        <a class="code hl_variable" href="../../d3/d14/classBasicStatementTask.html#af70bc95cbf0df481dacf034ff78d2eb8">m_result</a> = <span class="keyword">new</span> <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a57de3b80b12c90e51398bf934fdc828b">QueryResultPromise</a>();</div>
 <div class="line"><span class="lineno">   30</span>}</div>
-<div class="ttc" id="aDatabaseEnvFwd_8h_html_a57de3b80b12c90e51398bf934fdc828b"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a57de3b80b12c90e51398bf934fdc828b">QueryResultPromise</a></div><div class="ttdeci">std::promise&lt; QueryResult &gt; QueryResultPromise</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:29</div></div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_a57de3b80b12c90e51398bf934fdc828b"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a57de3b80b12c90e51398bf934fdc828b">QueryResultPromise</a></div><div class="ttdeci">std::promise&lt; QueryResult &gt; QueryResultPromise</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:30</div></div>
 <div class="ttc" id="aclassBasicStatementTask_html_a8bfae5e5695a6bf6bf796d95efa21e7e"><div class="ttname"><a href="../../d3/d14/classBasicStatementTask.html#a8bfae5e5695a6bf6bf796d95efa21e7e">BasicStatementTask::m_has_result</a></div><div class="ttdeci">bool m_has_result</div><div class="ttdef"><b>Definition</b> AdhocStatement.h:37</div></div>
 <div class="ttc" id="aclassBasicStatementTask_html_a9320235413d1c4736301070e1faeb161"><div class="ttname"><a href="../../d3/d14/classBasicStatementTask.html#a9320235413d1c4736301070e1faeb161">BasicStatementTask::m_sql</a></div><div class="ttdeci">std::string m_sql</div><div class="ttdef"><b>Definition</b> AdhocStatement.h:36</div></div>
 <div class="ttc" id="aclassBasicStatementTask_html_af70bc95cbf0df481dacf034ff78d2eb8"><div class="ttname"><a href="../../d3/d14/classBasicStatementTask.html#af70bc95cbf0df481dacf034ff78d2eb8">BasicStatementTask::m_result</a></div><div class="ttdeci">QueryResultPromise * m_result</div><div class="ttdef"><b>Definition</b> AdhocStatement.h:38</div></div>
@@ -272,7 +272,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">   54</span> </div>
 <div class="line"><span class="lineno">   55</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../da/d08/classSQLOperation.html#adf322db48064fcf4528f713f857f1b40">m_conn</a>-&gt;<a class="code hl_function" href="../../d5/db3/classMySQLConnection.html#ac9bb537b21f3780c8f1a0c11297706d6">Execute</a>(<a class="code hl_variable" href="../../d3/d14/classBasicStatementTask.html#a9320235413d1c4736301070e1faeb161">m_sql</a>);</div>
 <div class="line"><span class="lineno">   56</span>}</div>
-<div class="ttc" id="aDatabaseEnvFwd_8h_html_ab0c9feeec448a181290fcb39565b8253"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; ResultSet &gt; QueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:27</div></div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_ab0c9feeec448a181290fcb39565b8253"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; ResultSet &gt; QueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:28</div></div>
 <div class="ttc" id="aclassMySQLConnection_html_a8c05ec510296198c91e98e7d18e9d6c7"><div class="ttname"><a href="../../d5/db3/classMySQLConnection.html#a8c05ec510296198c91e98e7d18e9d6c7">MySQLConnection::Query</a></div><div class="ttdeci">ResultSet * Query(std::string_view sql)</div><div class="ttdef"><b>Definition</b> MySQLConnection.cpp:325</div></div>
 <div class="ttc" id="aclassMySQLConnection_html_ac9bb537b21f3780c8f1a0c11297706d6"><div class="ttname"><a href="../../d5/db3/classMySQLConnection.html#ac9bb537b21f3780c8f1a0c11297706d6">MySQLConnection::Execute</a></div><div class="ttdeci">bool Execute(std::string_view sql)</div><div class="ttdef"><b>Definition</b> MySQLConnection.cpp:182</div></div>
 <div class="ttc" id="aclassResultSet_html"><div class="ttname"><a href="../../d0/d92/classResultSet.html">ResultSet</a></div><div class="ttdef"><b>Definition</b> QueryResult.h:49</div></div>
@@ -395,7 +395,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d3/d14/classBasicStatementTask.html">BasicStatementTask</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:53 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:10 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

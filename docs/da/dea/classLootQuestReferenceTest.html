@@ -191,17 +191,17 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  257</span>    {</div>
-<div class="line"><span class="lineno">  258</span>        <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>[refId] = tmpl;</div>
-<div class="line"><span class="lineno">  259</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">AddedReferenceIds</a>.push_back(refId);</div>
-<div class="line"><span class="lineno">  260</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  258</span>    {</div>
+<div class="line"><span class="lineno">  259</span>        <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>[refId] = tmpl;</div>
+<div class="line"><span class="lineno">  260</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">AddedReferenceIds</a>.push_back(refId);</div>
+<div class="line"><span class="lineno">  261</span>    }</div>
 <div class="ttc" id="aLootMgr_8cpp_html_a556a2458977647462ba38f61da196218"><div class="ttname"><a href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a></div><div class="ttdeci">LootStore LootTemplates_Reference(&quot;reference_loot_template&quot;, &quot;reference id&quot;, false)</div></div>
-<div class="ttc" id="aclassLootQuestReferenceTest_html_a537970efddeec4be7d7acfc77f3d76fc"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">LootQuestReferenceTest::AddedReferenceIds</a></div><div class="ttdeci">std::vector&lt; uint32 &gt; AddedReferenceIds</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:270</div></div>
-<div class="ttc" id="aclassLootStore_html_a58cf63357ad373aaf5866f5f2dcb23a8"><div class="ttname"><a href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">LootStore::m_LootTemplates</a></div><div class="ttdeci">LootTemplateMap m_LootTemplates</div><div class="ttdef"><b>Definition</b> LootMgr.h:250</div></div>
+<div class="ttc" id="aclassLootQuestReferenceTest_html_a537970efddeec4be7d7acfc77f3d76fc"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">LootQuestReferenceTest::AddedReferenceIds</a></div><div class="ttdeci">std::vector&lt; uint32 &gt; AddedReferenceIds</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:271</div></div>
+<div class="ttc" id="aclassLootStore_html_abc7b12f985696b6fd9633f8dd1e6427b"><div class="ttname"><a href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">LootStore::_lootTemplates</a></div><div class="ttdeci">LootTemplateMap _lootTemplates</div><div class="ttdef"><b>Definition</b> LootStore.h:75</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00270">AddedReferenceIds</a>, <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>, and <a class="el" href="../../#l00250">LootStore::m_LootTemplates</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">LootStore::_lootTemplates</a>, <a class="el" href="../../#l00271">AddedReferenceIds</a>, and <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00186">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00187">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -250,19 +250,19 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  263</span>    {</div>
-<div class="line"><span class="lineno">  264</span>        <span class="keyword">auto</span>* tmpl = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
-<div class="line"><span class="lineno">  265</span>        tmpl-&gt;AddEntry(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(1, refId, chance, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, groupId, 1, 1));</div>
-<div class="line"><span class="lineno">  266</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a>-&gt;m_LootTemplates[lootId] = tmpl;</div>
-<div class="line"><span class="lineno">  267</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  264</span>    {</div>
+<div class="line"><span class="lineno">  265</span>        <span class="keyword">auto</span>* tmpl = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
+<div class="line"><span class="lineno">  266</span>        tmpl-&gt;AddEntry(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(1, refId, chance, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, groupId, 1, 1));</div>
+<div class="line"><span class="lineno">  267</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a>-&gt;_lootTemplates[lootId] = tmpl;</div>
+<div class="line"><span class="lineno">  268</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a></div><div class="ttdeci">@ LOOT_MODE_DEFAULT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:43</div></div>
-<div class="ttc" id="aclassLootQuestReferenceTest_html_a97dc9e3daa555a3e3e804906e3053bee"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">LootQuestReferenceTest::Store</a></div><div class="ttdeci">std::unique_ptr&lt; LootStore &gt; Store</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:269</div></div>
-<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:257</div></div>
-<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:135</div></div>
+<div class="ttc" id="aclassLootQuestReferenceTest_html_a97dc9e3daa555a3e3e804906e3053bee"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">LootQuestReferenceTest::Store</a></div><div class="ttdeci">std::unique_ptr&lt; LootStore &gt; Store</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:270</div></div>
+<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootStore.h:82</div></div>
+<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:133</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00043">LOOT_MODE_DEFAULT</a>, and <a class="el" href="../../#l00269">Store</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00043">LOOT_MODE_DEFAULT</a>, and <a class="el" href="../../#l00270">Store</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00186">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00187">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -288,56 +288,56 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  187</span>    {</div>
-<div class="line"><span class="lineno">  188</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a>();</div>
-<div class="line"><span class="lineno">  189</span> </div>
-<div class="line"><span class="lineno">  190</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a> = std::make_unique&lt;LootStore&gt;(<span class="stringliteral">&quot;test_loot_template&quot;</span>, <span class="stringliteral">&quot;entry&quot;</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  191</span> </div>
-<div class="line"><span class="lineno">  192</span>        <span class="comment">// Same numeric ID holds a quest drop in Store, but only a normal drop in LootTemplates_Reference.</span></div>
-<div class="line"><span class="lineno">  193</span>        <span class="keyword">auto</span>* collidingStoreTemplate = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
-<div class="line"><span class="lineno">  194</span>        collidingStoreTemplate-&gt;AddEntry(</div>
-<div class="line"><span class="lineno">  195</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_COLLIDING_QUEST_ITEM_ID, 0, 100.0f, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  196</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a>-&gt;m_LootTemplates[TEST_COLLIDING_ID] = collidingStoreTemplate;</div>
-<div class="line"><span class="lineno">  197</span> </div>
-<div class="line"><span class="lineno">  198</span>        <span class="keyword">auto</span>* collidingRefTemplate = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
-<div class="line"><span class="lineno">  199</span>        collidingRefTemplate-&gt;AddEntry(</div>
-<div class="line"><span class="lineno">  200</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_NORMAL_ITEM_ID, 0, 100.0f, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  201</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_COLLIDING_ID, collidingRefTemplate);</div>
-<div class="line"><span class="lineno">  202</span> </div>
-<div class="line"><span class="lineno">  203</span>        <span class="comment">// Direct quest item inside a reference template.</span></div>
-<div class="line"><span class="lineno">  204</span>        <span class="keyword">auto</span>* directQuestRef = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
-<div class="line"><span class="lineno">  205</span>        directQuestRef-&gt;AddEntry(</div>
-<div class="line"><span class="lineno">  206</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_REF_QUEST_ITEM_ID, 0, 100.0f, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  207</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_REF_QUEST_DIRECT_ID, directQuestRef);</div>
-<div class="line"><span class="lineno">  208</span> </div>
-<div class="line"><span class="lineno">  209</span>        <span class="comment">// Grouped quest item inside a nested reference template.</span></div>
-<div class="line"><span class="lineno">  210</span>        <span class="keyword">auto</span>* groupedQuestRef = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
-<div class="line"><span class="lineno">  211</span>        groupedQuestRef-&gt;AddEntry(</div>
-<div class="line"><span class="lineno">  212</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_REF_QUEST_ITEM_ID, 0, 0.0f, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 1, 1, 1));</div>
-<div class="line"><span class="lineno">  213</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_REF_QUEST_GROUPED_ID, groupedQuestRef);</div>
-<div class="line"><span class="lineno">  214</span> </div>
-<div class="line"><span class="lineno">  215</span>        <span class="keyword">auto</span>* nestedRef = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
-<div class="line"><span class="lineno">  216</span>        nestedRef-&gt;AddEntry(</div>
-<div class="line"><span class="lineno">  217</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(1, TEST_REF_QUEST_GROUPED_ID, 100.0f, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  218</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_REF_NESTED_ID, nestedRef);</div>
-<div class="line"><span class="lineno">  219</span> </div>
-<div class="line"><span class="lineno">  220</span>        <span class="comment">// Ungrouped references in Store.</span></div>
-<div class="line"><span class="lineno">  221</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_UNGROUPED_COLLIDING_LOOT, TEST_COLLIDING_ID, 100.0f, 0);</div>
-<div class="line"><span class="lineno">  222</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_UNGROUPED_REF_QUEST_LOOT, TEST_REF_QUEST_DIRECT_ID, 100.0f, 0);</div>
-<div class="line"><span class="lineno">  223</span> </div>
-<div class="line"><span class="lineno">  224</span>        <span class="comment">// Explicitly-chanced grouped references in Store.</span></div>
-<div class="line"><span class="lineno">  225</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EXPLICIT_GROUP_COLLIDING_LOOT, TEST_COLLIDING_ID, 50.0f, 1);</div>
-<div class="line"><span class="lineno">  226</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EXPLICIT_GROUP_REF_QUEST_LOOT, TEST_REF_NESTED_ID, 50.0f, 1);</div>
-<div class="line"><span class="lineno">  227</span> </div>
-<div class="line"><span class="lineno">  228</span>        <span class="comment">// Equal-chanced grouped references in Store.</span></div>
-<div class="line"><span class="lineno">  229</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EQUAL_GROUP_COLLIDING_LOOT, TEST_COLLIDING_ID, 0.0f, 1);</div>
-<div class="line"><span class="lineno">  230</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EQUAL_GROUP_REF_QUEST_LOOT, TEST_REF_NESTED_ID, 0.0f, 1);</div>
-<div class="line"><span class="lineno">  231</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>    {</div>
+<div class="line"><span class="lineno">  189</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a>();</div>
+<div class="line"><span class="lineno">  190</span> </div>
+<div class="line"><span class="lineno">  191</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a> = std::make_unique&lt;LootStore&gt;(<span class="stringliteral">&quot;test_loot_template&quot;</span>, <span class="stringliteral">&quot;entry&quot;</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>        <span class="comment">// Same numeric ID holds a quest drop in Store, but only a normal drop in LootTemplates_Reference.</span></div>
+<div class="line"><span class="lineno">  194</span>        <span class="keyword">auto</span>* collidingStoreTemplate = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
+<div class="line"><span class="lineno">  195</span>        collidingStoreTemplate-&gt;AddEntry(</div>
+<div class="line"><span class="lineno">  196</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_COLLIDING_QUEST_ITEM_ID, 0, 100.0f, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  197</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a>-&gt;_lootTemplates[TEST_COLLIDING_ID] = collidingStoreTemplate;</div>
+<div class="line"><span class="lineno">  198</span> </div>
+<div class="line"><span class="lineno">  199</span>        <span class="keyword">auto</span>* collidingRefTemplate = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
+<div class="line"><span class="lineno">  200</span>        collidingRefTemplate-&gt;AddEntry(</div>
+<div class="line"><span class="lineno">  201</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_NORMAL_ITEM_ID, 0, 100.0f, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  202</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_COLLIDING_ID, collidingRefTemplate);</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span>        <span class="comment">// Direct quest item inside a reference template.</span></div>
+<div class="line"><span class="lineno">  205</span>        <span class="keyword">auto</span>* directQuestRef = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
+<div class="line"><span class="lineno">  206</span>        directQuestRef-&gt;AddEntry(</div>
+<div class="line"><span class="lineno">  207</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_REF_QUEST_ITEM_ID, 0, 100.0f, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  208</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_REF_QUEST_DIRECT_ID, directQuestRef);</div>
+<div class="line"><span class="lineno">  209</span> </div>
+<div class="line"><span class="lineno">  210</span>        <span class="comment">// Grouped quest item inside a nested reference template.</span></div>
+<div class="line"><span class="lineno">  211</span>        <span class="keyword">auto</span>* groupedQuestRef = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
+<div class="line"><span class="lineno">  212</span>        groupedQuestRef-&gt;AddEntry(</div>
+<div class="line"><span class="lineno">  213</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(TEST_REF_QUEST_ITEM_ID, 0, 0.0f, <span class="keyword">true</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 1, 1, 1));</div>
+<div class="line"><span class="lineno">  214</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_REF_QUEST_GROUPED_ID, groupedQuestRef);</div>
+<div class="line"><span class="lineno">  215</span> </div>
+<div class="line"><span class="lineno">  216</span>        <span class="keyword">auto</span>* nestedRef = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a>();</div>
+<div class="line"><span class="lineno">  217</span>        nestedRef-&gt;AddEntry(</div>
+<div class="line"><span class="lineno">  218</span>            <span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(1, TEST_REF_QUEST_GROUPED_ID, 100.0f, <span class="keyword">false</span>, <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#aa7ea1b1c5f83714142d0ab23ddea3b44a560af9c60a98958fda2a2a8a5f97a214">LOOT_MODE_DEFAULT</a>, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  219</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">AddReferenceTemplate</a>(TEST_REF_NESTED_ID, nestedRef);</div>
+<div class="line"><span class="lineno">  220</span> </div>
+<div class="line"><span class="lineno">  221</span>        <span class="comment">// Ungrouped references in Store.</span></div>
+<div class="line"><span class="lineno">  222</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_UNGROUPED_COLLIDING_LOOT, TEST_COLLIDING_ID, 100.0f, 0);</div>
+<div class="line"><span class="lineno">  223</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_UNGROUPED_REF_QUEST_LOOT, TEST_REF_QUEST_DIRECT_ID, 100.0f, 0);</div>
+<div class="line"><span class="lineno">  224</span> </div>
+<div class="line"><span class="lineno">  225</span>        <span class="comment">// Explicitly-chanced grouped references in Store.</span></div>
+<div class="line"><span class="lineno">  226</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EXPLICIT_GROUP_COLLIDING_LOOT, TEST_COLLIDING_ID, 50.0f, 1);</div>
+<div class="line"><span class="lineno">  227</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EXPLICIT_GROUP_REF_QUEST_LOOT, TEST_REF_NESTED_ID, 50.0f, 1);</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>        <span class="comment">// Equal-chanced grouped references in Store.</span></div>
+<div class="line"><span class="lineno">  230</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EQUAL_GROUP_COLLIDING_LOOT, TEST_COLLIDING_ID, 0.0f, 1);</div>
+<div class="line"><span class="lineno">  231</span>        <a class="code hl_function" href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">AddStoreReference</a>(TEST_EQUAL_GROUP_REF_QUEST_LOOT, TEST_REF_NESTED_ID, 0.0f, 1);</div>
+<div class="line"><span class="lineno">  232</span>    }</div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_a8ae97cc2fe6cec6678fc68828bb78311"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a></div><div class="ttdeci">void SetUp() override</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:37</div></div>
-<div class="ttc" id="aclassLootQuestReferenceTest_html_accf12af8cfc7a9599369adad78493e86"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">LootQuestReferenceTest::AddReferenceTemplate</a></div><div class="ttdeci">void AddReferenceTemplate(uint32 refId, LootTemplate *tmpl)</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:256</div></div>
-<div class="ttc" id="aclassLootQuestReferenceTest_html_ad28f1f55d7ed84b3de77698ab3e915f9"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">LootQuestReferenceTest::AddStoreReference</a></div><div class="ttdeci">void AddStoreReference(uint32 lootId, int32 refId, float chance, uint8 groupId)</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:262</div></div>
+<div class="ttc" id="aclassLootQuestReferenceTest_html_accf12af8cfc7a9599369adad78493e86"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#accf12af8cfc7a9599369adad78493e86">LootQuestReferenceTest::AddReferenceTemplate</a></div><div class="ttdeci">void AddReferenceTemplate(uint32 refId, LootTemplate *tmpl)</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:257</div></div>
+<div class="ttc" id="aclassLootQuestReferenceTest_html_ad28f1f55d7ed84b3de77698ab3e915f9"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#ad28f1f55d7ed84b3de77698ab3e915f9">LootQuestReferenceTest::AddStoreReference</a></div><div class="ttdeci">void AddStoreReference(uint32 lootId, int32 refId, float chance, uint8 groupId)</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:263</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00256">AddReferenceTemplate()</a>, <a class="el" href="../../#l00262">AddStoreReference()</a>, <a class="el" href="../../#l00043">LOOT_MODE_DEFAULT</a>, <a class="el" href="../../#l00037">IntegrationTestFixture::SetUp()</a>, and <a class="el" href="../../#l00269">Store</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00257">AddReferenceTemplate()</a>, <a class="el" href="../../#l00263">AddStoreReference()</a>, <a class="el" href="../../#l00043">LOOT_MODE_DEFAULT</a>, <a class="el" href="../../#l00037">IntegrationTestFixture::SetUp()</a>, and <a class="el" href="../../#l00270">Store</a>.</p>
 
 </div>
 </div>
@@ -363,33 +363,33 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  234</span>    {</div>
-<div class="line"><span class="lineno">  235</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#ac16c4199f3a85012cf46b13179c72123">QuestRegistered</a>)</div>
-<div class="line"><span class="lineno">  236</span>        {</div>
-<div class="line"><span class="lineno">  237</span>            <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;RemoveQuestTemplateForTest(TEST_QUEST_ID);</div>
-<div class="line"><span class="lineno">  238</span>            <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#ac16c4199f3a85012cf46b13179c72123">QuestRegistered</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  239</span>        }</div>
-<div class="line"><span class="lineno">  240</span> </div>
-<div class="line"><span class="lineno">  241</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> refId : <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">AddedReferenceIds</a>)</div>
-<div class="line"><span class="lineno">  242</span>        {</div>
-<div class="line"><span class="lineno">  243</span>            <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>.find(refId);</div>
-<div class="line"><span class="lineno">  244</span>            <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>.end())</div>
-<div class="line"><span class="lineno">  245</span>                <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  246</span> </div>
-<div class="line"><span class="lineno">  247</span>            <span class="keyword">delete</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">  248</span>            <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8">m_LootTemplates</a>.erase(itr);</div>
-<div class="line"><span class="lineno">  249</span>        }</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">AddedReferenceIds</a>.clear();</div>
-<div class="line"><span class="lineno">  252</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a>.reset();</div>
-<div class="line"><span class="lineno">  253</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a>();</div>
-<div class="line"><span class="lineno">  254</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  235</span>    {</div>
+<div class="line"><span class="lineno">  236</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#ac16c4199f3a85012cf46b13179c72123">QuestRegistered</a>)</div>
+<div class="line"><span class="lineno">  237</span>        {</div>
+<div class="line"><span class="lineno">  238</span>            <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;RemoveQuestTemplateForTest(TEST_QUEST_ID);</div>
+<div class="line"><span class="lineno">  239</span>            <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#ac16c4199f3a85012cf46b13179c72123">QuestRegistered</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  240</span>        }</div>
+<div class="line"><span class="lineno">  241</span> </div>
+<div class="line"><span class="lineno">  242</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> refId : <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">AddedReferenceIds</a>)</div>
+<div class="line"><span class="lineno">  243</span>        {</div>
+<div class="line"><span class="lineno">  244</span>            <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>.find(refId);</div>
+<div class="line"><span class="lineno">  245</span>            <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>.end())</div>
+<div class="line"><span class="lineno">  246</span>                <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  247</span> </div>
+<div class="line"><span class="lineno">  248</span>            <span class="keyword">delete</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">  249</span>            <a class="code hl_variable" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>.<a class="code hl_variable" href="../../d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">_lootTemplates</a>.erase(itr);</div>
+<div class="line"><span class="lineno">  250</span>        }</div>
+<div class="line"><span class="lineno">  251</span> </div>
+<div class="line"><span class="lineno">  252</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a537970efddeec4be7d7acfc77f3d76fc">AddedReferenceIds</a>.clear();</div>
+<div class="line"><span class="lineno">  253</span>        <a class="code hl_variable" href="../../da/dea/classLootQuestReferenceTest.html#a97dc9e3daa555a3e3e804906e3053bee">Store</a>.reset();</div>
+<div class="line"><span class="lineno">  254</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a>();</div>
+<div class="line"><span class="lineno">  255</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1835</div></div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1844</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_abd9650e94915e9c9b2c00d0f5883012a"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a></div><div class="ttdeci">void TearDown() override</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:59</div></div>
-<div class="ttc" id="aclassLootQuestReferenceTest_html_ac16c4199f3a85012cf46b13179c72123"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#ac16c4199f3a85012cf46b13179c72123">LootQuestReferenceTest::QuestRegistered</a></div><div class="ttdeci">bool QuestRegistered</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:271</div></div>
+<div class="ttc" id="aclassLootQuestReferenceTest_html_ac16c4199f3a85012cf46b13179c72123"><div class="ttname"><a href="../../da/dea/classLootQuestReferenceTest.html#ac16c4199f3a85012cf46b13179c72123">LootQuestReferenceTest::QuestRegistered</a></div><div class="ttdeci">bool QuestRegistered</div><div class="ttdef"><b>Definition</b> LootMgrTest.cpp:272</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00270">AddedReferenceIds</a>, <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>, <a class="el" href="../../#l00250">LootStore::m_LootTemplates</a>, <a class="el" href="../../#l00271">QuestRegistered</a>, <a class="el" href="../../#l01835">sObjectMgr</a>, <a class="el" href="../../#l00269">Store</a>, and <a class="el" href="../../#l00059">IntegrationTestFixture::TearDown()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00075">LootStore::_lootTemplates</a>, <a class="el" href="../../#l00271">AddedReferenceIds</a>, <a class="el" href="../../d8/d03/LootMgr_8cpp.html#a556a2458977647462ba38f61da196218">LootTemplates_Reference</a>, <a class="el" href="../../#l00272">QuestRegistered</a>, <a class="el" href="../../#l01844">sObjectMgr</a>, <a class="el" href="../../#l00270">Store</a>, and <a class="el" href="../../#l00059">IntegrationTestFixture::TearDown()</a>.</p>
 
 </div>
 </div>
@@ -414,7 +414,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00256">AddReferenceTemplate()</a>, and <a class="el" href="../../#l00233">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00257">AddReferenceTemplate()</a>, and <a class="el" href="../../#l00234">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -437,9 +437,9 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  271</span>{<span class="keyword">false</span>};</div>
+<div class="fragment"><div class="line"><span class="lineno">  272</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00233">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00234">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -463,7 +463,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00262">AddStoreReference()</a>, <a class="el" href="../../#l00186">SetUp()</a>, and <a class="el" href="../../#l00233">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00263">AddStoreReference()</a>, <a class="el" href="../../#l00187">SetUp()</a>, and <a class="el" href="../../#l00234">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -476,7 +476,7 @@ Protected Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../da/dea/classLootQuestReferenceTest.html">LootQuestReferenceTest</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:25 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

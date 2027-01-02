@@ -163,17 +163,17 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  674</span>    {</div>
-<div class="line"><span class="lineno">  675</span>        <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a> = dir.string();</div>
-<div class="line"><span class="lineno">  676</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>.back() != <span class="charliteral">&#39;/&#39;</span>)</div>
-<div class="line"><span class="lineno">  677</span>            <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>.push_back(<span class="charliteral">&#39;/&#39;</span>);</div>
-<div class="line"><span class="lineno">  678</span> </div>
-<div class="line"><span class="lineno">  679</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">GridTerrainLoader::ResetTileCache</a>();</div>
-<div class="line"><span class="lineno">  680</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  690</span>    {</div>
+<div class="line"><span class="lineno">  691</span>        <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a> = dir.string();</div>
+<div class="line"><span class="lineno">  692</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>.back() != <span class="charliteral">&#39;/&#39;</span>)</div>
+<div class="line"><span class="lineno">  693</span>            <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>.push_back(<span class="charliteral">&#39;/&#39;</span>);</div>
+<div class="line"><span class="lineno">  694</span> </div>
+<div class="line"><span class="lineno">  695</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">GridTerrainLoader::ResetTileCache</a>();</div>
+<div class="line"><span class="lineno">  696</span>    }</div>
 <div class="ttc" id="aclassGridTerrainLoader_html_a273d022f16d4408b9ed55094bfab3a71"><div class="ttname"><a href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">GridTerrainLoader::ResetTileCache</a></div><div class="ttdeci">static void ResetTileCache()</div><div class="ttdef"><b>Definition</b> GridTerrainLoader.cpp:300</div></div>
-<div class="ttc" id="aclassMapGridIntegrationTest_html_a0c660a32b3097307ef7ae6587fc12464"><div class="ttname"><a href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">MapGridIntegrationTest::_dataPath</a></div><div class="ttdeci">std::string _dataPath</div><div class="ttdef"><b>Definition</b> MapGridPerformanceTest.cpp:684</div></div>
+<div class="ttc" id="aclassMapGridIntegrationTest_html_a0c660a32b3097307ef7ae6587fc12464"><div class="ttname"><a href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">MapGridIntegrationTest::_dataPath</a></div><div class="ttdeci">std::string _dataPath</div><div class="ttdef"><b>Definition</b> MapGridPerformanceTest.cpp:700</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00684">_dataPath</a>, and <a class="el" href="../../#l00300">GridTerrainLoader::ResetTileCache()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00700">_dataPath</a>, and <a class="el" href="../../#l00300">GridTerrainLoader::ResetTileCache()</a>.</p>
 
 </div>
 </div>
@@ -199,30 +199,30 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  649</span>    {</div>
-<div class="line"><span class="lineno">  650</span>        <a class="code hl_function" href="../../d2/d17/classTestMap.html#a2a117f615eafa6336e09defee91574b5">TestMap::EnsureDBC</a>();</div>
-<div class="line"><span class="lineno">  651</span> </div>
-<div class="line"><span class="lineno">  652</span>        <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#ada708631ca0b7e075c509301c9b05c52">_previousWorld</a> = std::move(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>);</div>
-<div class="line"><span class="lineno">  653</span>        <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a> = new ::testing::NiceMock&lt;WorldMock&gt;();</div>
-<div class="line"><span class="lineno">  654</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, GetDataPath())</div>
-<div class="line"><span class="lineno">  655</span>            .WillByDefault(::testing::ReturnRef(<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>));</div>
-<div class="line"><span class="lineno">  656</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, getBoolConfig(::testing::_))</div>
-<div class="line"><span class="lineno">  657</span>            .WillByDefault(::testing::Return(<span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  658</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, getIntConfig(::testing::_))</div>
-<div class="line"><span class="lineno">  659</span>            .WillByDefault(::testing::Return(0));</div>
-<div class="line"><span class="lineno">  660</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, getFloatConfig(::testing::_))</div>
-<div class="line"><span class="lineno">  661</span>            .WillByDefault(::testing::Return(<a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a22c041da6769a0cb3ef89726dd33981d">DEFAULT_VISIBILITY_DISTANCE</a>));</div>
-<div class="line"><span class="lineno">  662</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>.reset(<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>);</div>
-<div class="line"><span class="lineno">  663</span> </div>
-<div class="line"><span class="lineno">  664</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">GridTerrainLoader::ResetTileCache</a>();</div>
-<div class="line"><span class="lineno">  665</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  665</span>    {</div>
+<div class="line"><span class="lineno">  666</span>        <a class="code hl_function" href="../../d2/d17/classTestMap.html#a2a117f615eafa6336e09defee91574b5">TestMap::EnsureDBC</a>();</div>
+<div class="line"><span class="lineno">  667</span> </div>
+<div class="line"><span class="lineno">  668</span>        <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#ada708631ca0b7e075c509301c9b05c52">_previousWorld</a> = std::move(<a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>);</div>
+<div class="line"><span class="lineno">  669</span>        <a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a> = new ::testing::NiceMock&lt;WorldMock&gt;();</div>
+<div class="line"><span class="lineno">  670</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, GetDataPath())</div>
+<div class="line"><span class="lineno">  671</span>            .WillByDefault(::testing::ReturnRef(<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">_dataPath</a>));</div>
+<div class="line"><span class="lineno">  672</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, getBoolConfig(::testing::_))</div>
+<div class="line"><span class="lineno">  673</span>            .WillByDefault(::testing::Return(<span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  674</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, getIntConfig(::testing::_))</div>
+<div class="line"><span class="lineno">  675</span>            .WillByDefault(::testing::Return(0));</div>
+<div class="line"><span class="lineno">  676</span>        ON_CALL(*<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>, getFloatConfig(::testing::_))</div>
+<div class="line"><span class="lineno">  677</span>            .WillByDefault(::testing::Return(<a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a22c041da6769a0cb3ef89726dd33981d">DEFAULT_VISIBILITY_DISTANCE</a>));</div>
+<div class="line"><span class="lineno">  678</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a>.reset(<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">_worldMock</a>);</div>
+<div class="line"><span class="lineno">  679</span> </div>
+<div class="line"><span class="lineno">  680</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">GridTerrainLoader::ResetTileCache</a>();</div>
+<div class="line"><span class="lineno">  681</span>    }</div>
 <div class="ttc" id="aObjectDefines_8h_html_a22c041da6769a0cb3ef89726dd33981d"><div class="ttname"><a href="../../df/d14/ObjectDefines_8h.html#a22c041da6769a0cb3ef89726dd33981d">DEFAULT_VISIBILITY_DISTANCE</a></div><div class="ttdeci">#define DEFAULT_VISIBILITY_DISTANCE</div><div class="ttdef"><b>Definition</b> ObjectDefines.h:40</div></div>
-<div class="ttc" id="aclassMapGridIntegrationTest_html_ada708631ca0b7e075c509301c9b05c52"><div class="ttname"><a href="../../db/d55/classMapGridIntegrationTest.html#ada708631ca0b7e075c509301c9b05c52">MapGridIntegrationTest::_previousWorld</a></div><div class="ttdeci">std::unique_ptr&lt; IWorld &gt; _previousWorld</div><div class="ttdef"><b>Definition</b> MapGridPerformanceTest.cpp:682</div></div>
-<div class="ttc" id="aclassMapGridIntegrationTest_html_af6dc8cd84c718e896c2cf6ffcc9d7809"><div class="ttname"><a href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">MapGridIntegrationTest::_worldMock</a></div><div class="ttdeci">::testing::NiceMock&lt; WorldMock &gt; * _worldMock</div><div class="ttdef"><b>Definition</b> MapGridPerformanceTest.cpp:683</div></div>
+<div class="ttc" id="aclassMapGridIntegrationTest_html_ada708631ca0b7e075c509301c9b05c52"><div class="ttname"><a href="../../db/d55/classMapGridIntegrationTest.html#ada708631ca0b7e075c509301c9b05c52">MapGridIntegrationTest::_previousWorld</a></div><div class="ttdeci">std::unique_ptr&lt; IWorld &gt; _previousWorld</div><div class="ttdef"><b>Definition</b> MapGridPerformanceTest.cpp:698</div></div>
+<div class="ttc" id="aclassMapGridIntegrationTest_html_af6dc8cd84c718e896c2cf6ffcc9d7809"><div class="ttname"><a href="../../db/d55/classMapGridIntegrationTest.html#af6dc8cd84c718e896c2cf6ffcc9d7809">MapGridIntegrationTest::_worldMock</a></div><div class="ttdeci">::testing::NiceMock&lt; WorldMock &gt; * _worldMock</div><div class="ttdef"><b>Definition</b> MapGridPerformanceTest.cpp:699</div></div>
 <div class="ttc" id="aclassTestMap_html_a2a117f615eafa6336e09defee91574b5"><div class="ttname"><a href="../../d2/d17/classTestMap.html#a2a117f615eafa6336e09defee91574b5">TestMap::EnsureDBC</a></div><div class="ttdeci">static void EnsureDBC()</div><div class="ttdef"><b>Definition</b> TestMap.cpp:48</div></div>
 <div class="ttc" id="agroup__world_html_ga05dfb35c344e5b947a19e4284e7f5fa7"><div class="ttname"><a href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a></div><div class="ttdeci">#define sWorld</div><div class="ttdef"><b>Definition</b> World.h:345</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00684">_dataPath</a>, <a class="el" href="../../#l00682">_previousWorld</a>, <a class="el" href="../../#l00683">_worldMock</a>, <a class="el" href="../../#l00040">DEFAULT_VISIBILITY_DISTANCE</a>, <a class="el" href="../../#l00048">TestMap::EnsureDBC()</a>, <a class="el" href="../../#l00300">GridTerrainLoader::ResetTileCache()</a>, and <a class="el" href="../../#l00345">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00700">_dataPath</a>, <a class="el" href="../../#l00698">_previousWorld</a>, <a class="el" href="../../#l00699">_worldMock</a>, <a class="el" href="../../#l00040">DEFAULT_VISIBILITY_DISTANCE</a>, <a class="el" href="../../#l00048">TestMap::EnsureDBC()</a>, <a class="el" href="../../#l00300">GridTerrainLoader::ResetTileCache()</a>, and <a class="el" href="../../#l00345">sWorld</a>.</p>
 
 </div>
 </div>
@@ -248,12 +248,12 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  668</span>    {</div>
-<div class="line"><span class="lineno">  669</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">GridTerrainLoader::ResetTileCache</a>();</div>
-<div class="line"><span class="lineno">  670</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a> = std::move(<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#ada708631ca0b7e075c509301c9b05c52">_previousWorld</a>);</div>
-<div class="line"><span class="lineno">  671</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  684</span>    {</div>
+<div class="line"><span class="lineno">  685</span>        <a class="code hl_function" href="../../d5/d61/classGridTerrainLoader.html#a273d022f16d4408b9ed55094bfab3a71">GridTerrainLoader::ResetTileCache</a>();</div>
+<div class="line"><span class="lineno">  686</span>        <a class="code hl_define" href="../../df/d17/group__world.html#ga05dfb35c344e5b947a19e4284e7f5fa7">sWorld</a> = std::move(<a class="code hl_variable" href="../../db/d55/classMapGridIntegrationTest.html#ada708631ca0b7e075c509301c9b05c52">_previousWorld</a>);</div>
+<div class="line"><span class="lineno">  687</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00682">_previousWorld</a>, <a class="el" href="../../#l00300">GridTerrainLoader::ResetTileCache()</a>, and <a class="el" href="../../#l00345">sWorld</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00698">_previousWorld</a>, <a class="el" href="../../#l00300">GridTerrainLoader::ResetTileCache()</a>, and <a class="el" href="../../#l00345">sWorld</a>.</p>
 
 </div>
 </div>
@@ -277,9 +277,9 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  684</span>{<span class="stringliteral">&quot;./&quot;</span>};</div>
+<div class="fragment"><div class="line"><span class="lineno">  700</span>{<span class="stringliteral">&quot;./&quot;</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00673">SetDataPath()</a>, and <a class="el" href="../../#l00648">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00689">SetDataPath()</a>, and <a class="el" href="../../#l00664">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -303,7 +303,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00648">SetUp()</a>, and <a class="el" href="../../#l00667">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00664">SetUp()</a>, and <a class="el" href="../../#l00683">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -326,9 +326,9 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  683</span>{<span class="keyword">nullptr</span>};</div>
+<div class="fragment"><div class="line"><span class="lineno">  699</span>{<span class="keyword">nullptr</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00648">SetUp()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00664">SetUp()</a>.</p>
 
 </div>
 </div>
@@ -341,7 +341,7 @@ Protected Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d55/classMapGridIntegrationTest.html">MapGridIntegrationTest</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:26 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

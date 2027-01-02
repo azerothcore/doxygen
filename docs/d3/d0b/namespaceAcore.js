@@ -277,6 +277,7 @@ var namespaceAcore =
     [ "Find", "d3/d0b/namespaceAcore.html#a6c4691a788e1b4403de11caa6a13222d", null ],
     [ "Find", "d3/d0b/namespaceAcore.html#a339e193b2696d368e3fd5ba8ac348ba9", null ],
     [ "for_each", "d3/d0b/namespaceAcore.html#a63f3ebca59abc8aeb41648f6f79da7f3", null ],
+    [ "GetSessionDbLocaleIndex", "d3/d0b/namespaceAcore.html#a1d44d6e277b4a79c0c050d8274d3217e", null ],
     [ "Insert", "d3/d0b/namespaceAcore.html#ae7e83af9675f10ea565b725be25b8c5e", null ],
     [ "Insert", "d3/d0b/namespaceAcore.html#a5f6cfb84d3b9010f1cccee55575aeb8f", null ],
     [ "Insert", "d3/d0b/namespaceAcore.html#a9ef193f0c3493fdaeeaa5b0816714d1c", null ],

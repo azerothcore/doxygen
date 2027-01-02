@@ -2,6 +2,7 @@ var classSpellExecuteLogTest =
 [
     [ "AddSpellLoot", "db/dcc/classSpellExecuteLogTest.html#a741ac2fb32b7de51c594d4cbb6a6417d", null ],
     [ "AttachSummonedPet", "db/dcc/classSpellExecuteLogTest.html#ace28a77bb1d70bb080cf7594a9971a81", null ],
+    [ "ExpectSingleCreateItemLog", "db/dcc/classSpellExecuteLogTest.html#acbe4b30e6da2b5f7d0ff895072a7a6c9", null ],
     [ "SetUp", "db/dcc/classSpellExecuteLogTest.html#a06fee4736b605effc01b3db55afccda3", null ],
     [ "TearDown", "db/dcc/classSpellExecuteLogTest.html#a12669469a60054d704ce05aa4f4bae09", null ],
     [ "_addedSpellLoots", "db/dcc/classSpellExecuteLogTest.html#a07144308232d129572f79898f96f0435", null ],

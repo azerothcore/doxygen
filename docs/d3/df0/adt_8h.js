@@ -3,6 +3,7 @@ var adt_8h =
     [ "adt_MCVT", "d0/d3e/classadt__MCVT.html", "d0/d3e/classadt__MCVT" ],
     [ "adt_MCLQ", "d4/da8/classadt__MCLQ.html", "d4/da8/classadt__MCLQ" ],
     [ "adt_MCLQ::liquid_data", "d1/df4/structadt__MCLQ_1_1liquid__data.html", "d1/df4/structadt__MCLQ_1_1liquid__data" ],
+    [ "adt_MCLQ_block", "dd/d3c/structadt__MCLQ__block.html", "dd/d3c/structadt__MCLQ__block" ],
     [ "adt_MCNK", "de/dc1/classadt__MCNK.html", "de/dc1/classadt__MCNK" ],
     [ "adt_MCIN", "d8/d83/classadt__MCIN.html", "d8/d83/classadt__MCIN" ],
     [ "adt_MCIN::adt_CELLS", "d4/d78/structadt__MCIN_1_1adt__CELLS.html", "d4/d78/structadt__MCIN_1_1adt__CELLS" ],

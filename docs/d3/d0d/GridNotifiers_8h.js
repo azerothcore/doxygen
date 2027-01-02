@@ -89,5 +89,6 @@ var GridNotifiers_8h =
       [ "All", "d3/d0d/GridNotifiers_8h.html#a707574f70dccac2c48163c9083e774bbab1c94ca2fbc3e78fc30069c8d0f01680", null ],
       [ "OwnTeam", "d3/d0d/GridNotifiers_8h.html#a707574f70dccac2c48163c9083e774bbae8d17c0da74738394ddb55b65c299180", null ],
       [ "OtherTeam", "d3/d0d/GridNotifiers_8h.html#a707574f70dccac2c48163c9083e774bba58d73ba5fe6ea145152a6c1e5018f0a7", null ]
-    ] ]
+    ] ],
+    [ "GetSessionDbLocaleIndex", "d3/d0d/GridNotifiers_8h.html#a1d44d6e277b4a79c0c050d8274d3217e", null ]
 ];

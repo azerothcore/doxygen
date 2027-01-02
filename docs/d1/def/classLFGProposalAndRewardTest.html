@@ -217,35 +217,35 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  281</span>    {</div>
-<div class="line"><span class="lineno">  282</span>        <a class="code hl_struct" href="../../da/db5/structlfg_1_1LfgProposal.html">lfg::LfgProposal</a> prop(SPECIFIC_DUNGEON);</div>
-<div class="line"><span class="lineno">  283</span>        prop.isNew = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  284</span>        prop.group = grp-&gt;GetGUID();</div>
-<div class="line"><span class="lineno">  285</span>        prop.leader = members.front()-&gt;GetGUID();</div>
-<div class="line"><span class="lineno">  286</span>        prop.queues = <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a>(grp-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  287</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* p : members)</div>
-<div class="line"><span class="lineno">  288</span>        {</div>
-<div class="line"><span class="lineno">  289</span>            <a class="code hl_struct" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html">lfg::LfgProposalPlayer</a>&amp; pp = prop.players[p-&gt;GetGUID()];</div>
-<div class="line"><span class="lineno">  290</span>            pp.<a class="code hl_variable" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a54ab4a0f32cc3abc7489fc9c3655fe99">role</a> = <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a>;</div>
-<div class="line"><span class="lineno">  291</span>            pp.<a class="code hl_variable" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#acbf0ce1e12307569487096dc5ca544a6">accept</a> = p == members.back() ? <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2f2c28e4e9ecf4a98d75b74d622161c5a867e512f38813d5c2df36fb428caf084">lfg::LFG_ANSWER_PENDING</a> : <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2f2c28e4e9ecf4a98d75b74d622161c5a07e18fcf478fdfb16df41e18db0e400e">lfg::LFG_ANSWER_AGREE</a>;</div>
-<div class="line"><span class="lineno">  292</span>            pp.<a class="code hl_variable" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a900f24e9caaa1569eeea93b4284139a1">group</a> = grp-&gt;GetGUID();</div>
-<div class="line"><span class="lineno">  293</span>        }</div>
-<div class="line"><span class="lineno">  294</span>        LfgPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  295</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;UpdateProposal(<a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;AddProposal(prop), members.back()-&gt;GetGUID(), <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  296</span>    }</div>
-<div class="ttc" id="aLFGMgr_8h_html_a9876016115774ddaf27fca5cc9adb96e"><div class="ttname"><a href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a></div><div class="ttdeci">#define sLFGMgr</div><div class="ttdef"><b>Definition</b> LFGMgr.h:709</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1065</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  282</span>    {</div>
+<div class="line"><span class="lineno">  283</span>        <a class="code hl_struct" href="../../da/db5/structlfg_1_1LfgProposal.html">lfg::LfgProposal</a> prop(SPECIFIC_DUNGEON);</div>
+<div class="line"><span class="lineno">  284</span>        prop.isNew = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  285</span>        prop.group = grp-&gt;GetGUID();</div>
+<div class="line"><span class="lineno">  286</span>        prop.leader = members.front()-&gt;GetGUID();</div>
+<div class="line"><span class="lineno">  287</span>        prop.queues = <a class="code hl_class" href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a>(grp-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  288</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* p : members)</div>
+<div class="line"><span class="lineno">  289</span>        {</div>
+<div class="line"><span class="lineno">  290</span>            <a class="code hl_struct" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html">lfg::LfgProposalPlayer</a>&amp; pp = prop.players[p-&gt;GetGUID()];</div>
+<div class="line"><span class="lineno">  291</span>            pp.<a class="code hl_variable" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a54ab4a0f32cc3abc7489fc9c3655fe99">role</a> = <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a>;</div>
+<div class="line"><span class="lineno">  292</span>            pp.<a class="code hl_variable" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#acbf0ce1e12307569487096dc5ca544a6">accept</a> = p == members.back() ? <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2f2c28e4e9ecf4a98d75b74d622161c5a867e512f38813d5c2df36fb428caf084">lfg::LFG_ANSWER_PENDING</a> : <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2f2c28e4e9ecf4a98d75b74d622161c5a07e18fcf478fdfb16df41e18db0e400e">lfg::LFG_ANSWER_AGREE</a>;</div>
+<div class="line"><span class="lineno">  293</span>            pp.<a class="code hl_variable" href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a900f24e9caaa1569eeea93b4284139a1">group</a> = grp-&gt;GetGUID();</div>
+<div class="line"><span class="lineno">  294</span>        }</div>
+<div class="line"><span class="lineno">  295</span>        LfgPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  296</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;UpdateProposal(<a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;AddProposal(prop), members.back()-&gt;GetGUID(), <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  297</span>    }</div>
+<div class="ttc" id="aLFGMgr_8h_html_a9876016115774ddaf27fca5cc9adb96e"><div class="ttname"><a href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a></div><div class="ttdeci">#define sLFGMgr</div><div class="ttdef"><b>Definition</b> LFGMgr.h:714</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1066</div></div>
 <div class="ttc" id="aclasslfg_1_1Lfg5Guids_html"><div class="ttname"><a href="../../da/de4/classlfg_1_1Lfg5Guids.html">lfg::Lfg5Guids</a></div><div class="ttdef"><b>Definition</b> LFG.h:122</div></div>
 <div class="ttc" id="anamespacelfg_html_a2f2c28e4e9ecf4a98d75b74d622161c5a07e18fcf478fdfb16df41e18db0e400e"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a2f2c28e4e9ecf4a98d75b74d622161c5a07e18fcf478fdfb16df41e18db0e400e">lfg::LFG_ANSWER_AGREE</a></div><div class="ttdeci">@ LFG_ANSWER_AGREE</div><div class="ttdef"><b>Definition</b> LFG.h:100</div></div>
 <div class="ttc" id="anamespacelfg_html_a2f2c28e4e9ecf4a98d75b74d622161c5a867e512f38813d5c2df36fb428caf084"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a2f2c28e4e9ecf4a98d75b74d622161c5a867e512f38813d5c2df36fb428caf084">lfg::LFG_ANSWER_PENDING</a></div><div class="ttdeci">@ LFG_ANSWER_PENDING</div><div class="ttdef"><b>Definition</b> LFG.h:98</div></div>
 <div class="ttc" id="anamespacelfg_html_ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed"><div class="ttname"><a href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a></div><div class="ttdeci">@ PLAYER_ROLE_DAMAGE</div><div class="ttdef"><b>Definition</b> LFG.h:43</div></div>
-<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html">lfg::LfgProposalPlayer</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:374</div></div>
-<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html_a54ab4a0f32cc3abc7489fc9c3655fe99"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a54ab4a0f32cc3abc7489fc9c3655fe99">lfg::LfgProposalPlayer::role</a></div><div class="ttdeci">uint8 role</div><div class="ttdoc">Proposed role.</div><div class="ttdef"><b>Definition</b> LFGMgr.h:376</div></div>
-<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html_a900f24e9caaa1569eeea93b4284139a1"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a900f24e9caaa1569eeea93b4284139a1">lfg::LfgProposalPlayer::group</a></div><div class="ttdeci">ObjectGuid group</div><div class="ttdoc">Original group guid. 0 if no original group.</div><div class="ttdef"><b>Definition</b> LFGMgr.h:378</div></div>
-<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html_acbf0ce1e12307569487096dc5ca544a6"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#acbf0ce1e12307569487096dc5ca544a6">lfg::LfgProposalPlayer::accept</a></div><div class="ttdeci">LfgAnswer accept</div><div class="ttdoc">Accept status (-1 not answer | 0 Not agree | 1 agree)</div><div class="ttdef"><b>Definition</b> LFGMgr.h:377</div></div>
-<div class="ttc" id="astructlfg_1_1LfgProposal_html"><div class="ttname"><a href="../../da/db5/structlfg_1_1LfgProposal.html">lfg::LfgProposal</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:383</div></div>
+<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html">lfg::LfgProposalPlayer</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:378</div></div>
+<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html_a54ab4a0f32cc3abc7489fc9c3655fe99"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a54ab4a0f32cc3abc7489fc9c3655fe99">lfg::LfgProposalPlayer::role</a></div><div class="ttdeci">uint8 role</div><div class="ttdoc">Proposed role.</div><div class="ttdef"><b>Definition</b> LFGMgr.h:380</div></div>
+<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html_a900f24e9caaa1569eeea93b4284139a1"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#a900f24e9caaa1569eeea93b4284139a1">lfg::LfgProposalPlayer::group</a></div><div class="ttdeci">ObjectGuid group</div><div class="ttdoc">Original group guid. 0 if no original group.</div><div class="ttdef"><b>Definition</b> LFGMgr.h:382</div></div>
+<div class="ttc" id="astructlfg_1_1LfgProposalPlayer_html_acbf0ce1e12307569487096dc5ca544a6"><div class="ttname"><a href="../../dd/d63/structlfg_1_1LfgProposalPlayer.html#acbf0ce1e12307569487096dc5ca544a6">lfg::LfgProposalPlayer::accept</a></div><div class="ttdeci">LfgAnswer accept</div><div class="ttdoc">Accept status (-1 not answer | 0 Not agree | 1 agree)</div><div class="ttdef"><b>Definition</b> LFGMgr.h:381</div></div>
+<div class="ttc" id="astructlfg_1_1LfgProposal_html"><div class="ttname"><a href="../../da/db5/structlfg_1_1LfgProposal.html">lfg::LfgProposal</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:387</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00377">lfg::LfgProposalPlayer::accept</a>, <a class="el" href="../../#l00378">lfg::LfgProposalPlayer::group</a>, <a class="el" href="../../#l00390">lfg::LfgProposal::group</a>, <a class="el" href="../../#l00394">lfg::LfgProposal::isNew</a>, <a class="el" href="../../#l00391">lfg::LfgProposal::leader</a>, <a class="el" href="../../#l00100">lfg::LFG_ANSWER_AGREE</a>, <a class="el" href="../../#l00098">lfg::LFG_ANSWER_PENDING</a>, <a class="el" href="../../#l00043">lfg::PLAYER_ROLE_DAMAGE</a>, <a class="el" href="../../#l00397">lfg::LfgProposal::players</a>, <a class="el" href="../../#l00395">lfg::LfgProposal::queues</a>, <a class="el" href="../../#l00376">lfg::LfgProposalPlayer::role</a>, and <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00381">lfg::LfgProposalPlayer::accept</a>, <a class="el" href="../../#l00382">lfg::LfgProposalPlayer::group</a>, <a class="el" href="../../#l00394">lfg::LfgProposal::group</a>, <a class="el" href="../../#l00398">lfg::LfgProposal::isNew</a>, <a class="el" href="../../#l00395">lfg::LfgProposal::leader</a>, <a class="el" href="../../#l00100">lfg::LFG_ANSWER_AGREE</a>, <a class="el" href="../../#l00098">lfg::LFG_ANSWER_PENDING</a>, <a class="el" href="../../#l00043">lfg::PLAYER_ROLE_DAMAGE</a>, <a class="el" href="../../#l00401">lfg::LfgProposal::players</a>, <a class="el" href="../../#l00399">lfg::LfgProposal::queues</a>, <a class="el" href="../../#l00380">lfg::LfgProposalPlayer::role</a>, and <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -288,22 +288,22 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  263</span>    {</div>
-<div class="line"><span class="lineno">  264</span>        LfgTestGroup* grp = <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">_groups</a>.emplace_back(std::make_unique&lt;LfgTestGroup&gt;(<span class="keywordtype">id</span>, members, <a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a>)).get();</div>
-<div class="line"><span class="lineno">  265</span>        <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;AddGroup(grp);</div>
-<div class="line"><span class="lineno">  266</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetLeader(grp-&gt;GetGUID(), members.front()-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  267</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* p : members)</div>
-<div class="line"><span class="lineno">  268</span>        {</div>
-<div class="line"><span class="lineno">  269</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetGroup(p-&gt;GetGUID(), grp-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  270</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;AddPlayerToGroup(grp-&gt;GetGUID(), p-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  271</span>        }</div>
-<div class="line"><span class="lineno">  272</span>        <span class="keywordflow">return</span> grp;</div>
-<div class="line"><span class="lineno">  273</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  264</span>    {</div>
+<div class="line"><span class="lineno">  265</span>        LfgTestGroup* grp = <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">_groups</a>.emplace_back(std::make_unique&lt;LfgTestGroup&gt;(<span class="keywordtype">id</span>, members, <a class="code hl_namespace" href="../../de/d72/namespacelfg.html">lfg</a>)).get();</div>
+<div class="line"><span class="lineno">  266</span>        <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;AddGroup(grp);</div>
+<div class="line"><span class="lineno">  267</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetLeader(grp-&gt;GetGUID(), members.front()-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  268</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* p : members)</div>
+<div class="line"><span class="lineno">  269</span>        {</div>
+<div class="line"><span class="lineno">  270</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetGroup(p-&gt;GetGUID(), grp-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  271</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;AddPlayerToGroup(grp-&gt;GetGUID(), p-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  272</span>        }</div>
+<div class="line"><span class="lineno">  273</span>        <span class="keywordflow">return</span> grp;</div>
+<div class="line"><span class="lineno">  274</span>    }</div>
 <div class="ttc" id="aGroupMgr_8h_html_a9b001b22670103435cf11551af9fa71e"><div class="ttname"><a href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a></div><div class="ttdeci">#define sGroupMgr</div><div class="ttdef"><b>Definition</b> GroupMgr.h:66</div></div>
-<div class="ttc" id="aclassLFGProposalAndRewardTest_html_ac604625ab498a3b27b1fd8c7caa480cf"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">LFGProposalAndRewardTest::_groups</a></div><div class="ttdeci">std::vector&lt; std::unique_ptr&lt; LfgTestGroup &gt; &gt; _groups</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:308</div></div>
+<div class="ttc" id="aclassLFGProposalAndRewardTest_html_ac604625ab498a3b27b1fd8c7caa480cf"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">LFGProposalAndRewardTest::_groups</a></div><div class="ttdeci">std::vector&lt; std::unique_ptr&lt; LfgTestGroup &gt; &gt; _groups</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:309</div></div>
 <div class="ttc" id="anamespacelfg_html"><div class="ttname"><a href="../../de/d72/namespacelfg.html">lfg</a></div><div class="ttdef"><b>Definition</b> LFG.cpp:23</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00308">_groups</a>, <a class="el" href="../../#l00066">sGroupMgr</a>, and <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00309">_groups</a>, <a class="el" href="../../#l00066">sGroupMgr</a>, and <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -346,35 +346,35 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  242</span>    {</div>
-<div class="line"><span class="lineno">  243</span>        <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* p = <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a6419bf25da27ee490712daa877adbd72">CreateTestPlayer</a>(<span class="keywordtype">id</span>, <span class="stringliteral">&quot;Lfg&quot;</span> + std::to_string(<span class="keywordtype">id</span>));</div>
-<div class="line"><span class="lineno">  244</span>        p-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">SetLevel</a>(level);</div>
-<div class="line"><span class="lineno">  245</span>        p-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4">PLAYER_FIELD_MAX_LEVEL</a>, MAX_LEVEL_CONFIG);</div>
-<div class="line"><span class="lineno">  246</span>        p-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a1418383e9acced614cdc50e96398f714">setTeamId</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  247</span>        p-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a4e82cfab41f135b8a7dc4911add52644">SetSocialForTest</a>(&amp;<a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#a0dee02c401ee8e74c4892b85d3b56dad">_social</a>);</div>
-<div class="line"><span class="lineno">  248</span>        ObjectAccessor::AddObject&lt;Player&gt;(p);</div>
-<div class="line"><span class="lineno">  249</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetTeam(p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
-<div class="line"><span class="lineno">  250</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetRoles(p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a>);</div>
-<div class="line"><span class="lineno">  251</span>        <span class="keywordflow">if</span> (selectRandom)</div>
-<div class="line"><span class="lineno">  252</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetSelectedDungeons(p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), { RANDOM_DUNGEON });</div>
-<div class="line"><span class="lineno">  253</span> </div>
-<div class="line"><span class="lineno">  254</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ab09047663d169fabc6d62263e4216700">_players</a>.emplace_back(p);</div>
-<div class="line"><span class="lineno">  255</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  243</span>    {</div>
+<div class="line"><span class="lineno">  244</span>        <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* p = <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a6419bf25da27ee490712daa877adbd72">CreateTestPlayer</a>(<span class="keywordtype">id</span>, <span class="stringliteral">&quot;Lfg&quot;</span> + std::to_string(<span class="keywordtype">id</span>));</div>
+<div class="line"><span class="lineno">  245</span>        p-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">SetLevel</a>(level);</div>
+<div class="line"><span class="lineno">  246</span>        p-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">SetUInt32Value</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4">PLAYER_FIELD_MAX_LEVEL</a>, MAX_LEVEL_CONFIG);</div>
+<div class="line"><span class="lineno">  247</span>        p-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a1418383e9acced614cdc50e96398f714">setTeamId</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  248</span>        p-&gt;<a class="code hl_function" href="../../d6/d8b/classTestPlayer.html#a4e82cfab41f135b8a7dc4911add52644">SetSocialForTest</a>(&amp;<a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#a0dee02c401ee8e74c4892b85d3b56dad">_social</a>);</div>
+<div class="line"><span class="lineno">  249</span>        ObjectAccessor::AddObject&lt;Player&gt;(p);</div>
+<div class="line"><span class="lineno">  250</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetTeam(p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>);</div>
+<div class="line"><span class="lineno">  251</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetRoles(p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#ad029231df694177db4bad322ad868fdca670b6714e53cc7bd31a2cf680d03efed">lfg::PLAYER_ROLE_DAMAGE</a>);</div>
+<div class="line"><span class="lineno">  252</span>        <span class="keywordflow">if</span> (selectRandom)</div>
+<div class="line"><span class="lineno">  253</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetSelectedDungeons(p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), { RANDOM_DUNGEON });</div>
+<div class="line"><span class="lineno">  254</span> </div>
+<div class="line"><span class="lineno">  255</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ab09047663d169fabc6d62263e4216700">_players</a>.emplace_back(p);</div>
+<div class="line"><span class="lineno">  256</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a></div><div class="ttdeci">@ TEAM_ALLIANCE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:748</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af71d8e97544e4f93b8ca7a4d0b131bd4">PLAYER_FIELD_MAX_LEVEL</a></div><div class="ttdeci">@ PLAYER_FIELD_MAX_LEVEL</div><div class="ttdef"><b>Definition</b> UpdateFields.h:384</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_a6419bf25da27ee490712daa877adbd72"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#a6419bf25da27ee490712daa877adbd72">IntegrationTestFixture::CreateTestPlayer</a></div><div class="ttdeci">TestPlayer * CreateTestPlayer(ObjectGuid::LowType guidLow=1, std::string const &amp;name=&quot;TestPlayer&quot;, AccountTypes security=SEC_PLAYER)</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:93</div></div>
-<div class="ttc" id="aclassLFGProposalAndRewardTest_html_a0dee02c401ee8e74c4892b85d3b56dad"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#a0dee02c401ee8e74c4892b85d3b56dad">LFGProposalAndRewardTest::_social</a></div><div class="ttdeci">PlayerSocial _social</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:306</div></div>
-<div class="ttc" id="aclassLFGProposalAndRewardTest_html_ab09047663d169fabc6d62263e4216700"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#ab09047663d169fabc6d62263e4216700">LFGProposalAndRewardTest::_players</a></div><div class="ttdeci">std::vector&lt; TestPlayer * &gt; _players</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:307</div></div>
+<div class="ttc" id="aclassLFGProposalAndRewardTest_html_a0dee02c401ee8e74c4892b85d3b56dad"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#a0dee02c401ee8e74c4892b85d3b56dad">LFGProposalAndRewardTest::_social</a></div><div class="ttdeci">PlayerSocial _social</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:307</div></div>
+<div class="ttc" id="aclassLFGProposalAndRewardTest_html_ab09047663d169fabc6d62263e4216700"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#ab09047663d169fabc6d62263e4216700">LFGProposalAndRewardTest::_players</a></div><div class="ttdeci">std::vector&lt; TestPlayer * &gt; _players</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:308</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
-<div class="ttc" id="aclassPlayer_html_a1418383e9acced614cdc50e96398f714"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a1418383e9acced614cdc50e96398f714">Player::setTeamId</a></div><div class="ttdeci">void setTeamId(TeamId teamid)</div><div class="ttdef"><b>Definition</b> Player.h:2155</div></div>
+<div class="ttc" id="aclassPlayer_html_a1418383e9acced614cdc50e96398f714"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a1418383e9acced614cdc50e96398f714">Player::setTeamId</a></div><div class="ttdeci">void setTeamId(TeamId teamid)</div><div class="ttdef"><b>Definition</b> Player.h:2159</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
 <div class="ttc" id="aclassTestPlayer_html_a4e82cfab41f135b8a7dc4911add52644"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html#a4e82cfab41f135b8a7dc4911add52644">TestPlayer::SetSocialForTest</a></div><div class="ttdeci">void SetSocialForTest(PlayerSocial *social)</div><div class="ttdef"><b>Definition</b> TestPlayer.h:49</div></div>
-<div class="ttc" id="aclassUnit_html_a815ff6e664524d768b65cc0428ad4d1f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">Unit::SetLevel</a></div><div class="ttdeci">void SetLevel(uint8 lvl, bool showLevelChange=true)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13070</div></div>
-<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18631</div></div>
+<div class="ttc" id="aclassUnit_html_a815ff6e664524d768b65cc0428ad4d1f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a815ff6e664524d768b65cc0428ad4d1f">Unit::SetLevel</a></div><div class="ttdeci">void SetLevel(uint8 lvl, bool showLevelChange=true)</div><div class="ttdef"><b>Definition</b> Unit.cpp:13078</div></div>
+<div class="ttc" id="aclassUnit_html_ac2bd94b573bcf5e80cba886a8e2f540f"><div class="ttname"><a href="../../df/dd9/classUnit.html#ac2bd94b573bcf5e80cba886a8e2f540f">Unit::SetUInt32Value</a></div><div class="ttdeci">void SetUInt32Value(uint16 index, uint32 value)</div><div class="ttdef"><b>Definition</b> Unit.cpp:18729</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00307">_players</a>, <a class="el" href="../../#l00306">_social</a>, <a class="el" href="../../#l00093">IntegrationTestFixture::CreateTestPlayer()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00384">PLAYER_FIELD_MAX_LEVEL</a>, <a class="el" href="../../#l00043">lfg::PLAYER_ROLE_DAMAGE</a>, <a class="el" href="../../#l13070">Unit::SetLevel()</a>, <a class="el" href="../../#l00049">TestPlayer::SetSocialForTest()</a>, <a class="el" href="../../#l02155">Player::setTeamId()</a>, <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00709">sLFGMgr</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00308">_players</a>, <a class="el" href="../../#l00307">_social</a>, <a class="el" href="../../#l00093">IntegrationTestFixture::CreateTestPlayer()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00384">PLAYER_FIELD_MAX_LEVEL</a>, <a class="el" href="../../#l00043">lfg::PLAYER_ROLE_DAMAGE</a>, <a class="el" href="../../#l13078">Unit::SetLevel()</a>, <a class="el" href="../../#l00049">TestPlayer::SetSocialForTest()</a>, <a class="el" href="../../#l02159">Player::setTeamId()</a>, <a class="el" href="../../#l18729">Unit::SetUInt32Value()</a>, <a class="el" href="../../#l00714">sLFGMgr</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00256">AddPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00257">AddPlayer()</a>.</p>
 
 </div>
 </div>
@@ -411,16 +411,16 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  257</span>    {</div>
-<div class="line"><span class="lineno">  258</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* p = <a class="code hl_function" href="../../d1/def/classLFGProposalAndRewardTest.html#a8805a54ed0d8d5b4f2971a73594fd913">AddPlayer</a>(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  259</span>        p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a0a29933a2da73d788a130f971511f2f5">SetByteValue</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c">UNIT_FIELD_BYTES_0</a>, 1, playerClass);</div>
-<div class="line"><span class="lineno">  260</span>        <span class="keywordflow">return</span> p;</div>
-<div class="line"><span class="lineno">  261</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  258</span>    {</div>
+<div class="line"><span class="lineno">  259</span>        <a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>* p = <a class="code hl_function" href="../../d1/def/classLFGProposalAndRewardTest.html#a8805a54ed0d8d5b4f2971a73594fd913">AddPlayer</a>(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  260</span>        p-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#a0a29933a2da73d788a130f971511f2f5">SetByteValue</a>(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c">UNIT_FIELD_BYTES_0</a>, 1, playerClass);</div>
+<div class="line"><span class="lineno">  261</span>        <span class="keywordflow">return</span> p;</div>
+<div class="line"><span class="lineno">  262</span>    }</div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a49274b75b31edf1b32e1922b5e37fb0c">UNIT_FIELD_BYTES_0</a></div><div class="ttdeci">@ UNIT_FIELD_BYTES_0</div><div class="ttdef"><b>Definition</b> UpdateFields.h:95</div></div>
-<div class="ttc" id="aclassLFGProposalAndRewardTest_html_a8805a54ed0d8d5b4f2971a73594fd913"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#a8805a54ed0d8d5b4f2971a73594fd913">LFGProposalAndRewardTest::AddPlayer</a></div><div class="ttdeci">Player * AddPlayer(uint32 id, bool selectRandom=false, uint8 level=MAX_LEVEL_CONFIG)</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:241</div></div>
-<div class="ttc" id="aclassObject_html_a0a29933a2da73d788a130f971511f2f5"><div class="ttname"><a href="../../d8/d4b/classObject.html#a0a29933a2da73d788a130f971511f2f5">Object::SetByteValue</a></div><div class="ttdeci">void SetByteValue(uint16 index, uint8 offset, uint8 value)</div><div class="ttdef"><b>Definition</b> Object.cpp:847</div></div>
+<div class="ttc" id="aclassLFGProposalAndRewardTest_html_a8805a54ed0d8d5b4f2971a73594fd913"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#a8805a54ed0d8d5b4f2971a73594fd913">LFGProposalAndRewardTest::AddPlayer</a></div><div class="ttdeci">Player * AddPlayer(uint32 id, bool selectRandom=false, uint8 level=MAX_LEVEL_CONFIG)</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:242</div></div>
+<div class="ttc" id="aclassObject_html_a0a29933a2da73d788a130f971511f2f5"><div class="ttname"><a href="../../d8/d4b/classObject.html#a0a29933a2da73d788a130f971511f2f5">Object::SetByteValue</a></div><div class="ttdeci">void SetByteValue(uint16 index, uint8 offset, uint8 value)</div><div class="ttdef"><b>Definition</b> Object.cpp:842</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00241">AddPlayer()</a>, <a class="el" href="../../#l00847">Object::SetByteValue()</a>, and <a class="el" href="../../#l00095">UNIT_FIELD_BYTES_0</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00242">AddPlayer()</a>, <a class="el" href="../../#l00842">Object::SetByteValue()</a>, and <a class="el" href="../../#l00095">UNIT_FIELD_BYTES_0</a>.</p>
 
 </div>
 </div>
@@ -447,10 +447,10 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  301</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RewardMapStore.emplace(RANDOM_DUNGEON, <span class="keyword">new</span> <a class="code hl_struct" href="../../dd/d07/structlfg_1_1LfgReward.html">lfg::LfgReward</a>(80, q, 99203)); }</div>
-<div class="ttc" id="astructlfg_1_1LfgReward_html"><div class="ttname"><a href="../../dd/d07/structlfg_1_1LfgReward.html">lfg::LfgReward</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:363</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  302</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RewardMapStore.emplace(RANDOM_DUNGEON, <span class="keyword">new</span> <a class="code hl_struct" href="../../dd/d07/structlfg_1_1LfgReward.html">lfg::LfgReward</a>(80, q, 99203)); }</div>
+<div class="ttc" id="astructlfg_1_1LfgReward_html"><div class="ttname"><a href="../../dd/d07/structlfg_1_1LfgReward.html">lfg::LfgReward</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:367</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -476,10 +476,10 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  274</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetOptions(<a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a07e4718e8cf678327c72b7deb48ccdb4a60b973ec0c197664894bba68e8d86c76">lfg::LFG_OPTION_ENABLE_DUNGEON_FINDER</a>); }</div>
-<div class="ttc" id="anamespacelfg_html_a07e4718e8cf678327c72b7deb48ccdb4a60b973ec0c197664894bba68e8d86c76"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a07e4718e8cf678327c72b7deb48ccdb4a60b973ec0c197664894bba68e8d86c76">lfg::LFG_OPTION_ENABLE_DUNGEON_FINDER</a></div><div class="ttdeci">@ LFG_OPTION_ENABLE_DUNGEON_FINDER</div><div class="ttdef"><b>Definition</b> LFGMgr.h:44</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  275</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetOptions(<a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a07e4718e8cf678327c72b7deb48ccdb4a60b973ec0c197664894bba68e8d86c76">lfg::LFG_OPTION_ENABLE_DUNGEON_FINDER</a>); }</div>
+<div class="ttc" id="anamespacelfg_html_a07e4718e8cf678327c72b7deb48ccdb4a60b973ec0c197664894bba68e8d86c76"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a07e4718e8cf678327c72b7deb48ccdb4a60b973ec0c197664894bba68e8d86c76">lfg::LFG_OPTION_ENABLE_DUNGEON_FINDER</a></div><div class="ttdeci">@ LFG_OPTION_ENABLE_DUNGEON_FINDER</div><div class="ttdef"><b>Definition</b> LFGMgr.h:45</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00044">lfg::LFG_OPTION_ENABLE_DUNGEON_FINDER</a>, and <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00045">lfg::LFG_OPTION_ENABLE_DUNGEON_FINDER</a>, and <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -505,9 +505,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  300</span>{ <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;QueuesStore[<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>]; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  301</span>{ <span class="keywordflow">return</span> <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;QueuesStore[<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#abfb349736a7699bdfcdb134035ef7865a77ec52d5d5f9771c1ac94fddaf7fb84e">TEAM_ALLIANCE</a>]; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00709">sLFGMgr</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00714">sLFGMgr</a>, and <a class="el" href="../../#l00748">TEAM_ALLIANCE</a>.</p>
 
 </div>
 </div>
@@ -544,12 +544,12 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  276</span>    {</div>
-<div class="line"><span class="lineno">  277</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;BeginRoleCheck(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), roles,</div>
-<div class="line"><span class="lineno">  278</span>            { player-&gt;GetGUID() }, { SPECIFIC_DUNGEON }, 0);</div>
-<div class="line"><span class="lineno">  279</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  277</span>    {</div>
+<div class="line"><span class="lineno">  278</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;BeginRoleCheck(player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), roles,</div>
+<div class="line"><span class="lineno">  279</span>            { player-&gt;GetGUID() }, { SPECIFIC_DUNGEON }, 0);</div>
+<div class="line"><span class="lineno">  280</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -586,9 +586,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  298</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetSelectedDungeons(g, d); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  299</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetSelectedDungeons(g, d); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -631,9 +631,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  297</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetState(g, s); <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetState(p, s); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  298</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetState(g, s); <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetState(p, s); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -659,44 +659,44 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  187</span>    {</div>
-<div class="line"><span class="lineno">  188</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a>();</div>
-<div class="line"><span class="lineno">  189</span>        <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a>();</div>
-<div class="line"><span class="lineno">  190</span>        [[maybe_unused]] <span class="keyword">static</span> LfgPacketCapture* capture = <span class="keyword">new</span> LfgPacketCapture();</div>
-<div class="line"><span class="lineno">  191</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>, 32);</div>
-<div class="line"><span class="lineno">  192</span>        ON_CALL(*<a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#af142aa528b5add94d80218bfb87673d2">GetWorldMock</a>(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6684273cdd36b9b8215844fc51358ae1">CONFIG_MAX_PLAYER_LEVEL</a>)).WillByDefault(Return(MAX_LEVEL_CONFIG));</div>
-<div class="line"><span class="lineno">  193</span>        ON_CALL(*<a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#af142aa528b5add94d80218bfb87673d2">GetWorldMock</a>(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9ae6d10771624fbced6223220fac34b302">CONFIG_LFG_MAX_KICK_COUNT</a>)).WillByDefault(Return(5));</div>
-<div class="line"><span class="lineno">  194</span>        <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#a2e9aef760ffa76f98d28ca4b8a0f27db">_savedOptions</a> = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;GetOptions();</div>
-<div class="line"><span class="lineno">  195</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;Clean();</div>
-<div class="line"><span class="lineno">  196</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keywordtype">id</span> : { SPECIFIC_DUNGEON, RANDOM_DUNGEON })</div>
-<div class="line"><span class="lineno">  197</span>        {</div>
-<div class="line"><span class="lineno">  198</span>            <a class="code hl_struct" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html">lfg::LFGDungeonData</a>&amp; d = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;LfgDungeonStore[id];</div>
-<div class="line"><span class="lineno">  199</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#ae25732254c64f1a2bca8a938a240e509">id</a> = id;</div>
-<div class="line"><span class="lineno">  200</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#aaea170ae5069dc46022652bfacd22edf">type</a> = <span class="keywordtype">id</span> == RANDOM_DUNGEON ? <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7aba56bdd76db5a1388446f620fb0f6f15a1">lfg::LFG_TYPE_RANDOM</a> : <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7abab5b960f36f997ad211ccd39fdd8b7227">lfg::LFG_TYPE_DUNGEON</a>;</div>
-<div class="line"><span class="lineno">  201</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a4ef8f3bbf52a2ac8c45eeaa61aa22e2d">minlevel</a> = 1;</div>
-<div class="line"><span class="lineno">  202</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a9419e8826804b6d0a2c8b65de3b513dd">maxlevel</a> = MAX_LEVEL_CONFIG;</div>
-<div class="line"><span class="lineno">  203</span>        }</div>
-<div class="line"><span class="lineno">  204</span>        LfgPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  205</span>        LfgPacketCapture::Capturing = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  206</span>    }</div>
-<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:562</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  188</span>    {</div>
+<div class="line"><span class="lineno">  189</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a>();</div>
+<div class="line"><span class="lineno">  190</span>        <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a>();</div>
+<div class="line"><span class="lineno">  191</span>        [[maybe_unused]] <span class="keyword">static</span> LfgPacketCapture* capture = <span class="keyword">new</span> LfgPacketCapture();</div>
+<div class="line"><span class="lineno">  192</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>, 32);</div>
+<div class="line"><span class="lineno">  193</span>        ON_CALL(*<a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#af142aa528b5add94d80218bfb87673d2">GetWorldMock</a>(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6684273cdd36b9b8215844fc51358ae1">CONFIG_MAX_PLAYER_LEVEL</a>)).WillByDefault(Return(MAX_LEVEL_CONFIG));</div>
+<div class="line"><span class="lineno">  194</span>        ON_CALL(*<a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#af142aa528b5add94d80218bfb87673d2">GetWorldMock</a>(), getIntConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9ae6d10771624fbced6223220fac34b302">CONFIG_LFG_MAX_KICK_COUNT</a>)).WillByDefault(Return(5));</div>
+<div class="line"><span class="lineno">  195</span>        <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#a2e9aef760ffa76f98d28ca4b8a0f27db">_savedOptions</a> = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;GetOptions();</div>
+<div class="line"><span class="lineno">  196</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;Clean();</div>
+<div class="line"><span class="lineno">  197</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keywordtype">id</span> : { SPECIFIC_DUNGEON, RANDOM_DUNGEON })</div>
+<div class="line"><span class="lineno">  198</span>        {</div>
+<div class="line"><span class="lineno">  199</span>            <a class="code hl_struct" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html">lfg::LFGDungeonData</a>&amp; d = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;LfgDungeonStore[id];</div>
+<div class="line"><span class="lineno">  200</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#ae25732254c64f1a2bca8a938a240e509">id</a> = id;</div>
+<div class="line"><span class="lineno">  201</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#aaea170ae5069dc46022652bfacd22edf">type</a> = <span class="keywordtype">id</span> == RANDOM_DUNGEON ? <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7aba56bdd76db5a1388446f620fb0f6f15a1">lfg::LFG_TYPE_RANDOM</a> : <a class="code hl_enumvalue" href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7abab5b960f36f997ad211ccd39fdd8b7227">lfg::LFG_TYPE_DUNGEON</a>;</div>
+<div class="line"><span class="lineno">  202</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a4ef8f3bbf52a2ac8c45eeaa61aa22e2d">minlevel</a> = 1;</div>
+<div class="line"><span class="lineno">  203</span>            d.<a class="code hl_variable" href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a9419e8826804b6d0a2c8b65de3b513dd">maxlevel</a> = MAX_LEVEL_CONFIG;</div>
+<div class="line"><span class="lineno">  204</span>        }</div>
+<div class="line"><span class="lineno">  205</span>        LfgPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  206</span>        LfgPacketCapture::Capturing = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  207</span>    }</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:550</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9a6684273cdd36b9b8215844fc51358ae1"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9a6684273cdd36b9b8215844fc51358ae1">CONFIG_MAX_PLAYER_LEVEL</a></div><div class="ttdeci">@ CONFIG_MAX_PLAYER_LEVEL</div><div class="ttdef"><b>Definition</b> WorldConfig.h:201</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9ae6d10771624fbced6223220fac34b302"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9ae6d10771624fbced6223220fac34b302">CONFIG_LFG_MAX_KICK_COUNT</a></div><div class="ttdeci">@ CONFIG_LFG_MAX_KICK_COUNT</div><div class="ttdef"><b>Definition</b> WorldConfig.h:396</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_a8ae97cc2fe6cec6678fc68828bb78311"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#a8ae97cc2fe6cec6678fc68828bb78311">IntegrationTestFixture::SetUp</a></div><div class="ttdeci">void SetUp() override</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:37</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_af142aa528b5add94d80218bfb87673d2"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#af142aa528b5add94d80218bfb87673d2">IntegrationTestFixture::GetWorldMock</a></div><div class="ttdeci">NiceMock&lt; WorldMock &gt; * GetWorldMock()</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.h:54</div></div>
-<div class="ttc" id="aclassLFGProposalAndRewardTest_html_a2e9aef760ffa76f98d28ca4b8a0f27db"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#a2e9aef760ffa76f98d28ca4b8a0f27db">LFGProposalAndRewardTest::_savedOptions</a></div><div class="ttdeci">uint32 _savedOptions</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:305</div></div>
+<div class="ttc" id="aclassLFGProposalAndRewardTest_html_a2e9aef760ffa76f98d28ca4b8a0f27db"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#a2e9aef760ffa76f98d28ca4b8a0f27db">LFGProposalAndRewardTest::_savedOptions</a></div><div class="ttdeci">uint32 _savedOptions</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:306</div></div>
 <div class="ttc" id="anamespaceGameTime_html_a45712735241c9563a12fc3da54fb144d"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#a45712735241c9563a12fc3da54fb144d">GameTime::UpdateGameTimers</a></div><div class="ttdeci">void UpdateGameTimers()</div><div class="ttdoc">Update all timers.</div><div class="ttdef"><b>Definition</b> GameTime.cpp:64</div></div>
-<div class="ttc" id="anamespacelfg_html_a2ecfd5a00384574f784eb4dcd16ec7aba56bdd76db5a1388446f620fb0f6f15a1"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7aba56bdd76db5a1388446f620fb0f6f15a1">lfg::LFG_TYPE_RANDOM</a></div><div class="ttdeci">@ LFG_TYPE_RANDOM</div><div class="ttdef"><b>Definition</b> LFGMgr.h:78</div></div>
-<div class="ttc" id="anamespacelfg_html_a2ecfd5a00384574f784eb4dcd16ec7abab5b960f36f997ad211ccd39fdd8b7227"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7abab5b960f36f997ad211ccd39fdd8b7227">lfg::LFG_TYPE_DUNGEON</a></div><div class="ttdeci">@ LFG_TYPE_DUNGEON</div><div class="ttdef"><b>Definition</b> LFGMgr.h:74</div></div>
-<div class="ttc" id="astructlfg_1_1LFGDungeonData_html"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html">lfg::LFGDungeonData</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:422</div></div>
-<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_a4ef8f3bbf52a2ac8c45eeaa61aa22e2d"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a4ef8f3bbf52a2ac8c45eeaa61aa22e2d">lfg::LFGDungeonData::minlevel</a></div><div class="ttdeci">uint8 minlevel</div><div class="ttdef"><b>Definition</b> LFGMgr.h:437</div></div>
-<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_a9419e8826804b6d0a2c8b65de3b513dd"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a9419e8826804b6d0a2c8b65de3b513dd">lfg::LFGDungeonData::maxlevel</a></div><div class="ttdeci">uint8 maxlevel</div><div class="ttdef"><b>Definition</b> LFGMgr.h:438</div></div>
-<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_aaea170ae5069dc46022652bfacd22edf"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#aaea170ae5069dc46022652bfacd22edf">lfg::LFGDungeonData::type</a></div><div class="ttdeci">uint8 type</div><div class="ttdef"><b>Definition</b> LFGMgr.h:434</div></div>
-<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_ae25732254c64f1a2bca8a938a240e509"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#ae25732254c64f1a2bca8a938a240e509">lfg::LFGDungeonData::id</a></div><div class="ttdeci">uint32 id</div><div class="ttdef"><b>Definition</b> LFGMgr.h:431</div></div>
+<div class="ttc" id="anamespacelfg_html_a2ecfd5a00384574f784eb4dcd16ec7aba56bdd76db5a1388446f620fb0f6f15a1"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7aba56bdd76db5a1388446f620fb0f6f15a1">lfg::LFG_TYPE_RANDOM</a></div><div class="ttdeci">@ LFG_TYPE_RANDOM</div><div class="ttdef"><b>Definition</b> LFGMgr.h:79</div></div>
+<div class="ttc" id="anamespacelfg_html_a2ecfd5a00384574f784eb4dcd16ec7abab5b960f36f997ad211ccd39fdd8b7227"><div class="ttname"><a href="../../de/d72/namespacelfg.html#a2ecfd5a00384574f784eb4dcd16ec7abab5b960f36f997ad211ccd39fdd8b7227">lfg::LFG_TYPE_DUNGEON</a></div><div class="ttdeci">@ LFG_TYPE_DUNGEON</div><div class="ttdef"><b>Definition</b> LFGMgr.h:75</div></div>
+<div class="ttc" id="astructlfg_1_1LFGDungeonData_html"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html">lfg::LFGDungeonData</a></div><div class="ttdef"><b>Definition</b> LFGMgr.h:426</div></div>
+<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_a4ef8f3bbf52a2ac8c45eeaa61aa22e2d"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a4ef8f3bbf52a2ac8c45eeaa61aa22e2d">lfg::LFGDungeonData::minlevel</a></div><div class="ttdeci">uint8 minlevel</div><div class="ttdef"><b>Definition</b> LFGMgr.h:441</div></div>
+<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_a9419e8826804b6d0a2c8b65de3b513dd"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#a9419e8826804b6d0a2c8b65de3b513dd">lfg::LFGDungeonData::maxlevel</a></div><div class="ttdeci">uint8 maxlevel</div><div class="ttdef"><b>Definition</b> LFGMgr.h:442</div></div>
+<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_aaea170ae5069dc46022652bfacd22edf"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#aaea170ae5069dc46022652bfacd22edf">lfg::LFGDungeonData::type</a></div><div class="ttdeci">uint8 type</div><div class="ttdef"><b>Definition</b> LFGMgr.h:438</div></div>
+<div class="ttc" id="astructlfg_1_1LFGDungeonData_html_ae25732254c64f1a2bca8a938a240e509"><div class="ttname"><a href="../../dc/d8b/structlfg_1_1LFGDungeonData.html#ae25732254c64f1a2bca8a938a240e509">lfg::LFGDungeonData::id</a></div><div class="ttdeci">uint32 id</div><div class="ttdef"><b>Definition</b> LFGMgr.h:435</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00305">_savedOptions</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00396">CONFIG_LFG_MAX_KICK_COUNT</a>, <a class="el" href="../../#l00201">CONFIG_MAX_PLAYER_LEVEL</a>, <a class="el" href="../../#l00054">IntegrationTestFixture::GetWorldMock()</a>, <a class="el" href="../../#l00431">lfg::LFGDungeonData::id</a>, <a class="el" href="../../#l00074">lfg::LFG_TYPE_DUNGEON</a>, <a class="el" href="../../#l00078">lfg::LFG_TYPE_RANDOM</a>, <a class="el" href="../../#l00562">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00438">lfg::LFGDungeonData::maxlevel</a>, <a class="el" href="../../#l00437">lfg::LFGDungeonData::minlevel</a>, <a class="el" href="../../#l00037">IntegrationTestFixture::SetUp()</a>, <a class="el" href="../../#l00709">sLFGMgr</a>, <a class="el" href="../../#l00434">lfg::LFGDungeonData::type</a>, and <a class="el" href="../../#l00064">GameTime::UpdateGameTimers()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00306">_savedOptions</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00396">CONFIG_LFG_MAX_KICK_COUNT</a>, <a class="el" href="../../#l00201">CONFIG_MAX_PLAYER_LEVEL</a>, <a class="el" href="../../#l00054">IntegrationTestFixture::GetWorldMock()</a>, <a class="el" href="../../#l00435">lfg::LFGDungeonData::id</a>, <a class="el" href="../../#l00075">lfg::LFG_TYPE_DUNGEON</a>, <a class="el" href="../../#l00079">lfg::LFG_TYPE_RANDOM</a>, <a class="el" href="../../#l00550">MAX_CHARACTERDATABASE_STATEMENTS</a>, <a class="el" href="../../#l00442">lfg::LFGDungeonData::maxlevel</a>, <a class="el" href="../../#l00441">lfg::LFGDungeonData::minlevel</a>, <a class="el" href="../../#l00037">IntegrationTestFixture::SetUp()</a>, <a class="el" href="../../#l00714">sLFGMgr</a>, <a class="el" href="../../#l00438">lfg::LFGDungeonData::type</a>, and <a class="el" href="../../#l00064">GameTime::UpdateGameTimers()</a>.</p>
 
 </div>
 </div>
@@ -722,48 +722,48 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  208</span>    {</div>
-<div class="line"><span class="lineno">  209</span>        LfgPacketCapture::Capturing = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  210</span>        LfgPacketCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  211</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RoleChecksStore.clear();</div>
-<div class="line"><span class="lineno">  212</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;ProposalsStore.clear();</div>
-<div class="line"><span class="lineno">  213</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;QueuesStore.clear();</div>
-<div class="line"><span class="lineno">  214</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetOptions(<a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#a2e9aef760ffa76f98d28ca4b8a0f27db">_savedOptions</a>);</div>
-<div class="line"><span class="lineno">  215</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keywordtype">id</span> : { SPECIFIC_DUNGEON, RANDOM_DUNGEON })</div>
-<div class="line"><span class="lineno">  216</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;LfgDungeonStore.erase(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  217</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> [it, end] = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RewardMapStore.equal_range(RANDOM_DUNGEON); it != end;)</div>
-<div class="line"><span class="lineno">  218</span>        {</div>
-<div class="line"><span class="lineno">  219</span>            <span class="keyword">delete</span> it-&gt;second;</div>
-<div class="line"><span class="lineno">  220</span>            it = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RewardMapStore.erase(it);</div>
-<div class="line"><span class="lineno">  221</span>        }</div>
-<div class="line"><span class="lineno">  222</span>        <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;RemoveQuestTemplateForTest(99201);</div>
-<div class="line"><span class="lineno">  223</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; g : <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">_groups</a>)</div>
-<div class="line"><span class="lineno">  224</span>        {</div>
-<div class="line"><span class="lineno">  225</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;GroupsStore.erase(g-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  226</span>            <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;RemoveGroup(g.get());</div>
-<div class="line"><span class="lineno">  227</span>        }</div>
-<div class="line"><span class="lineno">  228</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* p : <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ab09047663d169fabc6d62263e4216700">_players</a>)</div>
-<div class="line"><span class="lineno">  229</span>        {</div>
-<div class="line"><span class="lineno">  230</span>            p-&gt;SetGroup(<span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  231</span>            p-&gt;SetSocialForTest(<span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  232</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;PlayersStore.erase(p-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  233</span>            ObjectAccessor::RemoveObject&lt;Player&gt;(p);</div>
-<div class="line"><span class="lineno">  234</span>        }</div>
-<div class="line"><span class="lineno">  235</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> lvl = 1; <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ab9adb321886ac408ce86a630bf0b1dbf">QuestXP</a>.<a class="code hl_function" href="../../df/dd8/classDBCStorage.html#a6cb9477a0d94271c073f5850ad23ae07">LookupEntry</a>(MAX_LEVEL_CONFIG) &amp;&amp; lvl &lt;= MAX_LEVEL_CONFIG; ++lvl)</div>
-<div class="line"><span class="lineno">  236</span>            <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab186aaf86f47c3d401ff156d44951914">sQuestXPStore</a>.<a class="code hl_function" href="../../df/dd8/classDBCStorage.html#a2e738aadf73e51ee4787a45d8b4908d3">SetEntry</a>(lvl, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  237</span>        <span class="keywordflow">while</span> (<a class="code hl_class" href="../../da/d08/classSQLOperation.html">SQLOperation</a>* op = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.PopQueuedOperationForTest())</div>
-<div class="line"><span class="lineno">  238</span>            <span class="keyword">delete</span> op;</div>
-<div class="line"><span class="lineno">  239</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a>();</div>
-<div class="line"><span class="lineno">  240</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  209</span>    {</div>
+<div class="line"><span class="lineno">  210</span>        LfgPacketCapture::Capturing = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  211</span>        LfgPacketCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  212</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RoleChecksStore.clear();</div>
+<div class="line"><span class="lineno">  213</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;ProposalsStore.clear();</div>
+<div class="line"><span class="lineno">  214</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;QueuesStore.clear();</div>
+<div class="line"><span class="lineno">  215</span>        <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;SetOptions(<a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#a2e9aef760ffa76f98d28ca4b8a0f27db">_savedOptions</a>);</div>
+<div class="line"><span class="lineno">  216</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keywordtype">id</span> : { SPECIFIC_DUNGEON, RANDOM_DUNGEON })</div>
+<div class="line"><span class="lineno">  217</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;LfgDungeonStore.erase(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  218</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> [it, end] = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RewardMapStore.equal_range(RANDOM_DUNGEON); it != end;)</div>
+<div class="line"><span class="lineno">  219</span>        {</div>
+<div class="line"><span class="lineno">  220</span>            <span class="keyword">delete</span> it-&gt;second;</div>
+<div class="line"><span class="lineno">  221</span>            it = <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;RewardMapStore.erase(it);</div>
+<div class="line"><span class="lineno">  222</span>        }</div>
+<div class="line"><span class="lineno">  223</span>        <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;RemoveQuestTemplateForTest(99201);</div>
+<div class="line"><span class="lineno">  224</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; g : <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">_groups</a>)</div>
+<div class="line"><span class="lineno">  225</span>        {</div>
+<div class="line"><span class="lineno">  226</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;GroupsStore.erase(g-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  227</span>            <a class="code hl_define" href="../../d8/de6/GroupMgr_8h.html#a9b001b22670103435cf11551af9fa71e">sGroupMgr</a>-&gt;RemoveGroup(g.get());</div>
+<div class="line"><span class="lineno">  228</span>        }</div>
+<div class="line"><span class="lineno">  229</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* p : <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ab09047663d169fabc6d62263e4216700">_players</a>)</div>
+<div class="line"><span class="lineno">  230</span>        {</div>
+<div class="line"><span class="lineno">  231</span>            p-&gt;SetGroup(<span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  232</span>            p-&gt;SetSocialForTest(<span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  233</span>            <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;PlayersStore.erase(p-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  234</span>            ObjectAccessor::RemoveObject&lt;Player&gt;(p);</div>
+<div class="line"><span class="lineno">  235</span>        }</div>
+<div class="line"><span class="lineno">  236</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> lvl = 1; <a class="code hl_variable" href="../../d1/def/classLFGProposalAndRewardTest.html#ab9adb321886ac408ce86a630bf0b1dbf">QuestXP</a>.<a class="code hl_function" href="../../df/dd8/classDBCStorage.html#a6cb9477a0d94271c073f5850ad23ae07">LookupEntry</a>(MAX_LEVEL_CONFIG) &amp;&amp; lvl &lt;= MAX_LEVEL_CONFIG; ++lvl)</div>
+<div class="line"><span class="lineno">  237</span>            <a class="code hl_variable" href="../../dd/d8d/DBCStores_8cpp.html#ab186aaf86f47c3d401ff156d44951914">sQuestXPStore</a>.<a class="code hl_function" href="../../df/dd8/classDBCStorage.html#a2e738aadf73e51ee4787a45d8b4908d3">SetEntry</a>(lvl, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  238</span>        <span class="keywordflow">while</span> (<a class="code hl_class" href="../../da/d08/classSQLOperation.html">SQLOperation</a>* op = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.PopQueuedOperationForTest())</div>
+<div class="line"><span class="lineno">  239</span>            <span class="keyword">delete</span> op;</div>
+<div class="line"><span class="lineno">  240</span>        <a class="code hl_function" href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a>();</div>
+<div class="line"><span class="lineno">  241</span>    }</div>
 <div class="ttc" id="aDBCStores_8cpp_html_ab186aaf86f47c3d401ff156d44951914"><div class="ttname"><a href="../../dd/d8d/DBCStores_8cpp.html#ab186aaf86f47c3d401ff156d44951914">sQuestXPStore</a></div><div class="ttdeci">DBCStorage&lt; QuestXPEntry &gt; sQuestXPStore(QuestXPfmt)</div></div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1835</div></div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1844</div></div>
 <div class="ttc" id="aclassDBCStorage_html_a2e738aadf73e51ee4787a45d8b4908d3"><div class="ttname"><a href="../../df/dd8/classDBCStorage.html#a2e738aadf73e51ee4787a45d8b4908d3">DBCStorage::SetEntry</a></div><div class="ttdeci">void SetEntry(uint32 id, T *t)</div><div class="ttdef"><b>Definition</b> DBCStore.h:72</div></div>
 <div class="ttc" id="aclassDBCStorage_html_a6cb9477a0d94271c073f5850ad23ae07"><div class="ttname"><a href="../../df/dd8/classDBCStorage.html#a6cb9477a0d94271c073f5850ad23ae07">DBCStorage::LookupEntry</a></div><div class="ttdeci">T const * LookupEntry(uint32 id) const</div><div class="ttdef"><b>Definition</b> DBCStore.h:69</div></div>
 <div class="ttc" id="aclassIntegrationTestFixture_html_abd9650e94915e9c9b2c00d0f5883012a"><div class="ttname"><a href="../../d2/de4/classIntegrationTestFixture.html#abd9650e94915e9c9b2c00d0f5883012a">IntegrationTestFixture::TearDown</a></div><div class="ttdeci">void TearDown() override</div><div class="ttdef"><b>Definition</b> IntegrationTestFixture.cpp:59</div></div>
-<div class="ttc" id="aclassLFGProposalAndRewardTest_html_ab9adb321886ac408ce86a630bf0b1dbf"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#ab9adb321886ac408ce86a630bf0b1dbf">LFGProposalAndRewardTest::QuestXP</a></div><div class="ttdeci">DBCStorage&lt; QuestXPEntry &gt; QuestXP</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:302</div></div>
+<div class="ttc" id="aclassLFGProposalAndRewardTest_html_ab9adb321886ac408ce86a630bf0b1dbf"><div class="ttname"><a href="../../d1/def/classLFGProposalAndRewardTest.html#ab9adb321886ac408ce86a630bf0b1dbf">LFGProposalAndRewardTest::QuestXP</a></div><div class="ttdeci">DBCStorage&lt; QuestXPEntry &gt; QuestXP</div><div class="ttdef"><b>Definition</b> LFGProposalAndRewardTest.cpp:303</div></div>
 <div class="ttc" id="aclassSQLOperation_html"><div class="ttname"><a href="../../da/d08/classSQLOperation.html">SQLOperation</a></div><div class="ttdef"><b>Definition</b> SQLOperation.h:42</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00308">_groups</a>, <a class="el" href="../../#l00307">_players</a>, <a class="el" href="../../#l00305">_savedOptions</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00069">DBCStorage&lt; T &gt;::LookupEntry()</a>, <a class="el" href="../../#l00302">QuestXP</a>, <a class="el" href="../../#l00072">DBCStorage&lt; T &gt;::SetEntry()</a>, <a class="el" href="../../#l00066">sGroupMgr</a>, <a class="el" href="../../#l00709">sLFGMgr</a>, <a class="el" href="../../#l01835">sObjectMgr</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab186aaf86f47c3d401ff156d44951914">sQuestXPStore</a>, and <a class="el" href="../../#l00059">IntegrationTestFixture::TearDown()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00309">_groups</a>, <a class="el" href="../../#l00308">_players</a>, <a class="el" href="../../#l00306">_savedOptions</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00069">DBCStorage&lt; T &gt;::LookupEntry()</a>, <a class="el" href="../../#l00303">QuestXP</a>, <a class="el" href="../../#l00072">DBCStorage&lt; T &gt;::SetEntry()</a>, <a class="el" href="../../#l00066">sGroupMgr</a>, <a class="el" href="../../#l00714">sLFGMgr</a>, <a class="el" href="../../#l01844">sObjectMgr</a>, <a class="el" href="../../dd/d8d/DBCStores_8cpp.html#ab186aaf86f47c3d401ff156d44951914">sQuestXPStore</a>, and <a class="el" href="../../#l00059">IntegrationTestFixture::TearDown()</a>.</p>
 
 </div>
 </div>
@@ -790,9 +790,9 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  299</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;DecreaseKicksLeft(g); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  300</span>{ <a class="code hl_define" href="../../de/d3d/LFGMgr_8h.html#a9876016115774ddaf27fca5cc9adb96e">sLFGMgr</a>-&gt;DecreaseKicksLeft(g); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00709">sLFGMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00714">sLFGMgr</a>.</p>
 
 </div>
 </div>
@@ -817,7 +817,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00262">AddGroup()</a>, and <a class="el" href="../../#l00207">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00263">AddGroup()</a>, and <a class="el" href="../../#l00208">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -841,7 +841,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00241">AddPlayer()</a>, and <a class="el" href="../../#l00207">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00242">AddPlayer()</a>, and <a class="el" href="../../#l00208">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -865,7 +865,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00186">SetUp()</a>, and <a class="el" href="../../#l00207">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00187">SetUp()</a>, and <a class="el" href="../../#l00208">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -889,7 +889,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00241">AddPlayer()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00242">AddPlayer()</a>.</p>
 
 </div>
 </div>
@@ -912,10 +912,10 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  302</span>{ <a class="code hl_variable" href="../../d8/dd6/DBCfmt_8h.html#a2cbc87f5386b8705a7cb7f301b360d16">QuestXPfmt</a> };</div>
+<div class="fragment"><div class="line"><span class="lineno">  303</span>{ <a class="code hl_variable" href="../../d8/dd6/DBCfmt_8h.html#a2cbc87f5386b8705a7cb7f301b360d16">QuestXPfmt</a> };</div>
 <div class="ttc" id="aDBCfmt_8h_html_a2cbc87f5386b8705a7cb7f301b360d16"><div class="ttname"><a href="../../d8/dd6/DBCfmt_8h.html#a2cbc87f5386b8705a7cb7f301b360d16">QuestXPfmt</a></div><div class="ttdeci">char constexpr QuestXPfmt[]</div><div class="ttdef"><b>Definition</b> DBCfmt.h:99</div></div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00207">TearDown()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00208">TearDown()</a>.</p>
 
 </div>
 </div>
@@ -928,7 +928,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d1/def/classLFGProposalAndRewardTest.html">LFGProposalAndRewardTest</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:25 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

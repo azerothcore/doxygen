@@ -434,11 +434,11 @@ Additional Inherited Members</h2></td></tr>
 <div class="line"><span class="lineno">  156</span>    }</div>
 <div class="ttc" id="aSharedDefines_8h_html_a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#a091a832125de330a1d2fb91d57c0e1ffae36fda04a2c1fff26525d0c57f79a36d">EFFECT_0</a></div><div class="ttdeci">@ EFFECT_0</div><div class="ttdef"><b>Definition</b> SharedDefines.h:31</div></div>
 <div class="ttc" id="aSpellAuraDefines_8h_html_a538cdc259460b365f406fe0b3a981799ac249005d97d7714006fc479189308fb9"><div class="ttname"><a href="../../da/d2d/SpellAuraDefines_8h.html#a538cdc259460b365f406fe0b3a981799ac249005d97d7714006fc479189308fb9">SPELL_AURA_MOD_BASE_RESISTANCE_PCT</a></div><div class="ttdeci">@ SPELL_AURA_MOD_BASE_RESISTANCE_PCT</div><div class="ttdef"><b>Definition</b> SpellAuraDefines.h:224</div></div>
-<div class="ttc" id="aSpellScript_8h_html_a5f7926ca012466d6b220655a1bb6e912"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#a5f7926ca012466d6b220655a1bb6e912">AuraEffectCalcAmountFn</a></div><div class="ttdeci">#define AuraEffectCalcAmountFn(F, I, N)</div><div class="ttdef"><b>Definition</b> SpellScript.h:785</div></div>
-<div class="ttc" id="aclassAuraScript_html_a5b3cca86dbe3a8e042a0517a2621acf2"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#a5b3cca86dbe3a8e042a0517a2621acf2">AuraScript::DoEffectCalcAmount</a></div><div class="ttdeci">HookList&lt; EffectCalcAmountHandler &gt; DoEffectCalcAmount</div><div class="ttdef"><b>Definition</b> SpellScript.h:784</div></div>
+<div class="ttc" id="aSpellScript_8h_html_a5f7926ca012466d6b220655a1bb6e912"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#a5f7926ca012466d6b220655a1bb6e912">AuraEffectCalcAmountFn</a></div><div class="ttdeci">#define AuraEffectCalcAmountFn(F, I, N)</div><div class="ttdef"><b>Definition</b> SpellScript.h:797</div></div>
+<div class="ttc" id="aclassAuraScript_html_a5b3cca86dbe3a8e042a0517a2621acf2"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#a5b3cca86dbe3a8e042a0517a2621acf2">AuraScript::DoEffectCalcAmount</a></div><div class="ttdeci">HookList&lt; EffectCalcAmountHandler &gt; DoEffectCalcAmount</div><div class="ttdef"><b>Definition</b> SpellScript.h:796</div></div>
 <div class="ttc" id="aclassspell__dru__bear__form__passive_html_a44c3c1c97f0b87b261614e7eb0ce7d4d"><div class="ttname"><a href="../../dc/de2/classspell__dru__bear__form__passive.html#a44c3c1c97f0b87b261614e7eb0ce7d4d">spell_dru_bear_form_passive::CalculateAmount</a></div><div class="ttdeci">void CalculateAmount(AuraEffect const *, int32 &amp;amount, bool &amp;)</div><div class="ttdef"><b>Definition</b> spell_druid.cpp:130</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00785">AuraEffectCalcAmountFn</a>, <a class="el" href="../../#l00130">CalculateAmount()</a>, <a class="el" href="../../#l00784">AuraScript::DoEffectCalcAmount</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, and <a class="el" href="../../#l00224">SPELL_AURA_MOD_BASE_RESISTANCE_PCT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00797">AuraEffectCalcAmountFn</a>, <a class="el" href="../../#l00130">CalculateAmount()</a>, <a class="el" href="../../#l00796">AuraScript::DoEffectCalcAmount</a>, <a class="el" href="../../#l00031">EFFECT_0</a>, and <a class="el" href="../../#l00224">SPELL_AURA_MOD_BASE_RESISTANCE_PCT</a>.</p>
 
 </div>
 </div>
@@ -470,9 +470,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  126</span>    {</div>
 <div class="line"><span class="lineno">  127</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">ValidateSpellInfo</a>({ <a class="code hl_enumvalue" href="../../db/d55/spell__druid_8cpp.html#aeec0f89a5dcaf62f9b5fd1225eb6eb1aaded62a15e612b1c8d9072830fced9b89">SPELL_DRUID_ENRAGE</a>, <a class="code hl_enumvalue" href="../../db/d55/spell__druid_8cpp.html#aeec0f89a5dcaf62f9b5fd1225eb6eb1aa91d73263b7be89766a9ae47e448062ea">SPELL_DRUID_ITEM_T10_FERAL_4P_BONUS</a> });</div>
 <div class="line"><span class="lineno">  128</span>    }</div>
-<div class="ttc" id="aclass__SpellScript_html_a9f7c76ac56838fbe61bf67d534979159"><div class="ttname"><a href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">_SpellScript::ValidateSpellInfo</a></div><div class="ttdeci">static bool ValidateSpellInfo(std::initializer_list&lt; uint32 &gt; spellIds)</div><div class="ttdef"><b>Definition</b> SpellScript.h:125</div></div>
+<div class="ttc" id="aclass__SpellScript_html_a9f7c76ac56838fbe61bf67d534979159"><div class="ttname"><a href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">_SpellScript::ValidateSpellInfo</a></div><div class="ttdeci">static bool ValidateSpellInfo(std::initializer_list&lt; uint32 &gt; spellIds)</div><div class="ttdef"><b>Definition</b> SpellScript.h:137</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00066">SPELL_DRUID_ENRAGE</a>, <a class="el" href="../../#l00068">SPELL_DRUID_ITEM_T10_FERAL_4P_BONUS</a>, and <a class="el" href="../../#l00125">_SpellScript::ValidateSpellInfo()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00066">SPELL_DRUID_ENRAGE</a>, <a class="el" href="../../#l00068">SPELL_DRUID_ITEM_T10_FERAL_4P_BONUS</a>, and <a class="el" href="../../#l00137">_SpellScript::ValidateSpellInfo()</a>.</p>
 
 </div>
 </div>
@@ -485,7 +485,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/de2/classspell__dru__bear__form__passive.html">spell_dru_bear_form_passive</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:27 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

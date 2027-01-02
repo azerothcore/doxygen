@@ -5,6 +5,7 @@ var classRegularGrid2D =
     [ "RegularGrid2D", "db/d62/classRegularGrid2D.html#ad46cc1766cbe53425691d25266836162", null ],
     [ "~RegularGrid2D", "db/d62/classRegularGrid2D.html#af105482aa4349d2f7f937fb95ec7f2a8", null ],
     [ "balance", "db/d62/classRegularGrid2D.html#ae4bc431aff07874774243907c6c71539", null ],
+    [ "computeAxisTMax", "db/d62/classRegularGrid2D.html#a40f4854292b3af6b6fd2f888389771ba", null ],
     [ "contains", "db/d62/classRegularGrid2D.html#a13537aa597a1a159bb8a2163476ae025", null ],
     [ "getGrid", "db/d62/classRegularGrid2D.html#a17d16d7813e95d09000563cd1f059414", null ],
     [ "getGridFor", "db/d62/classRegularGrid2D.html#a038d866c2d0b029b1b60991f0d7ac106", null ],

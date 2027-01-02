@@ -8,6 +8,7 @@ var PlayerDeathReleaseTest_8cpp =
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#ad42272ef641e4b69ec172d4e90d32eb5", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a6d91dc7d8df83dc168ea66ec08db652e", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#ab64c62b579eb8d04f9623d636e0f2582", null ],
+    [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a110de82eebc24751016fe1756ddb68c4", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a6be00579fe2c0b5ec2e52b4645ac9a2b", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a8c9f32a116b4d76127e5e4a2cba361af", null ],
     [ "TEST_F", "d4/d1c/PlayerDeathReleaseTest_8cpp.html#a188be0d62913ca7fcaf846c0bd7b00e5", null ],

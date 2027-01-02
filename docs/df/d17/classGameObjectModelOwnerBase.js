@@ -6,6 +6,7 @@ var classGameObjectModelOwnerBase =
     [ "GetOrientation", "df/d17/classGameObjectModelOwnerBase.html#a35c11d2346c5156b95558729d84b3fe8", null ],
     [ "GetPhaseMask", "df/d17/classGameObjectModelOwnerBase.html#a6b55de1c8de5a50245d7e5a833766d0f", null ],
     [ "GetPosition", "df/d17/classGameObjectModelOwnerBase.html#a82e89b7fac5f46a25519674930294ed8", null ],
+    [ "GetRotation", "df/d17/classGameObjectModelOwnerBase.html#af4bc5cf97da5218e4ff60561d66a0163", null ],
     [ "GetScale", "df/d17/classGameObjectModelOwnerBase.html#abf8e9a74f58ec34bc6f1f8d853100f69", null ],
     [ "IsSpawned", "df/d17/classGameObjectModelOwnerBase.html#ad824da6970d512c344160714cd7ec434", null ],
     [ "IsTransport", "df/d17/classGameObjectModelOwnerBase.html#a20a14793cdbb1ed63219cd6211feadc3", null ]

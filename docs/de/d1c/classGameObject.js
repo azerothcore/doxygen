@@ -139,6 +139,7 @@ var classGameObject =
     [ "SetLootRecipient", "de/d1c/classGameObject.html#a772311dbda3d7391fe7ad16b277ea112", null ],
     [ "SetLootRecipient", "de/d1c/classGameObject.html#ab5ac8f189161e66aa507c1d0203d9a08", null ],
     [ "SetLootState", "de/d1c/classGameObject.html#a643b94ed112dc4e4fd2e335ecfbfe92d", null ],
+    [ "SetObjectScale", "de/d1c/classGameObject.html#ae0a69a010d04eb8a942a0fe188ebfcac", null ],
     [ "SetOwnerGUID", "de/d1c/classGameObject.html#a46a56b13b3920779e3d18a48ade846d6", null ],
     [ "SetPhaseMask", "de/d1c/classGameObject.html#a3505942cb93ffc66021fe61bfe57225f", null ],
     [ "SetPosition", "de/d1c/classGameObject.html#aa26835999115da7347d704576df1f75d", null ],

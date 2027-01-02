@@ -155,10 +155,10 @@ template&lt;class Node &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   14</span>{ memset(&amp;<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>, 0, <span class="keyword">sizeof</span>(<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>)); }</div>
-<div class="ttc" id="aclassNodeArray_html_a581a71d15d245efc585297c218313134"><div class="ttname"><a href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">NodeArray::_nodes</a></div><div class="ttdeci">Node * _nodes[9]</div><div class="ttdef"><b>Definition</b> RegularGrid.h:28</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   18</span>{ memset(&amp;<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>, 0, <span class="keyword">sizeof</span>(<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>)); }</div>
+<div class="ttc" id="aclassNodeArray_html_a581a71d15d245efc585297c218313134"><div class="ttname"><a href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">NodeArray::_nodes</a></div><div class="ttdeci">Node * _nodes[9]</div><div class="ttdef"><b>Definition</b> RegularGrid.h:32</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00028">NodeArray&lt; Node &gt;::_nodes</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00032">NodeArray&lt; Node &gt;::_nodes</a>.</p>
 
 </div>
 </div>
@@ -188,23 +188,23 @@ template&lt;class Node &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   16</span>    {</div>
-<div class="line"><span class="lineno">   17</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; 9; ++i)</div>
-<div class="line"><span class="lineno">   18</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>[i] == 0)</div>
-<div class="line"><span class="lineno">   19</span>            {</div>
-<div class="line"><span class="lineno">   20</span>                <a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>[i] = n;</div>
-<div class="line"><span class="lineno">   21</span>                <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   22</span>            }</div>
-<div class="line"><span class="lineno">   23</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>[i] == n)</div>
-<div class="line"><span class="lineno">   24</span>            {</div>
+<div class="fragment"><div class="line"><span class="lineno">   20</span>    {</div>
+<div class="line"><span class="lineno">   21</span>        <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 0; i &lt; 9; ++i)</div>
+<div class="line"><span class="lineno">   22</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>[i] == 0)</div>
+<div class="line"><span class="lineno">   23</span>            {</div>
+<div class="line"><span class="lineno">   24</span>                <a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>[i] = n;</div>
 <div class="line"><span class="lineno">   25</span>                <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno">   26</span>            }</div>
-<div class="line"><span class="lineno">   27</span>    }</div>
+<div class="line"><span class="lineno">   27</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d7/d06/classNodeArray.html#a581a71d15d245efc585297c218313134">_nodes</a>[i] == n)</div>
+<div class="line"><span class="lineno">   28</span>            {</div>
+<div class="line"><span class="lineno">   29</span>                <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   30</span>            }</div>
+<div class="line"><span class="lineno">   31</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00028">NodeArray&lt; Node &gt;::_nodes</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00032">NodeArray&lt; Node &gt;::_nodes</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00073">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00077">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>.</p>
 
 </div>
 </div>
@@ -223,7 +223,7 @@ template&lt;class Node &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00015">NodeArray&lt; Node &gt;::AddNode()</a>, <a class="el" href="../../#l00073">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>, <a class="el" href="../../#l00014">NodeArray&lt; Node &gt;::NodeArray()</a>, and <a class="el" href="../../#l00113">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::remove()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00019">NodeArray&lt; Node &gt;::AddNode()</a>, <a class="el" href="../../#l00077">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>, <a class="el" href="../../#l00018">NodeArray&lt; Node &gt;::NodeArray()</a>, and <a class="el" href="../../#l00117">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::remove()</a>.</p>
 
 </div>
 </div>
@@ -236,7 +236,7 @@ template&lt;class Node &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d7/d06/classNodeArray.html">NodeArray</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:26 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

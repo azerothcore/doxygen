@@ -112,13 +112,15 @@ $(document).ready(function(){initNavTree('d7/d28/PetActionAnswersTest_8cpp.html'
 </div><!--header-->
 <div class="contents">
 
-<p><a class="el" href="../../df/d14/classPet.html">Pet</a> action replies for dead pets, multiple guardians, and Passive stance.  
+<p><a class="el" href="../../df/d14/classPet.html">Pet</a> action replies for dead pets, multiple guardians, and Passive stance; autocast set on the pet bar.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CharmInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Creature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">CreatureData.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DBCEnums.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DBCStructure.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MotionMaster.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">MovementGenerator.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
@@ -128,6 +130,7 @@ $(document).ready(function(){initNavTree('d7/d28/PetActionAnswersTest_8cpp.html'
 <code>#include &quot;<a class="el" href="../../">PetAI.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">PetDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SQLOperation.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellHistory.h</a>&quot;</code><br />
@@ -156,14 +159,68 @@ Functions</h2></td></tr>
 <tr class="separator:a552ea14f376623f95a9fcb1929117271"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a360efffb179325cda392a99179badb27" id="r_a360efffb179325cda392a99179badb27"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d28/PetActionAnswersTest_8cpp.html#a360efffb179325cda392a99179badb27">TEST_F</a> (PetActionAnswersTest, PassiveReactionCancelsQueuedForcedSpell)</td></tr>
 <tr class="separator:a360efffb179325cda392a99179badb27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d6da6925960b4cd444b0a8f911cb01f" id="r_a9d6da6925960b4cd444b0a8f911cb01f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d28/PetActionAnswersTest_8cpp.html#a9d6da6925960b4cd444b0a8f911cb01f">TEST_F</a> (PetActionAnswersTest, AutocastSetOnPetBarIsKeptForNextSummon)</td></tr>
+<tr class="separator:a9d6da6925960b4cd444b0a8f911cb01f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p><a class="el" href="../../df/d14/classPet.html">Pet</a> action replies for dead pets, multiple guardians, and Passive stance. </p>
+<div class="textblock"><p><a class="el" href="../../df/d14/classPet.html">Pet</a> action replies for dead pets, multiple guardians, and Passive stance; autocast set on the pet bar. </p>
 
 <p class="definition">Definition in file <a class="el" href="../../">PetActionAnswersTest.cpp</a>.</p>
 </div><h2 class="groupheader">Function Documentation</h2>
+<a id="a9d6da6925960b4cd444b0a8f911cb01f" name="a9d6da6925960b4cd444b0a8f911cb01f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d6da6925960b4cd444b0a8f911cb01f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">PetActionAnswersTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AutocastSetOnPetBarIsKeptForNextSummon&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  512</span>{</div>
+<div class="line"><span class="lineno">  513</span>    <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.InitPreparedStatementSizesForTest(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a>);</div>
+<div class="line"><span class="lineno">  514</span>    TestActionPet* pet = CreateControlledPet();</div>
+<div class="line"><span class="lineno">  515</span>    MakePetKeepAutocast(pet);</div>
+<div class="line"><span class="lineno">  516</span>    std::vector&lt;PetAutocastState&gt; <span class="keyword">const</span>&amp; states = Owner-&gt;GetPetAutocastPreferences().GetStates();</div>
+<div class="line"><span class="lineno">  517</span> </div>
+<div class="line"><span class="lineno">  518</span>    SendPetSetAction(pet-&gt;GetGUID(), 3, PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daadeaf81cdbd16fe7cfbb9afd2ae17cc17">ACT_DISABLED</a>);</div>
+<div class="line"><span class="lineno">  519</span>    ASSERT_EQ(states.size(), 1u);</div>
+<div class="line"><span class="lineno">  520</span>    EXPECT_EQ(states[0].<a class="code hl_variable" href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a>, PET_ENTRY);</div>
+<div class="line"><span class="lineno">  521</span>    EXPECT_EQ(states[0].<a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>, PET_HOSTILE_SPELL_ID);</div>
+<div class="line"><span class="lineno">  522</span>    EXPECT_FALSE(states[0].Autocast);</div>
+<div class="line"><span class="lineno">  523</span> </div>
+<div class="line"><span class="lineno">  524</span>    SendPetSetAction(pet-&gt;GetGUID(), 3, PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>);</div>
+<div class="line"><span class="lineno">  525</span>    ASSERT_EQ(states.size(), 1u);</div>
+<div class="line"><span class="lineno">  526</span>    EXPECT_TRUE(states[0].Autocast);</div>
+<div class="line"><span class="lineno">  527</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aa5b593e0435142ef21e410519c43efd8">MAX_CHARACTERDATABASE_STATEMENTS</a></div><div class="ttdeci">@ MAX_CHARACTERDATABASE_STATEMENTS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:550</div></div>
+<div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a></div><div class="ttdeci">@ ACT_ENABLED</div><div class="ttdef"><b>Definition</b> CharmInfo.h:62</div></div>
+<div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daadeaf81cdbd16fe7cfbb9afd2ae17cc17"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daadeaf81cdbd16fe7cfbb9afd2ae17cc17">ACT_DISABLED</a></div><div class="ttdeci">@ ACT_DISABLED</div><div class="ttdef"><b>Definition</b> CharmInfo.h:61</div></div>
+<div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
+<div class="ttc" id="aclassSpell_html"><div class="ttname"><a href="../../d1/d16/classSpell.html">Spell</a></div><div class="ttdef"><b>Definition</b> Spell.h:306</div></div>
+<div class="ttc" id="ainstance__blackwing__lair_8cpp_html_a79d118516d0621008a183666ffecc3ad"><div class="ttname"><a href="../../df/d20/instance__blackwing__lair_8cpp.html#a79d118516d0621008a183666ffecc3ad">Entry</a></div><div class="ttdeci">uint32 const Entry[3]</div><div class="ttdef"><b>Definition</b> instance_blackwing_lair.cpp:74</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00061">ACT_DISABLED</a>, <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00074">Entry</a>, and <a class="el" href="../../#l00550">MAX_CHARACTERDATABASE_STATEMENTS</a>.</p>
+
+</div>
+</div>
 <a id="ac44b80e1135041dc0f9f50ff7ec19a24" name="ac44b80e1135041dc0f9f50ff7ec19a24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac44b80e1135041dc0f9f50ff7ec19a24">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ac44b80e1135041dc0f9f50ff7ec19a24">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -187,22 +244,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  330</span>{</div>
-<div class="line"><span class="lineno">  331</span>    TestActionPet* pet = CreateControlledPet();</div>
-<div class="line"><span class="lineno">  332</span>    pet-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">DeathState::Corpse</a>);</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>    SendPetAction(pet-&gt;GetGUID(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>, Target-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  335</span> </div>
-<div class="line"><span class="lineno">  336</span>    <span class="keyword">auto</span> <span class="keyword">const</span> castFailed = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>);</div>
-<div class="line"><span class="lineno">  337</span>    ASSERT_EQ(castFailed.size(), 1u);</div>
-<div class="line"><span class="lineno">  338</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba296b4da13025c48f64a2c1b1b72e9ef7">SMSG_PET_ACTION_FEEDBACK</a>).empty());</div>
-<div class="line"><span class="lineno">  339</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1">SMSG_PET_MODE</a>).empty());</div>
-<div class="line"><span class="lineno">  340</span> </div>
-<div class="line"><span class="lineno">  341</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> failPkt(castFailed[0]);</div>
-<div class="line"><span class="lineno">  342</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 0u);</div>
-<div class="line"><span class="lineno">  343</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), PET_HOSTILE_SPELL_ID);</div>
-<div class="line"><span class="lineno">  344</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daab46f3fd2e85aca9f1293d380385bf0d8">SPELL_FAILED_CASTER_DEAD</a>));</div>
-<div class="line"><span class="lineno">  345</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  367</span>{</div>
+<div class="line"><span class="lineno">  368</span>    TestActionPet* pet = CreateControlledPet();</div>
+<div class="line"><span class="lineno">  369</span>    pet-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">DeathState::Corpse</a>);</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    SendPetAction(pet-&gt;GetGUID(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a>, Target-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  372</span> </div>
+<div class="line"><span class="lineno">  373</span>    <span class="keyword">auto</span> <span class="keyword">const</span> castFailed = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>);</div>
+<div class="line"><span class="lineno">  374</span>    ASSERT_EQ(castFailed.size(), 1u);</div>
+<div class="line"><span class="lineno">  375</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba296b4da13025c48f64a2c1b1b72e9ef7">SMSG_PET_ACTION_FEEDBACK</a>).empty());</div>
+<div class="line"><span class="lineno">  376</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1">SMSG_PET_MODE</a>).empty());</div>
+<div class="line"><span class="lineno">  377</span> </div>
+<div class="line"><span class="lineno">  378</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> failPkt(castFailed[0]);</div>
+<div class="line"><span class="lineno">  379</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  380</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), PET_HOSTILE_SPELL_ID);</div>
+<div class="line"><span class="lineno">  381</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daab46f3fd2e85aca9f1293d380385bf0d8">SPELL_FAILED_CASTER_DEAD</a>));</div>
+<div class="line"><span class="lineno">  382</span>}</div>
 <div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daad917b891f555940a135b2634d2e72b3b">ACT_PASSIVE</a></div><div class="ttdeci">@ ACT_PASSIVE</div><div class="ttdef"><b>Definition</b> CharmInfo.h:60</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
@@ -213,12 +270,12 @@ Functions</h2></td></tr>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a></div><div class="ttdeci">@ SMSG_PET_CAST_FAILED</div><div class="ttdef"><b>Definition</b> Opcodes.h:342</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1">SMSG_PET_MODE</a></div><div class="ttdeci">@ SMSG_PET_MODE</div><div class="ttdef"><b>Definition</b> Opcodes.h:408</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00060">ACT_PASSIVE</a>, <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">Corpse</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00740">SMSG_PET_ACTION_FEEDBACK</a>, <a class="el" href="../../#l00342">SMSG_PET_CAST_FAILED</a>, <a class="el" href="../../#l00408">SMSG_PET_MODE</a>, and <a class="el" href="../../#l00960">SPELL_FAILED_CASTER_DEAD</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00060">ACT_PASSIVE</a>, <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">Corpse</a>, <a class="el" href="../../#l00353">ByteBuffer::read()</a>, <a class="el" href="../../#l00740">SMSG_PET_ACTION_FEEDBACK</a>, <a class="el" href="../../#l00342">SMSG_PET_CAST_FAILED</a>, <a class="el" href="../../#l00408">SMSG_PET_MODE</a>, and <a class="el" href="../../#l00960">SPELL_FAILED_CASTER_DEAD</a>.</p>
 
 </div>
 </div>
 <a id="a6a7b3f1d2b8324cb640636b267108cb6" name="a6a7b3f1d2b8324cb640636b267108cb6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6a7b3f1d2b8324cb640636b267108cb6">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a7b3f1d2b8324cb640636b267108cb6">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242,51 +299,51 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  349</span>{</div>
-<div class="line"><span class="lineno">  350</span>    TestActionPet* pet = CreateControlledPet();</div>
-<div class="line"><span class="lineno">  351</span>    pet-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">DeathState::Corpse</a>);</div>
-<div class="line"><span class="lineno">  352</span> </div>
-<div class="line"><span class="lineno">  353</span>    SendPetAction(pet-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d">ACT_REACTION</a>);</div>
-<div class="line"><span class="lineno">  354</span> </div>
-<div class="line"><span class="lineno">  355</span>    EXPECT_TRUE(pet-&gt;HasReactState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
-<div class="line"><span class="lineno">  356</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>).empty());</div>
-<div class="line"><span class="lineno">  357</span> </div>
-<div class="line"><span class="lineno">  358</span>    <span class="keyword">auto</span> <span class="keyword">const</span> reactionFeedback = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba296b4da13025c48f64a2c1b1b72e9ef7">SMSG_PET_ACTION_FEEDBACK</a>);</div>
-<div class="line"><span class="lineno">  359</span>    <span class="keyword">auto</span> <span class="keyword">const</span> reactionModes = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1">SMSG_PET_MODE</a>);</div>
-<div class="line"><span class="lineno">  360</span>    ASSERT_EQ(reactionFeedback.size(), 1u);</div>
-<div class="line"><span class="lineno">  361</span>    ASSERT_EQ(reactionModes.size(), 1u);</div>
-<div class="line"><span class="lineno">  362</span> </div>
-<div class="line"><span class="lineno">  363</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> fb1(reactionFeedback[0]);</div>
-<div class="line"><span class="lineno">  364</span>    ASSERT_EQ(fb1.size(), 1u);</div>
-<div class="line"><span class="lineno">  365</span>    EXPECT_EQ(fb1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d6/d9a/PetDefines_8h.html#aeb5551b3f37a2573e008d2d5d865359da482a5e311921dbd1dfab7521309f18c1">FEEDBACK_PET_DEAD</a>));</div>
-<div class="line"><span class="lineno">  366</span> </div>
-<div class="line"><span class="lineno">  367</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> mode1(reactionModes[0]);</div>
-<div class="line"><span class="lineno">  368</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), pet-&gt;GetGUID().GetRawValue());</div>
-<div class="line"><span class="lineno">  369</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
-<div class="line"><span class="lineno">  370</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
-<div class="line"><span class="lineno">  371</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;(), 0u);</div>
-<div class="line"><span class="lineno">  372</span> </div>
-<div class="line"><span class="lineno">  373</span>    PetActionAnswerCapture::Sent.clear();</div>
-<div class="line"><span class="lineno">  374</span>    SendPetAction(pet-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257ab33055c9492afc567e3a602f88347ca5">COMMAND_STAY</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8">ACT_COMMAND</a>);</div>
-<div class="line"><span class="lineno">  375</span> </div>
-<div class="line"><span class="lineno">  376</span>    EXPECT_TRUE(pet-&gt;GetCharmInfo()-&gt;HasCommandState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
-<div class="line"><span class="lineno">  377</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>).empty());</div>
-<div class="line"><span class="lineno">  378</span> </div>
-<div class="line"><span class="lineno">  379</span>    <span class="keyword">auto</span> <span class="keyword">const</span> cmdFeedback = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba296b4da13025c48f64a2c1b1b72e9ef7">SMSG_PET_ACTION_FEEDBACK</a>);</div>
-<div class="line"><span class="lineno">  380</span>    <span class="keyword">auto</span> <span class="keyword">const</span> cmdModes = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1">SMSG_PET_MODE</a>);</div>
-<div class="line"><span class="lineno">  381</span>    ASSERT_EQ(cmdFeedback.size(), 1u);</div>
-<div class="line"><span class="lineno">  382</span>    ASSERT_EQ(cmdModes.size(), 1u);</div>
-<div class="line"><span class="lineno">  383</span> </div>
-<div class="line"><span class="lineno">  384</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> fb2(cmdFeedback[0]);</div>
-<div class="line"><span class="lineno">  385</span>    ASSERT_EQ(fb2.size(), 1u);</div>
-<div class="line"><span class="lineno">  386</span>    EXPECT_EQ(fb2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d6/d9a/PetDefines_8h.html#aeb5551b3f37a2573e008d2d5d865359da482a5e311921dbd1dfab7521309f18c1">FEEDBACK_PET_DEAD</a>));</div>
-<div class="line"><span class="lineno">  387</span> </div>
-<div class="line"><span class="lineno">  388</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> mode2(cmdModes[0]);</div>
-<div class="line"><span class="lineno">  389</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), pet-&gt;GetGUID().GetRawValue());</div>
-<div class="line"><span class="lineno">  390</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
-<div class="line"><span class="lineno">  391</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
-<div class="line"><span class="lineno">  392</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;(), 0u);</div>
-<div class="line"><span class="lineno">  393</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  386</span>{</div>
+<div class="line"><span class="lineno">  387</span>    TestActionPet* pet = CreateControlledPet();</div>
+<div class="line"><span class="lineno">  388</span>    pet-&gt;setDeathState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">DeathState::Corpse</a>);</div>
+<div class="line"><span class="lineno">  389</span> </div>
+<div class="line"><span class="lineno">  390</span>    SendPetAction(pet-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d">ACT_REACTION</a>);</div>
+<div class="line"><span class="lineno">  391</span> </div>
+<div class="line"><span class="lineno">  392</span>    EXPECT_TRUE(pet-&gt;HasReactState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
+<div class="line"><span class="lineno">  393</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>).empty());</div>
+<div class="line"><span class="lineno">  394</span> </div>
+<div class="line"><span class="lineno">  395</span>    <span class="keyword">auto</span> <span class="keyword">const</span> reactionFeedback = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba296b4da13025c48f64a2c1b1b72e9ef7">SMSG_PET_ACTION_FEEDBACK</a>);</div>
+<div class="line"><span class="lineno">  396</span>    <span class="keyword">auto</span> <span class="keyword">const</span> reactionModes = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1">SMSG_PET_MODE</a>);</div>
+<div class="line"><span class="lineno">  397</span>    ASSERT_EQ(reactionFeedback.size(), 1u);</div>
+<div class="line"><span class="lineno">  398</span>    ASSERT_EQ(reactionModes.size(), 1u);</div>
+<div class="line"><span class="lineno">  399</span> </div>
+<div class="line"><span class="lineno">  400</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> fb1(reactionFeedback[0]);</div>
+<div class="line"><span class="lineno">  401</span>    ASSERT_EQ(fb1.size(), 1u);</div>
+<div class="line"><span class="lineno">  402</span>    EXPECT_EQ(fb1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d6/d9a/PetDefines_8h.html#aeb5551b3f37a2573e008d2d5d865359da482a5e311921dbd1dfab7521309f18c1">FEEDBACK_PET_DEAD</a>));</div>
+<div class="line"><span class="lineno">  403</span> </div>
+<div class="line"><span class="lineno">  404</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> mode1(reactionModes[0]);</div>
+<div class="line"><span class="lineno">  405</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), pet-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  406</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
+<div class="line"><span class="lineno">  407</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
+<div class="line"><span class="lineno">  408</span>    EXPECT_EQ(mode1.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  409</span> </div>
+<div class="line"><span class="lineno">  410</span>    PetActionAnswerCapture::Sent.clear();</div>
+<div class="line"><span class="lineno">  411</span>    SendPetAction(pet-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257ab33055c9492afc567e3a602f88347ca5">COMMAND_STAY</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8">ACT_COMMAND</a>);</div>
+<div class="line"><span class="lineno">  412</span> </div>
+<div class="line"><span class="lineno">  413</span>    EXPECT_TRUE(pet-&gt;GetCharmInfo()-&gt;HasCommandState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
+<div class="line"><span class="lineno">  414</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>).empty());</div>
+<div class="line"><span class="lineno">  415</span> </div>
+<div class="line"><span class="lineno">  416</span>    <span class="keyword">auto</span> <span class="keyword">const</span> cmdFeedback = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba296b4da13025c48f64a2c1b1b72e9ef7">SMSG_PET_ACTION_FEEDBACK</a>);</div>
+<div class="line"><span class="lineno">  417</span>    <span class="keyword">auto</span> <span class="keyword">const</span> cmdModes = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baef187d98019f6d590de8d7d195577ee1">SMSG_PET_MODE</a>);</div>
+<div class="line"><span class="lineno">  418</span>    ASSERT_EQ(cmdFeedback.size(), 1u);</div>
+<div class="line"><span class="lineno">  419</span>    ASSERT_EQ(cmdModes.size(), 1u);</div>
+<div class="line"><span class="lineno">  420</span> </div>
+<div class="line"><span class="lineno">  421</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> fb2(cmdFeedback[0]);</div>
+<div class="line"><span class="lineno">  422</span>    ASSERT_EQ(fb2.size(), 1u);</div>
+<div class="line"><span class="lineno">  423</span>    EXPECT_EQ(fb2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d6/d9a/PetDefines_8h.html#aeb5551b3f37a2573e008d2d5d865359da482a5e311921dbd1dfab7521309f18c1">FEEDBACK_PET_DEAD</a>));</div>
+<div class="line"><span class="lineno">  424</span> </div>
+<div class="line"><span class="lineno">  425</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> mode2(cmdModes[0]);</div>
+<div class="line"><span class="lineno">  426</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), pet-&gt;GetGUID().GetRawValue());</div>
+<div class="line"><span class="lineno">  427</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a7183e7251db222734d0d007a258d65c7">REACT_DEFENSIVE</a>));</div>
+<div class="line"><span class="lineno">  428</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a>));</div>
+<div class="line"><span class="lineno">  429</span>    EXPECT_EQ(mode2.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ad9c79638db63f1dfe2b085743b5cbf7b">uint16</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  430</span>}</div>
 <div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d">ACT_REACTION</a></div><div class="ttdeci">@ ACT_REACTION</div><div class="ttdef"><b>Definition</b> CharmInfo.h:64</div></div>
 <div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa33c1330b175929e3016c6bb437b60ae8">ACT_COMMAND</a></div><div class="ttdeci">@ ACT_COMMAND</div><div class="ttdef"><b>Definition</b> CharmInfo.h:63</div></div>
 <div class="ttc" id="aDefine_8h_html_ac4dd6ce78ce3b840c53bd4b3c63ed09b"><div class="ttname"><a href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a></div><div class="ttdeci">std::uint64_t uint64</div><div class="ttdef"><b>Definition</b> Define.h:106</div></div>
@@ -297,12 +354,12 @@ Functions</h2></td></tr>
 <div class="ttc" id="aUnit_8h_html_af147d8054b617fd731305de8a69bd257ab33055c9492afc567e3a602f88347ca5"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257ab33055c9492afc567e3a602f88347ca5">COMMAND_STAY</a></div><div class="ttdeci">@ COMMAND_STAY</div><div class="ttdef"><b>Definition</b> Unit.h:611</div></div>
 <div class="ttc" id="aUnit_8h_html_af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#af147d8054b617fd731305de8a69bd257af73d9126113ee58d7e19783dd3c38c45">COMMAND_FOLLOW</a></div><div class="ttdeci">@ COMMAND_FOLLOW</div><div class="ttdef"><b>Definition</b> Unit.h:612</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00063">ACT_COMMAND</a>, <a class="el" href="../../#l00064">ACT_REACTION</a>, <a class="el" href="../../#l00612">COMMAND_FOLLOW</a>, <a class="el" href="../../#l00611">COMMAND_STAY</a>, <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">Corpse</a>, <a class="el" href="../../#l00082">FEEDBACK_PET_DEAD</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00444">ByteBuffer::size()</a>, <a class="el" href="../../#l00740">SMSG_PET_ACTION_FEEDBACK</a>, <a class="el" href="../../#l00342">SMSG_PET_CAST_FAILED</a>, and <a class="el" href="../../#l00408">SMSG_PET_MODE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00063">ACT_COMMAND</a>, <a class="el" href="../../#l00064">ACT_REACTION</a>, <a class="el" href="../../#l00612">COMMAND_FOLLOW</a>, <a class="el" href="../../#l00611">COMMAND_STAY</a>, <a class="el" href="../../d1/daf/Unit_8h.html#a40766b10780b3416efddc6acf0f16306a417799dc63b3ebb2852970ae4b5c0f4a">Corpse</a>, <a class="el" href="../../#l00082">FEEDBACK_PET_DEAD</a>, <a class="el" href="../../#l00605">REACT_DEFENSIVE</a>, <a class="el" href="../../#l00604">REACT_PASSIVE</a>, <a class="el" href="../../#l00353">ByteBuffer::read()</a>, <a class="el" href="../../#l00446">ByteBuffer::size()</a>, <a class="el" href="../../#l00740">SMSG_PET_ACTION_FEEDBACK</a>, <a class="el" href="../../#l00342">SMSG_PET_CAST_FAILED</a>, and <a class="el" href="../../#l00408">SMSG_PET_MODE</a>.</p>
 
 </div>
 </div>
 <a id="a360efffb179325cda392a99179badb27" name="a360efffb179325cda392a99179badb27"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a360efffb179325cda392a99179badb27">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a360efffb179325cda392a99179badb27">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -326,45 +383,44 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  435</span>{</div>
-<div class="line"><span class="lineno">  436</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* guardian = CreateControlledGuardian(90837, 0.0f, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  437</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  438</span> </div>
-<div class="line"><span class="lineno">  439</span>    SendPetAction(guardian-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>, Target-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  440</span>    ASSERT_EQ(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a1e7ec9745d2b9356267636aae280b3f8">GetForcedSpell</a>(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(PET_HOSTILE_SPELL_ID));</div>
-<div class="line"><span class="lineno">  441</span>    ASSERT_EQ(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a2484c82adc8c25c18ba91b6fe1b21065">GetForcedTarget</a>(), Target-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  442</span> </div>
-<div class="line"><span class="lineno">  443</span>    SendPetAction(guardian-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d">ACT_REACTION</a>);</div>
-<div class="line"><span class="lineno">  444</span> </div>
-<div class="line"><span class="lineno">  445</span>    EXPECT_TRUE(guardian-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a46a7576522c3b964bd50388091f95951">HasReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>));</div>
-<div class="line"><span class="lineno">  446</span>    EXPECT_EQ(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a1e7ec9745d2b9356267636aae280b3f8">GetForcedSpell</a>(), 0);</div>
-<div class="line"><span class="lineno">  447</span>    EXPECT_TRUE(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a2484c82adc8c25c18ba91b6fe1b21065">GetForcedTarget</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>());</div>
-<div class="line"><span class="lineno">  448</span> </div>
-<div class="line"><span class="lineno">  449</span>    Target-&gt;Relocate(2.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  450</span>    guardian-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(0);</div>
-<div class="line"><span class="lineno">  451</span>    EXPECT_FALSE(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ae1cfd41096a39c256a58d9db263eb5d8">HasCooldown</a>(PET_HOSTILE_SPELL_ID));</div>
-<div class="line"><span class="lineno">  452</span> </div>
-<div class="line"><span class="lineno">  453</span>    Owner-&gt;m_Controlled.erase(guardian);</div>
-<div class="line"><span class="lineno">  454</span>    Owner-&gt;SetMinionGUID(<a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
-<div class="line"><span class="lineno">  455</span> </div>
-<div class="line"><span class="lineno">  456</span>    TestActionPet* pet = CreateControlledPet();</div>
-<div class="line"><span class="lineno">  457</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  458</span> </div>
-<div class="line"><span class="lineno">  459</span>    SendPetCastSpell(pet-&gt;GetGUID(), 1, PET_HOSTILE_SPELL_ID, Target-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  460</span>    ASSERT_EQ(pet-&gt;GetCharmInfo()-&gt;GetForcedSpell(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(PET_HOSTILE_SPELL_ID));</div>
-<div class="line"><span class="lineno">  461</span>    ASSERT_EQ(pet-&gt;GetCharmInfo()-&gt;GetForcedTarget(), Target-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  462</span> </div>
-<div class="line"><span class="lineno">  463</span>    SendPetAction(pet-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d">ACT_REACTION</a>);</div>
-<div class="line"><span class="lineno">  464</span> </div>
-<div class="line"><span class="lineno">  465</span>    EXPECT_TRUE(pet-&gt;HasReactState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>));</div>
-<div class="line"><span class="lineno">  466</span>    EXPECT_EQ(pet-&gt;GetCharmInfo()-&gt;GetForcedSpell(), 0);</div>
-<div class="line"><span class="lineno">  467</span>    EXPECT_TRUE(pet-&gt;GetCharmInfo()-&gt;GetForcedTarget().IsEmpty());</div>
-<div class="line"><span class="lineno">  468</span> </div>
-<div class="line"><span class="lineno">  469</span>    Target-&gt;Relocate(2.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  470</span>    pet-&gt;AI()-&gt;UpdateAI(0);</div>
-<div class="line"><span class="lineno">  471</span>    EXPECT_FALSE(pet-&gt;GetSpellHistory()-&gt;HasCooldown(PET_HOSTILE_SPELL_ID));</div>
-<div class="line"><span class="lineno">  472</span>}</div>
-<div class="ttc" id="aCharmInfo_8h_html_aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952"><div class="ttname"><a href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a></div><div class="ttdeci">@ ACT_ENABLED</div><div class="ttdef"><b>Definition</b> CharmInfo.h:62</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  472</span>{</div>
+<div class="line"><span class="lineno">  473</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* guardian = CreateControlledGuardian(90837, 0.0f, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  474</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  475</span> </div>
+<div class="line"><span class="lineno">  476</span>    SendPetAction(guardian-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>, Target-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  477</span>    ASSERT_EQ(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a1e7ec9745d2b9356267636aae280b3f8">GetForcedSpell</a>(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(PET_HOSTILE_SPELL_ID));</div>
+<div class="line"><span class="lineno">  478</span>    ASSERT_EQ(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a2484c82adc8c25c18ba91b6fe1b21065">GetForcedTarget</a>(), Target-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  479</span> </div>
+<div class="line"><span class="lineno">  480</span>    SendPetAction(guardian-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d">ACT_REACTION</a>);</div>
+<div class="line"><span class="lineno">  481</span> </div>
+<div class="line"><span class="lineno">  482</span>    EXPECT_TRUE(guardian-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#a46a7576522c3b964bd50388091f95951">HasReactState</a>(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>));</div>
+<div class="line"><span class="lineno">  483</span>    EXPECT_EQ(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a1e7ec9745d2b9356267636aae280b3f8">GetForcedSpell</a>(), 0);</div>
+<div class="line"><span class="lineno">  484</span>    EXPECT_TRUE(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a66f99d0d7cdf9c7013788fe6265a5c3b">GetCharmInfo</a>()-&gt;<a class="code hl_function" href="../../dd/d80/structCharmInfo.html#a2484c82adc8c25c18ba91b6fe1b21065">GetForcedTarget</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a32695a11f47a244236e7bce277fcf3a8">IsEmpty</a>());</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>    Target-&gt;Relocate(2.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  487</span>    guardian-&gt;<a class="code hl_function" href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">AI</a>()-&gt;<a class="code hl_function" href="../../d0/ddd/classUnitAI.html#a7288294b38c6161ab1218d75fe622fc0">UpdateAI</a>(0);</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_FALSE(guardian-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ae1cfd41096a39c256a58d9db263eb5d8">HasCooldown</a>(PET_HOSTILE_SPELL_ID));</div>
+<div class="line"><span class="lineno">  489</span> </div>
+<div class="line"><span class="lineno">  490</span>    Owner-&gt;m_Controlled.erase(guardian);</div>
+<div class="line"><span class="lineno">  491</span>    Owner-&gt;SetMinionGUID(<a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  492</span> </div>
+<div class="line"><span class="lineno">  493</span>    TestActionPet* pet = CreateControlledPet();</div>
+<div class="line"><span class="lineno">  494</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  495</span> </div>
+<div class="line"><span class="lineno">  496</span>    SendPetCastSpell(pet-&gt;GetGUID(), 1, PET_HOSTILE_SPELL_ID, Target-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  497</span>    ASSERT_EQ(pet-&gt;GetCharmInfo()-&gt;GetForcedSpell(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a>(PET_HOSTILE_SPELL_ID));</div>
+<div class="line"><span class="lineno">  498</span>    ASSERT_EQ(pet-&gt;GetCharmInfo()-&gt;GetForcedTarget(), Target-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  499</span> </div>
+<div class="line"><span class="lineno">  500</span>    SendPetAction(pet-&gt;GetGUID(), <a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa0435ad3a133e548a54374e9d90d39f0d">ACT_REACTION</a>);</div>
+<div class="line"><span class="lineno">  501</span> </div>
+<div class="line"><span class="lineno">  502</span>    EXPECT_TRUE(pet-&gt;HasReactState(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#a5e9099d162ad74df5a3e3f5c0f056c37a8b5a7f923cba80ea3a429286eb38d0a0">REACT_PASSIVE</a>));</div>
+<div class="line"><span class="lineno">  503</span>    EXPECT_EQ(pet-&gt;GetCharmInfo()-&gt;GetForcedSpell(), 0);</div>
+<div class="line"><span class="lineno">  504</span>    EXPECT_TRUE(pet-&gt;GetCharmInfo()-&gt;GetForcedTarget().IsEmpty());</div>
+<div class="line"><span class="lineno">  505</span> </div>
+<div class="line"><span class="lineno">  506</span>    Target-&gt;Relocate(2.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  507</span>    pet-&gt;AI()-&gt;UpdateAI(0);</div>
+<div class="line"><span class="lineno">  508</span>    EXPECT_FALSE(pet-&gt;GetSpellHistory()-&gt;HasCooldown(PET_HOSTILE_SPELL_ID));</div>
+<div class="line"><span class="lineno">  509</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
 <div class="ttc" id="aclassCreature_html_a46a7576522c3b964bd50388091f95951"><div class="ttname"><a href="../../db/dd5/classCreature.html#a46a7576522c3b964bd50388091f95951">Creature::HasReactState</a></div><div class="ttdeci">bool HasReactState(ReactStates state) const</div><div class="ttdef"><b>Definition</b> Creature.h:109</div></div>
 <div class="ttc" id="aclassCreature_html_af2188eef9620b5af52ef2d3ac142db67"><div class="ttname"><a href="../../db/dd5/classCreature.html#af2188eef9620b5af52ef2d3ac142db67">Creature::AI</a></div><div class="ttdeci">CreatureAI * AI() const</div><div class="ttdef"><b>Definition</b> Creature.h:151</div></div>
@@ -384,7 +440,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="afe2fc60aff992445ea4c8effbc6dc10f" name="afe2fc60aff992445ea4c8effbc6dc10f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afe2fc60aff992445ea4c8effbc6dc10f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afe2fc60aff992445ea4c8effbc6dc10f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -408,37 +464,37 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  397</span>{</div>
-<div class="line"><span class="lineno">  398</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* first = CreateControlledGuardian(90837, 0.0f, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  399</span>    CreateControlledGuardian(90838, 0.0f, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  400</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  401</span> </div>
-<div class="line"><span class="lineno">  402</span>    SendPetAction(first-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>, Target-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  403</span> </div>
-<div class="line"><span class="lineno">  404</span>    <span class="keyword">auto</span> <span class="keyword">const</span> castFailed = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>);</div>
-<div class="line"><span class="lineno">  405</span>    <span class="keyword">auto</span> <span class="keyword">const</span> clearCooldown = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba8dbf9c423629147955fe6d4c78fb4c5b">SMSG_CLEAR_COOLDOWN</a>);</div>
-<div class="line"><span class="lineno">  406</span>    ASSERT_EQ(castFailed.size(), 1u);</div>
-<div class="line"><span class="lineno">  407</span>    ASSERT_EQ(clearCooldown.size(), 1u);</div>
-<div class="line"><span class="lineno">  408</span> </div>
-<div class="line"><span class="lineno">  409</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> failPkt(castFailed[0]);</div>
-<div class="line"><span class="lineno">  410</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 0u);</div>
-<div class="line"><span class="lineno">  411</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), PET_HOSTILE_SPELL_ID);</div>
-<div class="line"><span class="lineno">  412</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa6845123487453490658f1b1f746ef8c5">SPELL_FAILED_OUT_OF_RANGE</a>));</div>
-<div class="line"><span class="lineno">  413</span> </div>
-<div class="line"><span class="lineno">  414</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearPkt(clearCooldown[0]);</div>
-<div class="line"><span class="lineno">  415</span>    EXPECT_EQ(clearPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), PET_HOSTILE_SPELL_ID);</div>
-<div class="line"><span class="lineno">  416</span>    EXPECT_EQ(clearPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), first-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
-<div class="line"><span class="lineno">  417</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  434</span>{</div>
+<div class="line"><span class="lineno">  435</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* first = CreateControlledGuardian(90837, 0.0f, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  436</span>    CreateControlledGuardian(90838, 0.0f, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  437</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  438</span> </div>
+<div class="line"><span class="lineno">  439</span>    SendPetAction(first-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>, Target-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  440</span> </div>
+<div class="line"><span class="lineno">  441</span>    <span class="keyword">auto</span> <span class="keyword">const</span> castFailed = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>);</div>
+<div class="line"><span class="lineno">  442</span>    <span class="keyword">auto</span> <span class="keyword">const</span> clearCooldown = PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba8dbf9c423629147955fe6d4c78fb4c5b">SMSG_CLEAR_COOLDOWN</a>);</div>
+<div class="line"><span class="lineno">  443</span>    ASSERT_EQ(castFailed.size(), 1u);</div>
+<div class="line"><span class="lineno">  444</span>    ASSERT_EQ(clearCooldown.size(), 1u);</div>
+<div class="line"><span class="lineno">  445</span> </div>
+<div class="line"><span class="lineno">  446</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> failPkt(castFailed[0]);</div>
+<div class="line"><span class="lineno">  447</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), 0u);</div>
+<div class="line"><span class="lineno">  448</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), PET_HOSTILE_SPELL_ID);</div>
+<div class="line"><span class="lineno">  449</span>    EXPECT_EQ(failPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;(), <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa6845123487453490658f1b1f746ef8c5">SPELL_FAILED_OUT_OF_RANGE</a>));</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> clearPkt(clearCooldown[0]);</div>
+<div class="line"><span class="lineno">  452</span>    EXPECT_EQ(clearPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>&gt;(), PET_HOSTILE_SPELL_ID);</div>
+<div class="line"><span class="lineno">  453</span>    EXPECT_EQ(clearPkt.read&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#ac4dd6ce78ce3b840c53bd4b3c63ed09b">uint64</a>&gt;(), first-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">GetRawValue</a>());</div>
+<div class="line"><span class="lineno">  454</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_ade9b4e913a84079f5311c2817e3de9daa6845123487453490658f1b1f746ef8c5"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa6845123487453490658f1b1f746ef8c5">SPELL_FAILED_OUT_OF_RANGE</a></div><div class="ttdeci">@ SPELL_FAILED_OUT_OF_RANGE</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1034</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a65626f4640cb4f79c66ce9d5dda8ab27"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a65626f4640cb4f79c66ce9d5dda8ab27">ObjectGuid::GetRawValue</a></div><div class="ttdeci">uint64 GetRawValue() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:148</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba8dbf9c423629147955fe6d4c78fb4c5b"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba8dbf9c423629147955fe6d4c78fb4c5b">SMSG_CLEAR_COOLDOWN</a></div><div class="ttdeci">@ SMSG_CLEAR_COOLDOWN</div><div class="ttdef"><b>Definition</b> Opcodes.h:508</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00148">ObjectGuid::GetRawValue()</a>, <a class="el" href="../../#l00351">ByteBuffer::read()</a>, <a class="el" href="../../#l00508">SMSG_CLEAR_COOLDOWN</a>, <a class="el" href="../../#l00342">SMSG_PET_CAST_FAILED</a>, and <a class="el" href="../../#l01034">SPELL_FAILED_OUT_OF_RANGE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00148">ObjectGuid::GetRawValue()</a>, <a class="el" href="../../#l00353">ByteBuffer::read()</a>, <a class="el" href="../../#l00508">SMSG_CLEAR_COOLDOWN</a>, <a class="el" href="../../#l00342">SMSG_PET_CAST_FAILED</a>, and <a class="el" href="../../#l01034">SPELL_FAILED_OUT_OF_RANGE</a>.</p>
 
 </div>
 </div>
 <a id="a552ea14f376623f95a9fcb1929117271" name="a552ea14f376623f95a9fcb1929117271"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a552ea14f376623f95a9fcb1929117271">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a552ea14f376623f95a9fcb1929117271">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -462,17 +518,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  421</span>{</div>
-<div class="line"><span class="lineno">  422</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* first = CreateControlledGuardian(90837, 38.0f, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  423</span>    CreateControlledGuardian(90838, 0.0f, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  424</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  425</span> </div>
-<div class="line"><span class="lineno">  426</span>    SendPetAction(first-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>, Target-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  427</span> </div>
-<div class="line"><span class="lineno">  428</span>    EXPECT_TRUE(first-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ae1cfd41096a39c256a58d9db263eb5d8">HasCooldown</a>(PET_HOSTILE_SPELL_ID));</div>
-<div class="line"><span class="lineno">  429</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>).empty());</div>
-<div class="line"><span class="lineno">  430</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba8dbf9c423629147955fe6d4c78fb4c5b">SMSG_CLEAR_COOLDOWN</a>).empty());</div>
-<div class="line"><span class="lineno">  431</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  458</span>{</div>
+<div class="line"><span class="lineno">  459</span>    <a class="code hl_class" href="../../dc/d9f/classTestCreature.html">TestCreature</a>* first = CreateControlledGuardian(90837, 38.0f, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  460</span>    CreateControlledGuardian(90838, 0.0f, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  461</span>    Target-&gt;Relocate(40.0f, 0.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  462</span> </div>
+<div class="line"><span class="lineno">  463</span>    SendPetAction(first-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), PET_HOSTILE_SPELL_ID, <a class="code hl_enumvalue" href="../../da/d1e/CharmInfo_8h.html#aaec28a439b9086a5fd69bd5358bb46daa60dbce51e005270fd5bc183457883952">ACT_ENABLED</a>, Target-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  464</span> </div>
+<div class="line"><span class="lineno">  465</span>    EXPECT_TRUE(first-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#acaa5d00da85e4b9ffb9835b539dfbc42">GetSpellHistory</a>()-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ae1cfd41096a39c256a58d9db263eb5d8">HasCooldown</a>(PET_HOSTILE_SPELL_ID));</div>
+<div class="line"><span class="lineno">  466</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bad959b31adf2335af92f9a58c7240f305">SMSG_PET_CAST_FAILED</a>).empty());</div>
+<div class="line"><span class="lineno">  467</span>    EXPECT_TRUE(PetActionAnswerCapture::ByOpcode(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba8dbf9c423629147955fe6d4c78fb4c5b">SMSG_CLEAR_COOLDOWN</a>).empty());</div>
+<div class="line"><span class="lineno">  468</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00062">ACT_ENABLED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l01420">Unit::GetSpellHistory()</a>, <a class="el" href="../../#l00697">SpellHistory::HasCooldown()</a>, <a class="el" href="../../#l00508">SMSG_CLEAR_COOLDOWN</a>, and <a class="el" href="../../#l00342">SMSG_PET_CAST_FAILED</a>.</p>
 
@@ -484,7 +540,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_572b759f44e7b9e001fc06dd8a6b3a87.html">Server</a></li><li class="navelem"><a class="el" href="../../d7/d28/PetActionAnswersTest_8cpp.html">PetActionAnswersTest.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:06 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

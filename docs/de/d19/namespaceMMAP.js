@@ -1,6 +1,7 @@
 var namespaceMMAP =
 [
     [ "Config", "d8/da7/classMMAP_1_1Config.html", "d8/da7/classMMAP_1_1Config" ],
+    [ "DetourDataDeleter", "d1/d0d/structMMAP_1_1DetourDataDeleter.html", "d1/d0d/structMMAP_1_1DetourDataDeleter" ],
     [ "IntermediateValues", "de/d79/structMMAP_1_1IntermediateValues.html", "de/d79/structMMAP_1_1IntermediateValues" ],
     [ "MapBuilder", "d4/dab/classMMAP_1_1MapBuilder.html", "d4/dab/classMMAP_1_1MapBuilder" ],
     [ "MapTiles", "df/d51/structMMAP_1_1MapTiles.html", "df/d51/structMMAP_1_1MapTiles" ],
@@ -10,9 +11,11 @@ var namespaceMMAP =
     [ "NavMeshQueryDeleter", "d2/d9a/structMMAP_1_1NavMeshQueryDeleter.html", "d2/d9a/structMMAP_1_1NavMeshQueryDeleter" ],
     [ "ResolvedMeshConfig", "de/d4a/structMMAP_1_1ResolvedMeshConfig.html", "de/d4a/structMMAP_1_1ResolvedMeshConfig" ],
     [ "TerrainBuilder", "d3/dfe/classMMAP_1_1TerrainBuilder.html", "d3/dfe/classMMAP_1_1TerrainBuilder" ],
-    [ "Tile", "d2/dc0/structMMAP_1_1Tile.html", "d2/dc0/structMMAP_1_1Tile" ],
     [ "TileBuilder", "dd/d2d/classMMAP_1_1TileBuilder.html", "dd/d2d/classMMAP_1_1TileBuilder" ],
     [ "TileInfo", "d0/d9d/structMMAP_1_1TileInfo.html", "d0/d9d/structMMAP_1_1TileInfo" ],
+    [ "TileResult", "dd/d2f/structMMAP_1_1TileResult.html", "dd/d2f/structMMAP_1_1TileResult" ],
+    [ "TileWorker", "d6/d06/classMMAP_1_1TileWorker.html", "d6/d06/classMMAP_1_1TileWorker" ],
+    [ "DetourDataPtr", "de/d19/namespaceMMAP.html#a562c61c76b9e2704eba331499bc70ebb", null ],
     [ "ManagedNavMeshQuery", "de/d19/namespaceMMAP.html#aa9864ce68a669d59d8baee4cb742900b", null ],
     [ "TileList", "de/d19/namespaceMMAP.html#aa2aae6f254337f29866a5d240d5ec2b1", null ],
     [ "Grid", "de/d19/namespaceMMAP.html#a6ddcf7a168396ad1ecedfc4e5fe04c09", [
@@ -47,7 +50,6 @@ var namespaceMMAP =
     [ "holetab_v", "de/d19/namespaceMMAP.html#a8c5ddef856ef804076860bb176c6d9e1", null ],
     [ "INVALID_MAP_LIQ_HEIGHT", "de/d19/namespaceMMAP.html#a44bbf7085ddd1deacaae673ea4ec357c", null ],
     [ "INVALID_MAP_LIQ_HEIGHT_MAX", "de/d19/namespaceMMAP.html#a26a6da9ce81eb096651bf47cb90f947f", null ],
-    [ "MAP_FILE_NAME_FORMAT", "de/d19/namespaceMMAP.html#a1d57d156046bda88886b7488ab0b83bc", null ],
     [ "MAP_FILE_NAME_FORMAT", "de/d19/namespaceMMAP.html#a1d57d156046bda88886b7488ab0b83bc", null ],
     [ "MAP_VERSION_MAGIC", "de/d19/namespaceMMAP.html#aee23c8e21c084824373ce587f8fe1f04", null ],
     [ "TILE_FILE_NAME_FORMAT", "de/d19/namespaceMMAP.html#a27e34ce3b8808f2aa889e5c4e623059a", null ],

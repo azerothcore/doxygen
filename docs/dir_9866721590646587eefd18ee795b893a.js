@@ -2,8 +2,10 @@ var dir_9866721590646587eefd18ee795b893a =
 [
     [ "ItemStartSourceReuseTest.cpp", "d2/d28/ItemStartSourceReuseTest_8cpp.html", "d2/d28/ItemStartSourceReuseTest_8cpp" ],
     [ "ItemWorldObjectUpdateTest.cpp", "d7/dec/ItemWorldObjectUpdateTest_8cpp.html", "d7/dec/ItemWorldObjectUpdateTest_8cpp" ],
+    [ "PartyQuestStartSpellTest.cpp", "da/db6/PartyQuestStartSpellTest_8cpp.html", "da/db6/PartyQuestStartSpellTest_8cpp" ],
     [ "QuestAbandonTest.cpp", "d9/dfc/QuestAbandonTest_8cpp.html", "d9/dfc/QuestAbandonTest_8cpp" ],
     [ "QuestConfirmAcceptTest.cpp", "d5/d0c/QuestConfirmAcceptTest_8cpp.html", "d5/d0c/QuestConfirmAcceptTest_8cpp" ],
+    [ "QuestDialogStatusTest.cpp", "d9/dad/QuestDialogStatusTest_8cpp.html", "d9/dad/QuestDialogStatusTest_8cpp" ],
     [ "QuestFrameFollowUpTest.cpp", "d4/d17/QuestFrameFollowUpTest_8cpp.html", "d4/d17/QuestFrameFollowUpTest_8cpp" ],
     [ "QuestGiverChecksTest.cpp", "d9/dc7/QuestGiverChecksTest_8cpp.html", "d9/dc7/QuestGiverChecksTest_8cpp" ],
     [ "QuestInventoryFailureTest.cpp", "d1/d1d/QuestInventoryFailureTest_8cpp.html", "d1/d1d/QuestInventoryFailureTest_8cpp" ],

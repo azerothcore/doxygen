@@ -112,17 +112,25 @@ $(document).ready(function(){initNavTree('dc/d45/ItemLimitErrorCodesTest_8cpp.ht
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">DBCStores.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Item.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemPackets.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ItemTemplate.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">TestPlayer.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">TradeData.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Unit.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
 <code>#include &lt;cstring&gt;</code><br />
+<code>#include &lt;utility&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="">Go to the source code of this file.</a></p>
@@ -141,12 +149,16 @@ Functions</h2></td></tr>
 <tr class="separator:a86feecb024e6ef346bfdf124b5122124"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a64d6d1b56affc96068efc5fd93b0554d" id="r_a64d6d1b56affc96068efc5fd93b0554d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d45/ItemLimitErrorCodesTest_8cpp.html#a64d6d1b56affc96068efc5fd93b0554d">TEST_F</a> (ItemLimitErrorCodesTest, SocketingDuplicateUniqueEquippedGemStillSendsCode76)</td></tr>
 <tr class="separator:a64d6d1b56affc96068efc5fd93b0554d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac194def907c1821af4137242f69fd957" id="r_ac194def907c1821af4137242f69fd957"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d45/ItemLimitErrorCodesTest_8cpp.html#ac194def907c1821af4137242f69fd957">TEST_F</a> (ItemLimitErrorCodesTest, SocketingTradedItemOrGemIsRefused)</td></tr>
+<tr class="separator:ac194def907c1821af4137242f69fd957"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3b2c4ce6905b18f4eb3b41603cfda18" id="r_ae3b2c4ce6905b18f4eb3b41603cfda18"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d45/ItemLimitErrorCodesTest_8cpp.html#ae3b2c4ce6905b18f4eb3b41603cfda18">TEST_F</a> (ItemLimitErrorCodesTest, SocketingBankItemOrGemRequiresOpenBank)</td></tr>
+<tr class="separator:ae3b2c4ce6905b18f4eb3b41603cfda18"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abdd5cd7551f9527d20d64385e31e9989" id="r_abdd5cd7551f9527d20d64385e31e9989"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d45/ItemLimitErrorCodesTest_8cpp.html#abdd5cd7551f9527d20d64385e31e9989">TEST_F</a> (ItemLimitErrorCodesTest, SendEquipErrorNeverWritesCategoryZeroForLimitCategoryCodes)</td></tr>
 <tr class="separator:abdd5cd7551f9527d20d64385e31e9989"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ae0ef1b0b904587a5ec11ab4bed123a19" name="ae0ef1b0b904587a5ec11ab4bed123a19"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0ef1b0b904587a5ec11ab4bed123a19">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0ef1b0b904587a5ec11ab4bed123a19">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -170,51 +182,51 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  430</span>{</div>
-<div class="line"><span class="lineno">  431</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* head = AddItem(TEST_ARMOUR_HEAD_ENTRY);</div>
-<div class="line"><span class="lineno">  432</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* chest = AddItem(TEST_ARMOUR_CHEST_ENTRY);</div>
-<div class="line"><span class="lineno">  433</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* legs = AddItem(TEST_ARMOUR_LEGS_ENTRY);</div>
-<div class="line"><span class="lineno">  434</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
-<div class="line"><span class="lineno">  435</span>    ASSERT_NE(head, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  436</span>    ASSERT_NE(chest, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  437</span>    ASSERT_NE(legs, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  438</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  439</span> </div>
-<div class="line"><span class="lineno">  440</span>    head-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
-<div class="line"><span class="lineno">  441</span>    chest-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
-<div class="line"><span class="lineno">  442</span>    legs-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
-<div class="line"><span class="lineno">  443</span>    hands-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
-<div class="line"><span class="lineno">  444</span> </div>
-<div class="line"><span class="lineno">  445</span>    SendAutoEquip(head);</div>
-<div class="line"><span class="lineno">  446</span>    SendAutoEquip(chest);</div>
-<div class="line"><span class="lineno">  447</span>    SendAutoEquip(legs);</div>
-<div class="line"><span class="lineno">  448</span>    ASSERT_TRUE(head-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
-<div class="line"><span class="lineno">  449</span>    ASSERT_TRUE(chest-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
-<div class="line"><span class="lineno">  450</span>    ASSERT_TRUE(legs-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
-<div class="line"><span class="lineno">  451</span> </div>
-<div class="line"><span class="lineno">  452</span>    EquipErrorPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  453</span>    SendAutoEquip(hands);</div>
-<div class="line"><span class="lineno">  454</span> </div>
-<div class="line"><span class="lineno">  455</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  456</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  457</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, hands-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  458</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
-<div class="line"><span class="lineno">  459</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_GEM_LIMITCAT_ID);</div>
-<div class="line"><span class="lineno">  460</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  493</span>{</div>
+<div class="line"><span class="lineno">  494</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* head = AddItem(TEST_ARMOUR_HEAD_ENTRY);</div>
+<div class="line"><span class="lineno">  495</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* chest = AddItem(TEST_ARMOUR_CHEST_ENTRY);</div>
+<div class="line"><span class="lineno">  496</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* legs = AddItem(TEST_ARMOUR_LEGS_ENTRY);</div>
+<div class="line"><span class="lineno">  497</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
+<div class="line"><span class="lineno">  498</span>    ASSERT_NE(head, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  499</span>    ASSERT_NE(chest, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  500</span>    ASSERT_NE(legs, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  501</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  502</span> </div>
+<div class="line"><span class="lineno">  503</span>    head-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
+<div class="line"><span class="lineno">  504</span>    chest-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
+<div class="line"><span class="lineno">  505</span>    legs-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
+<div class="line"><span class="lineno">  506</span>    hands-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
+<div class="line"><span class="lineno">  507</span> </div>
+<div class="line"><span class="lineno">  508</span>    SendAutoEquip(head);</div>
+<div class="line"><span class="lineno">  509</span>    SendAutoEquip(chest);</div>
+<div class="line"><span class="lineno">  510</span>    SendAutoEquip(legs);</div>
+<div class="line"><span class="lineno">  511</span>    ASSERT_TRUE(head-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
+<div class="line"><span class="lineno">  512</span>    ASSERT_TRUE(chest-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
+<div class="line"><span class="lineno">  513</span>    ASSERT_TRUE(legs-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
+<div class="line"><span class="lineno">  514</span> </div>
+<div class="line"><span class="lineno">  515</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  516</span>    SendAutoEquip(hands);</div>
+<div class="line"><span class="lineno">  517</span> </div>
+<div class="line"><span class="lineno">  518</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  519</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  520</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, hands-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  521</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
+<div class="line"><span class="lineno">  522</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_GEM_LIMITCAT_ID);</div>
+<div class="line"><span class="lineno">  523</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:131</div></div>
-<div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a></div><div class="ttdeci">@ SOCK_ENCHANTMENT_SLOT</div><div class="ttdef"><b>Definition</b> Item.h:172</div></div>
-<div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:221</div></div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:134</div></div>
+<div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a></div><div class="ttdeci">@ SOCK_ENCHANTMENT_SLOT</div><div class="ttdef"><b>Definition</b> Item.h:175</div></div>
+<div class="ttc" id="aclassItem_html"><div class="ttname"><a href="../../d0/dae/classItem.html">Item</a></div><div class="ttdef"><b>Definition</b> Item.h:224</div></div>
 <div class="ttc" id="aclassItem_html_a74aacf543eefc8a1423c31a4e8a3d5ce"><div class="ttname"><a href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">Item::IsEquipped</a></div><div class="ttdeci">bool IsEquipped() const</div><div class="ttdef"><b>Definition</b> Item.cpp:803</div></div>
 <div class="ttc" id="aclassItem_html_ae8d2fbf34ec3de7d993129bfd06ba6be"><div class="ttname"><a href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">Item::SetEnchantment</a></div><div class="ttdeci">void SetEnchantment(EnchantmentSlot slot, uint32 id, uint32 duration, uint32 charges, ObjectGuid caster=ObjectGuid::Empty)</div><div class="ttdef"><b>Definition</b> Item.cpp:983</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00803">Item::IsEquipped()</a>, <a class="el" href="../../#l00983">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00172">SOCK_ENCHANTMENT_SLOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00134">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00803">Item::IsEquipped()</a>, <a class="el" href="../../#l00983">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00175">SOCK_ENCHANTMENT_SLOT</a>.</p>
 
 </div>
 </div>
 <a id="aab29770091481e23c6ad0a26861d891a" name="aab29770091481e23c6ad0a26861d891a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab29770091481e23c6ad0a26861d891a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aab29770091481e23c6ad0a26861d891a">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -238,31 +250,31 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  409</span>{</div>
-<div class="line"><span class="lineno">  410</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* normal = AddItem(TEST_TRINKET_NORMAL_ENTRY);</div>
-<div class="line"><span class="lineno">  411</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* heroic = AddItem(TEST_TRINKET_HEROIC_ENTRY);</div>
-<div class="line"><span class="lineno">  412</span>    ASSERT_NE(normal, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  413</span>    ASSERT_NE(heroic, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  414</span> </div>
-<div class="line"><span class="lineno">  415</span>    SendAutoEquip(normal);</div>
-<div class="line"><span class="lineno">  416</span>    ASSERT_TRUE(normal-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
-<div class="line"><span class="lineno">  417</span> </div>
-<div class="line"><span class="lineno">  418</span>    EquipErrorPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  419</span>    SendAutoEquip(heroic);</div>
-<div class="line"><span class="lineno">  420</span> </div>
-<div class="line"><span class="lineno">  421</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  422</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  423</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, heroic-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  424</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
-<div class="line"><span class="lineno">  425</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_TRINKET_LIMITCAT_ID);</div>
-<div class="line"><span class="lineno">  426</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  472</span>{</div>
+<div class="line"><span class="lineno">  473</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* normal = AddItem(TEST_TRINKET_NORMAL_ENTRY);</div>
+<div class="line"><span class="lineno">  474</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* heroic = AddItem(TEST_TRINKET_HEROIC_ENTRY);</div>
+<div class="line"><span class="lineno">  475</span>    ASSERT_NE(normal, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  476</span>    ASSERT_NE(heroic, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    SendAutoEquip(normal);</div>
+<div class="line"><span class="lineno">  479</span>    ASSERT_TRUE(normal-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
+<div class="line"><span class="lineno">  480</span> </div>
+<div class="line"><span class="lineno">  481</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  482</span>    SendAutoEquip(heroic);</div>
+<div class="line"><span class="lineno">  483</span> </div>
+<div class="line"><span class="lineno">  484</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  485</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  486</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, heroic-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  487</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
+<div class="line"><span class="lineno">  488</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_TRINKET_LIMITCAT_ID);</div>
+<div class="line"><span class="lineno">  489</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00803">Item::IsEquipped()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00134">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, and <a class="el" href="../../#l00803">Item::IsEquipped()</a>.</p>
 
 </div>
 </div>
 <a id="abdd5cd7551f9527d20d64385e31e9989" name="abdd5cd7551f9527d20d64385e31e9989"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abdd5cd7551f9527d20d64385e31e9989">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#abdd5cd7551f9527d20d64385e31e9989">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -286,43 +298,102 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  536</span>{</div>
-<div class="line"><span class="lineno">  537</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* noLimitItem = AddItem(TEST_NO_LIMITCAT_ITEM_ENTRY);</div>
-<div class="line"><span class="lineno">  538</span>    ASSERT_NE(noLimitItem, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  539</span> </div>
-<div class="line"><span class="lineno">  540</span>    <a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20fa">InventoryResult</a> <span class="keyword">const</span> codes[] = {</div>
-<div class="line"><span class="lineno">  541</span>        <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>,</div>
-<div class="line"><span class="lineno">  542</span>        <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>,</div>
-<div class="line"><span class="lineno">  543</span>        <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a></div>
-<div class="line"><span class="lineno">  544</span>    };</div>
-<div class="line"><span class="lineno">  545</span> </div>
-<div class="line"><span class="lineno">  546</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20fa">InventoryResult</a> code : codes)</div>
-<div class="line"><span class="lineno">  547</span>    {</div>
-<div class="line"><span class="lineno">  548</span>        EquipErrorPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  549</span>        PlayerObj-&gt;SendEquipError(code, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  550</span>        PlayerObj-&gt;SendEquipError(code, noLimitItem, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  551</span>        PlayerObj-&gt;SendEquipError(code, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>, TEST_INVALID_LIMITCAT_ITEM_ENTRY);</div>
-<div class="line"><span class="lineno">  552</span> </div>
-<div class="line"><span class="lineno">  553</span>        ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 3u);</div>
-<div class="line"><span class="lineno">  554</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; ev : EquipErrorPacketCapture::Errors)</div>
-<div class="line"><span class="lineno">  555</span>        {</div>
-<div class="line"><span class="lineno">  556</span>            EXPECT_NE(ev.Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  557</span>            EXPECT_NE(ev.Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  558</span>            EXPECT_NE(ev.Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  559</span>            EXPECT_FALSE(ev.HasExtraU32);</div>
-<div class="line"><span class="lineno">  560</span>        }</div>
-<div class="line"><span class="lineno">  561</span>    }</div>
-<div class="line"><span class="lineno">  562</span>}</div>
-<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20fa"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20fa">InventoryResult</a></div><div class="ttdeci">InventoryResult</div><div class="ttdef"><b>Definition</b> Item.h:46</div></div>
-<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:130</div></div>
-<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:135</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  667</span>{</div>
+<div class="line"><span class="lineno">  668</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* noLimitItem = AddItem(TEST_NO_LIMITCAT_ITEM_ENTRY);</div>
+<div class="line"><span class="lineno">  669</span>    ASSERT_NE(noLimitItem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  670</span> </div>
+<div class="line"><span class="lineno">  671</span>    <a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20fa">InventoryResult</a> <span class="keyword">const</span> codes[] = {</div>
+<div class="line"><span class="lineno">  672</span>        <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>,</div>
+<div class="line"><span class="lineno">  673</span>        <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>,</div>
+<div class="line"><span class="lineno">  674</span>        <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a></div>
+<div class="line"><span class="lineno">  675</span>    };</div>
+<div class="line"><span class="lineno">  676</span> </div>
+<div class="line"><span class="lineno">  677</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20fa">InventoryResult</a> code : codes)</div>
+<div class="line"><span class="lineno">  678</span>    {</div>
+<div class="line"><span class="lineno">  679</span>        EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  680</span>        PlayerObj-&gt;SendEquipError(code, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  681</span>        PlayerObj-&gt;SendEquipError(code, noLimitItem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  682</span>        PlayerObj-&gt;SendEquipError(code, <span class="keyword">nullptr</span>, <span class="keyword">nullptr</span>, TEST_INVALID_LIMITCAT_ITEM_ENTRY);</div>
+<div class="line"><span class="lineno">  683</span> </div>
+<div class="line"><span class="lineno">  684</span>        ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 3u);</div>
+<div class="line"><span class="lineno">  685</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; ev : EquipErrorPacketCapture::Errors)</div>
+<div class="line"><span class="lineno">  686</span>        {</div>
+<div class="line"><span class="lineno">  687</span>            EXPECT_NE(ev.Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  688</span>            EXPECT_NE(ev.Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  689</span>            EXPECT_NE(ev.Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  690</span>            EXPECT_FALSE(ev.HasExtraU32);</div>
+<div class="line"><span class="lineno">  691</span>        }</div>
+<div class="line"><span class="lineno">  692</span>    }</div>
+<div class="line"><span class="lineno">  693</span>}</div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20fa"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20fa">InventoryResult</a></div><div class="ttdeci">InventoryResult</div><div class="ttdef"><b>Definition</b> Item.h:49</div></div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa06048b9e64b69cc90bd4d3cc815eb585">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:133</div></div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa066ef6388b6ad01d0e890065cd12a069">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</div><div class="ttdef"><b>Definition</b> Item.h:138</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00130">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>, <a class="el" href="../../#l00135">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a>, <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, and <a class="el" href="../../#l04170">Player::SendEquipError()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00133">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_COUNT_EXCEEDED</a>, <a class="el" href="../../#l00138">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_EQUIPPED_EXCEEDED</a>, <a class="el" href="../../#l00134">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, and <a class="el" href="../../#l04177">Player::SendEquipError()</a>.</p>
+
+</div>
+</div>
+<a id="ae3b2c4ce6905b18f4eb3b41603cfda18" name="ae3b2c4ce6905b18f4eb3b41603cfda18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3b2c4ce6905b18f4eb3b41603cfda18">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/9]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">ItemLimitErrorCodesTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SocketingBankItemOrGemRequiresOpenBank&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  640</span>{</div>
+<div class="line"><span class="lineno">  641</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* bagItem = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
+<div class="line"><span class="lineno">  642</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* bagGem = AddItem(TEST_GEM_LIMITCAT_ENTRY);</div>
+<div class="line"><span class="lineno">  643</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* bankItem = AddItemToBank(TEST_ARMOUR_HANDS_ENTRY, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546">BANK_SLOT_ITEM_START</a>);</div>
+<div class="line"><span class="lineno">  644</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* bankGem = AddItemToBank(TEST_GEM_LIMITCAT_ENTRY, <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546">BANK_SLOT_ITEM_START</a> + 1);</div>
+<div class="line"><span class="lineno">  645</span>    ASSERT_NE(bagItem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  646</span>    ASSERT_NE(bagGem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  647</span>    ASSERT_NE(bankItem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  648</span>    ASSERT_NE(bankGem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  649</span> </div>
+<div class="line"><span class="lineno">  650</span>    ExpectSocketRefused(bagItem, bankGem, <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>);</div>
+<div class="line"><span class="lineno">  651</span>    ExpectSocketRefused(bankItem, bagGem, <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>);</div>
+<div class="line"><span class="lineno">  652</span> </div>
+<div class="line"><span class="lineno">  653</span>    Vendor-&gt;SetNpcFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2a29b833bdfa06ddcecd79767dfd521f8f">UNIT_NPC_FLAG_BANKER</a>);</div>
+<div class="line"><span class="lineno">  654</span>    PlayerObj-&gt;GetSession()-&gt;SendShowBank(Vendor-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  655</span> </div>
+<div class="line"><span class="lineno">  656</span>    <a class="code hl_class" href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a> <span class="keyword">const</span> bankGemGuid = bankGem-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>();</div>
+<div class="line"><span class="lineno">  657</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  658</span>    SendSocketGems(bankItem, bankGemGuid);</div>
+<div class="line"><span class="lineno">  659</span> </div>
+<div class="line"><span class="lineno">  660</span>    EXPECT_TRUE(EquipErrorPacketCapture::Errors.empty());</div>
+<div class="line"><span class="lineno">  661</span>    EXPECT_EQ(bankItem-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">GetEnchantmentId</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>), TEST_GEM_ENCHANT_ID);</div>
+<div class="line"><span class="lineno">  662</span>    EXPECT_EQ(PlayerObj-&gt;GetItemByGuid(bankGemGuid), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  663</span>}</div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa9e413b957ce495535cf68319ee19f152">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a></div><div class="ttdeci">@ EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</div><div class="ttdef"><b>Definition</b> Item.h:85</div></div>
+<div class="ttc" id="aPlayer_8h_html_a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a8db93a42b48c6f627796a8ef38bbd2f2aa69f68ed66e52b3fb5f86cb25dee7546">BANK_SLOT_ITEM_START</a></div><div class="ttdeci">@ BANK_SLOT_ITEM_START</div><div class="ttdef"><b>Definition</b> Player.h:710</div></div>
+<div class="ttc" id="aUnitDefines_8h_html_ab054baf099d873bce22a0e84ae1090e2a29b833bdfa06ddcecd79767dfd521f8f"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#ab054baf099d873bce22a0e84ae1090e2a29b833bdfa06ddcecd79767dfd521f8f">UNIT_NPC_FLAG_BANKER</a></div><div class="ttdeci">@ UNIT_NPC_FLAG_BANKER</div><div class="ttdef"><b>Definition</b> UnitDefines.h:341</div></div>
+<div class="ttc" id="aclassItem_html_a3101b3bc0f7feae75e77130da5f3b9a5"><div class="ttname"><a href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">Item::GetEnchantmentId</a></div><div class="ttdeci">uint32 GetEnchantmentId(EnchantmentSlot slot) const</div><div class="ttdef"><b>Definition</b> Item.h:308</div></div>
+<div class="ttc" id="aclassObjectGuid_html"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html">ObjectGuid</a></div><div class="ttdef"><b>Definition</b> ObjectGuid.h:124</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00710">BANK_SLOT_ITEM_START</a>, <a class="el" href="../../#l00085">EQUIP_ERR_TOO_FAR_AWAY_FROM_BANK</a>, <a class="el" href="../../#l00308">Item::GetEnchantmentId()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00431">Player::GetItemByGuid()</a>, <a class="el" href="../../#l02044">Player::GetSession()</a>, <a class="el" href="../../#l00188">WorldSession::SendShowBank()</a>, <a class="el" href="../../#l00801">Unit::SetNpcFlag()</a>, <a class="el" href="../../#l00175">SOCK_ENCHANTMENT_SLOT</a>, and <a class="el" href="../../#l00341">UNIT_NPC_FLAG_BANKER</a>.</p>
 
 </div>
 </div>
 <a id="a64d6d1b56affc96068efc5fd93b0554d" name="a64d6d1b56affc96068efc5fd93b0554d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a64d6d1b56affc96068efc5fd93b0554d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a64d6d1b56affc96068efc5fd93b0554d">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -346,29 +417,45 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  518</span>{</div>
-<div class="line"><span class="lineno">  519</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
-<div class="line"><span class="lineno">  520</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem1 = AddItem(TEST_GEM_UNIQUE_ENTRY);</div>
-<div class="line"><span class="lineno">  521</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem2 = AddItem(TEST_GEM_UNIQUE_ENTRY);</div>
-<div class="line"><span class="lineno">  522</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  523</span>    ASSERT_NE(gem1, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  524</span>    ASSERT_NE(gem2, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  525</span> </div>
-<div class="line"><span class="lineno">  526</span>    EquipErrorPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  527</span>    SendSocketGems(hands, gem1-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), gem2-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  528</span> </div>
-<div class="line"><span class="lineno">  529</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  530</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaaf35c01a71211832909d1fad60a65901">EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</a>));</div>
-<div class="line"><span class="lineno">  531</span>    EXPECT_FALSE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
-<div class="line"><span class="lineno">  532</span>}</div>
-<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faaaf35c01a71211832909d1fad60a65901"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaaf35c01a71211832909d1fad60a65901">EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</div><div class="ttdef"><b>Definition</b> Item.h:122</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  581</span>{</div>
+<div class="line"><span class="lineno">  582</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
+<div class="line"><span class="lineno">  583</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem1 = AddItem(TEST_GEM_UNIQUE_ENTRY);</div>
+<div class="line"><span class="lineno">  584</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem2 = AddItem(TEST_GEM_UNIQUE_ENTRY);</div>
+<div class="line"><span class="lineno">  585</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  586</span>    ASSERT_NE(gem1, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  587</span>    ASSERT_NE(gem2, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  588</span> </div>
+<div class="line"><span class="lineno">  589</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  590</span>    SendSocketGems(hands, gem1-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), gem2-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  591</span> </div>
+<div class="line"><span class="lineno">  592</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  593</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaaf35c01a71211832909d1fad60a65901">EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</a>));</div>
+<div class="line"><span class="lineno">  594</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  595</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].OtherItemGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  596</span>    EXPECT_FALSE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
+<div class="line"><span class="lineno">  597</span> </div>
+<div class="line"><span class="lineno">  598</span>    SendSocketGems(hands, gem1-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  599</span>    ASSERT_EQ(hands-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">GetEnchantmentId</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>), TEST_GEM_UNIQUE_ENCHANT_ID);</div>
+<div class="line"><span class="lineno">  600</span> </div>
+<div class="line"><span class="lineno">  601</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  602</span>    SendSocketGems(hands, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>, gem2-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  603</span> </div>
+<div class="line"><span class="lineno">  604</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  605</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaaf35c01a71211832909d1fad60a65901">EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</a>));</div>
+<div class="line"><span class="lineno">  606</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  607</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].OtherItemGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  608</span>    EXPECT_EQ(hands-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">GetEnchantmentId</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a62e9b1701f49b43b80d5c4f57e2ef58b">SOCK_ENCHANTMENT_SLOT_2</a>), 0u);</div>
+<div class="line"><span class="lineno">  609</span>}</div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faaaf35c01a71211832909d1fad60a65901"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaaf35c01a71211832909d1fad60a65901">EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</a></div><div class="ttdeci">@ EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</div><div class="ttdef"><b>Definition</b> Item.h:125</div></div>
+<div class="ttc" id="aItem_8h_html_af61f52556a9623cc79e50bc6fca5f593a62e9b1701f49b43b80d5c4f57e2ef58b"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a62e9b1701f49b43b80d5c4f57e2ef58b">SOCK_ENCHANTMENT_SLOT_2</a></div><div class="ttdeci">@ SOCK_ENCHANTMENT_SLOT_2</div><div class="ttdef"><b>Definition</b> Item.h:176</div></div>
+<div class="ttc" id="aclassObjectGuid_html_a14039d3f3df79203693f713495503165"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a></div><div class="ttdeci">static ObjectGuid const Empty</div><div class="ttdef"><b>Definition</b> ObjectGuid.h:126</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00122">EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</a>, and <a class="el" href="../../#l00124">Object::GetGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00125">EQUIP_ERR_ITEM_UNIQUE_EQUIPPABLE_SOCKETED</a>, <a class="el" href="../../#l00308">Item::GetEnchantmentId()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00175">SOCK_ENCHANTMENT_SLOT</a>, and <a class="el" href="../../#l00176">SOCK_ENCHANTMENT_SLOT_2</a>.</p>
 
 </div>
 </div>
 <a id="a1eaa3b3d747bd6b25032a4c7de32f2f9" name="a1eaa3b3d747bd6b25032a4c7de32f2f9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1eaa3b3d747bd6b25032a4c7de32f2f9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eaa3b3d747bd6b25032a4c7de32f2f9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -392,44 +479,44 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  464</span>{</div>
-<div class="line"><span class="lineno">  465</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* head = AddItem(TEST_ARMOUR_HEAD_ENTRY);</div>
-<div class="line"><span class="lineno">  466</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* chest = AddItem(TEST_ARMOUR_CHEST_ENTRY);</div>
-<div class="line"><span class="lineno">  467</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* legs = AddItem(TEST_ARMOUR_LEGS_ENTRY);</div>
-<div class="line"><span class="lineno">  468</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
-<div class="line"><span class="lineno">  469</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem4 = AddItem(TEST_GEM_LIMITCAT_ENTRY);</div>
-<div class="line"><span class="lineno">  470</span>    ASSERT_NE(head, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  471</span>    ASSERT_NE(chest, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  472</span>    ASSERT_NE(legs, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  473</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  474</span>    ASSERT_NE(gem4, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  475</span> </div>
-<div class="line"><span class="lineno">  476</span>    head-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
-<div class="line"><span class="lineno">  477</span>    chest-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
-<div class="line"><span class="lineno">  478</span>    legs-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
-<div class="line"><span class="lineno">  479</span> </div>
-<div class="line"><span class="lineno">  480</span>    SendAutoEquip(head);</div>
-<div class="line"><span class="lineno">  481</span>    SendAutoEquip(chest);</div>
-<div class="line"><span class="lineno">  482</span>    SendAutoEquip(legs);</div>
-<div class="line"><span class="lineno">  483</span>    SendAutoEquip(hands);</div>
-<div class="line"><span class="lineno">  484</span>    ASSERT_TRUE(hands-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
-<div class="line"><span class="lineno">  485</span> </div>
-<div class="line"><span class="lineno">  486</span>    EquipErrorPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  487</span>    SendSocketGems(hands, gem4-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  488</span> </div>
-<div class="line"><span class="lineno">  489</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  490</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  491</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, hands-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  492</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
-<div class="line"><span class="lineno">  493</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_GEM_LIMITCAT_ID);</div>
-<div class="line"><span class="lineno">  494</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  527</span>{</div>
+<div class="line"><span class="lineno">  528</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* head = AddItem(TEST_ARMOUR_HEAD_ENTRY);</div>
+<div class="line"><span class="lineno">  529</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* chest = AddItem(TEST_ARMOUR_CHEST_ENTRY);</div>
+<div class="line"><span class="lineno">  530</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* legs = AddItem(TEST_ARMOUR_LEGS_ENTRY);</div>
+<div class="line"><span class="lineno">  531</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
+<div class="line"><span class="lineno">  532</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem4 = AddItem(TEST_GEM_LIMITCAT_ENTRY);</div>
+<div class="line"><span class="lineno">  533</span>    ASSERT_NE(head, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  534</span>    ASSERT_NE(chest, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  535</span>    ASSERT_NE(legs, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  536</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  537</span>    ASSERT_NE(gem4, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  538</span> </div>
+<div class="line"><span class="lineno">  539</span>    head-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
+<div class="line"><span class="lineno">  540</span>    chest-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
+<div class="line"><span class="lineno">  541</span>    legs-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#ae8d2fbf34ec3de7d993129bfd06ba6be">SetEnchantment</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>, TEST_GEM_ENCHANT_ID, 0, 0);</div>
+<div class="line"><span class="lineno">  542</span> </div>
+<div class="line"><span class="lineno">  543</span>    SendAutoEquip(head);</div>
+<div class="line"><span class="lineno">  544</span>    SendAutoEquip(chest);</div>
+<div class="line"><span class="lineno">  545</span>    SendAutoEquip(legs);</div>
+<div class="line"><span class="lineno">  546</span>    SendAutoEquip(hands);</div>
+<div class="line"><span class="lineno">  547</span>    ASSERT_TRUE(hands-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a74aacf543eefc8a1423c31a4e8a3d5ce">IsEquipped</a>());</div>
+<div class="line"><span class="lineno">  548</span> </div>
+<div class="line"><span class="lineno">  549</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  550</span>    SendSocketGems(hands, gem4-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  551</span> </div>
+<div class="line"><span class="lineno">  552</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  553</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  554</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  555</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
+<div class="line"><span class="lineno">  556</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_GEM_LIMITCAT_ID);</div>
+<div class="line"><span class="lineno">  557</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00803">Item::IsEquipped()</a>, <a class="el" href="../../#l00983">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00172">SOCK_ENCHANTMENT_SLOT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00134">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00803">Item::IsEquipped()</a>, <a class="el" href="../../#l00983">Item::SetEnchantment()</a>, and <a class="el" href="../../#l00175">SOCK_ENCHANTMENT_SLOT</a>.</p>
 
 </div>
 </div>
 <a id="a86feecb024e6ef346bfdf124b5122124" name="a86feecb024e6ef346bfdf124b5122124"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a86feecb024e6ef346bfdf124b5122124">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a86feecb024e6ef346bfdf124b5122124">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -453,30 +540,85 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  498</span>{</div>
-<div class="line"><span class="lineno">  499</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
-<div class="line"><span class="lineno">  500</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem1 = AddItem(TEST_GEM_SINGLE_LIMITCAT_ENTRY);</div>
-<div class="line"><span class="lineno">  501</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem2 = AddItem(TEST_GEM_SINGLE_LIMITCAT_ENTRY);</div>
-<div class="line"><span class="lineno">  502</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  503</span>    ASSERT_NE(gem1, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  504</span>    ASSERT_NE(gem2, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  505</span> </div>
-<div class="line"><span class="lineno">  506</span>    EquipErrorPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  507</span>    SendSocketGems(hands, gem1-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), gem2-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  508</span> </div>
-<div class="line"><span class="lineno">  509</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  510</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
-<div class="line"><span class="lineno">  511</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, hands-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
-<div class="line"><span class="lineno">  512</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
-<div class="line"><span class="lineno">  513</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_GEM_SINGLE_LIMITCAT_ID);</div>
-<div class="line"><span class="lineno">  514</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  561</span>{</div>
+<div class="line"><span class="lineno">  562</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* hands = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
+<div class="line"><span class="lineno">  563</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem1 = AddItem(TEST_GEM_SINGLE_LIMITCAT_ENTRY);</div>
+<div class="line"><span class="lineno">  564</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* gem2 = AddItem(TEST_GEM_SINGLE_LIMITCAT_ENTRY);</div>
+<div class="line"><span class="lineno">  565</span>    ASSERT_NE(hands, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  566</span>    ASSERT_NE(gem1, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  567</span>    ASSERT_NE(gem2, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  568</span> </div>
+<div class="line"><span class="lineno">  569</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  570</span>    SendSocketGems(hands, gem1-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>(), gem2-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  571</span> </div>
+<div class="line"><span class="lineno">  572</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  573</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa5a7f7dd1e775957af50c39d3a270b6b3">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>));</div>
+<div class="line"><span class="lineno">  574</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ItemGuid, <a class="code hl_variable" href="../../d0/d0a/classObjectGuid.html#a14039d3f3df79203693f713495503165">ObjectGuid::Empty</a>);</div>
+<div class="line"><span class="lineno">  575</span>    ASSERT_TRUE(EquipErrorPacketCapture::Errors[0].HasExtraU32);</div>
+<div class="line"><span class="lineno">  576</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].ExtraU32, TEST_GEM_SINGLE_LIMITCAT_ID);</div>
+<div class="line"><span class="lineno">  577</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00131">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, and <a class="el" href="../../#l00124">Object::GetGUID()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00126">ObjectGuid::Empty</a>, <a class="el" href="../../#l00134">EQUIP_ERR_ITEM_MAX_LIMIT_CATEGORY_SOCKETED_EXCEEDED</a>, and <a class="el" href="../../#l00124">Object::GetGUID()</a>.</p>
+
+</div>
+</div>
+<a id="ac194def907c1821af4137242f69fd957" name="ac194def907c1821af4137242f69fd957"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac194def907c1821af4137242f69fd957">&#9670;&#160;</a></span>TEST_F() <span class="overload">[8/9]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">ItemLimitErrorCodesTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">SocketingTradedItemOrGemIsRefused&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  613</span>{</div>
+<div class="line"><span class="lineno">  614</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* tradedItem = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
+<div class="line"><span class="lineno">  615</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* bagItem = AddItem(TEST_ARMOUR_HANDS_ENTRY);</div>
+<div class="line"><span class="lineno">  616</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* tradedGem = AddItem(TEST_GEM_LIMITCAT_ENTRY);</div>
+<div class="line"><span class="lineno">  617</span>    <a class="code hl_class" href="../../d0/dae/classItem.html">Item</a>* bagGem = AddItem(TEST_GEM_LIMITCAT_ENTRY);</div>
+<div class="line"><span class="lineno">  618</span>    ASSERT_NE(tradedItem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  619</span>    ASSERT_NE(bagItem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  620</span>    ASSERT_NE(tradedGem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  621</span>    ASSERT_NE(bagGem, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  622</span> </div>
+<div class="line"><span class="lineno">  623</span>    OpenTradeWithPartner();</div>
+<div class="line"><span class="lineno">  624</span>    SendSetTradeItem(0, tradedItem);</div>
+<div class="line"><span class="lineno">  625</span>    SendSetTradeItem(1, tradedGem);</div>
+<div class="line"><span class="lineno">  626</span>    ASSERT_NE(PlayerObj-&gt;GetTradeData(), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  627</span>    ASSERT_TRUE(PlayerObj-&gt;GetTradeData()-&gt;HasItem(tradedItem-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()));</div>
+<div class="line"><span class="lineno">  628</span>    ASSERT_TRUE(PlayerObj-&gt;GetTradeData()-&gt;HasItem(tradedGem-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>()));</div>
+<div class="line"><span class="lineno">  629</span> </div>
+<div class="line"><span class="lineno">  630</span>    ExpectSocketRefused(tradedItem, bagGem, <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b39d4ffcba3f7d495af0224af953cd0">EQUIP_ERR_CANT_DO_RIGHT_NOW</a>);</div>
+<div class="line"><span class="lineno">  631</span>    ExpectSocketRefused(bagItem, tradedGem, <a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b39d4ffcba3f7d495af0224af953cd0">EQUIP_ERR_CANT_DO_RIGHT_NOW</a>);</div>
+<div class="line"><span class="lineno">  632</span> </div>
+<div class="line"><span class="lineno">  633</span>    <span class="comment">// Items outside the trade can be socketed</span></div>
+<div class="line"><span class="lineno">  634</span>    SendSocketGems(bagItem, bagGem-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>());</div>
+<div class="line"><span class="lineno">  635</span>    EXPECT_EQ(bagItem-&gt;<a class="code hl_function" href="../../d0/dae/classItem.html#a3101b3bc0f7feae75e77130da5f3b9a5">GetEnchantmentId</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#af61f52556a9623cc79e50bc6fca5f593a7fcc40f42c68445da6816046f8ef013f">SOCK_ENCHANTMENT_SLOT</a>), TEST_GEM_ENCHANT_ID);</div>
+<div class="line"><span class="lineno">  636</span>}</div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faa8b39d4ffcba3f7d495af0224af953cd0"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faa8b39d4ffcba3f7d495af0224af953cd0">EQUIP_ERR_CANT_DO_RIGHT_NOW</a></div><div class="ttdeci">@ EQUIP_ERR_CANT_DO_RIGHT_NOW</div><div class="ttdef"><b>Definition</b> Item.h:89</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00089">EQUIP_ERR_CANT_DO_RIGHT_NOW</a>, <a class="el" href="../../#l00308">Item::GetEnchantmentId()</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l01396">Player::GetTradeData()</a>, <a class="el" href="../../#l00034">TradeData::HasItem()</a>, and <a class="el" href="../../#l00175">SOCK_ENCHANTMENT_SLOT</a>.</p>
 
 </div>
 </div>
 <a id="a95c78e67594a506f940eb9a10de5e333" name="a95c78e67594a506f940eb9a10de5e333"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a95c78e67594a506f940eb9a10de5e333">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a95c78e67594a506f940eb9a10de5e333">&#9670;&#160;</a></span>TEST_F() <span class="overload">[9/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -500,19 +642,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  397</span>{</div>
-<div class="line"><span class="lineno">  398</span>    PlayerObj-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1c5b46babae93e1738f155cc4ad87281">PLAYER_FIELD_ARENA_CURRENCY</a>, 5000);</div>
-<div class="line"><span class="lineno">  399</span>    EquipErrorPacketCapture::Clear();</div>
-<div class="line"><span class="lineno">  400</span> </div>
-<div class="line"><span class="lineno">  401</span>    SendBuyItem(TEST_ARENA_ITEM_ENTRY, 0);</div>
-<div class="line"><span class="lineno">  402</span> </div>
-<div class="line"><span class="lineno">  403</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
-<div class="line"><span class="lineno">  404</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a>));</div>
-<div class="line"><span class="lineno">  405</span>}</div>
-<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a></div><div class="ttdeci">@ EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</div><div class="ttdef"><b>Definition</b> Item.h:126</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  460</span>{</div>
+<div class="line"><span class="lineno">  461</span>    PlayerObj-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1c5b46babae93e1738f155cc4ad87281">PLAYER_FIELD_ARENA_CURRENCY</a>, 5000);</div>
+<div class="line"><span class="lineno">  462</span>    EquipErrorPacketCapture::Clear();</div>
+<div class="line"><span class="lineno">  463</span> </div>
+<div class="line"><span class="lineno">  464</span>    SendBuyItem(TEST_ARENA_ITEM_ENTRY, 0);</div>
+<div class="line"><span class="lineno">  465</span> </div>
+<div class="line"><span class="lineno">  466</span>    ASSERT_EQ(EquipErrorPacketCapture::Errors.size(), 1u);</div>
+<div class="line"><span class="lineno">  467</span>    EXPECT_EQ(EquipErrorPacketCapture::Errors[0].Code, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a>));</div>
+<div class="line"><span class="lineno">  468</span>}</div>
+<div class="ttc" id="aItem_8h_html_a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3"><div class="ttname"><a href="../../d1/dd4/Item_8h.html#a240a18445bd2335a1829e130126f20faaf9d4d56cd7e4fb55d4b75a167b52c7c3">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a></div><div class="ttdeci">@ EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</div><div class="ttdef"><b>Definition</b> Item.h:129</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a1c5b46babae93e1738f155cc4ad87281"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a1c5b46babae93e1738f155cc4ad87281">PLAYER_FIELD_ARENA_CURRENCY</a></div><div class="ttdeci">@ PLAYER_FIELD_ARENA_CURRENCY</div><div class="ttdef"><b>Definition</b> UpdateFields.h:383</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00126">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a>, <a class="el" href="../../#l00383">PLAYER_FIELD_ARENA_CURRENCY</a>, and <a class="el" href="../../#l18631">Unit::SetUInt32Value()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00129">EQUIP_ERR_PERSONAL_ARENA_RATING_TOO_LOW</a>, <a class="el" href="../../#l00383">PLAYER_FIELD_ARENA_CURRENCY</a>, and <a class="el" href="../../#l18729">Unit::SetUInt32Value()</a>.</p>
 
 </div>
 </div>
@@ -522,7 +664,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../dc/d45/ItemLimitErrorCodesTest_8cpp.html">ItemLimitErrorCodesTest.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

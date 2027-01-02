@@ -533,13 +533,15 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  449</span>    {</div>
-<div class="line"><span class="lineno">  450</span>        models = <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>;</div>
-<div class="line"><span class="lineno">  451</span>        count = <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>;</div>
-<div class="line"><span class="lineno">  452</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  450</span>    {</div>
+<div class="line"><span class="lineno">  451</span>        models = <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>;</div>
+<div class="line"><span class="lineno">  452</span>        count = <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>;</div>
+<div class="line"><span class="lineno">  453</span>    }</div>
 <div class="ttc" id="aclassVMAP_1_1StaticMapTree_html_a253f73ac82a7dd102385deaed890f456"><div class="ttname"><a href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">VMAP::StaticMapTree::iNTreeValues</a></div><div class="ttdeci">uint32 iNTreeValues</div><div class="ttdef"><b>Definition</b> MapTree.h:58</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00058">iNTreeValues</a>, and <a class="el" href="../../#l00057">iTreeValues</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00171">TEST()</a>, and <a class="el" href="../../#l00226">TEST()</a>.</p>
 
 </div>
 </div>
@@ -677,7 +679,7 @@ Static Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00044">Acore::StringFormat()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00214">CanLoadMap()</a>, <a class="el" href="../../#l00323">LoadMapTile()</a>, and <a class="el" href="../../#l00539">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00214">CanLoadMap()</a>, <a class="el" href="../../#l00324">LoadMapTile()</a>, and <a class="el" href="../../#l00555">TEST()</a>.</p>
 
 </div>
 </div>
@@ -722,37 +724,43 @@ Static Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">  285</span> </div>
 <div class="line"><span class="lineno">  286</span>        <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a4eb6ec2ecf1977bc4fd63bbb5835f975">iIsTiled</a> = bool(tiled);</div>
 <div class="line"><span class="lineno">  287</span> </div>
-<div class="line"><span class="lineno">  288</span>        <span class="comment">// global model spawns</span></div>
-<div class="line"><span class="lineno">  289</span>        <span class="comment">// only non-tiled maps have them, and if so exactly one (so far at least...)</span></div>
-<div class="line"><span class="lineno">  290</span>        ModelSpawn spawn;</div>
-<div class="line"><span class="lineno">  291</span><span class="preprocessor">#ifdef VMAP_DEBUG</span></div>
-<div class="line"><span class="lineno">  292</span>        <span class="comment">//LOG_DEBUG(LOG_FILTER_MAPS, &quot;StaticMapTree::InitMap() : map isTiled: {}&quot;, static_cast&lt;uint32&gt;(iIsTiled));</span></div>
-<div class="line"><span class="lineno">  293</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  294</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a4eb6ec2ecf1977bc4fd63bbb5835f975">iIsTiled</a> &amp;&amp; <a class="code hl_function" href="../../da/d91/classVMAP_1_1ModelSpawn.html#a35d7880eb3e295ed3148ca05a2f4520e">ModelSpawn::readFromFile</a>(rf, spawn))</div>
-<div class="line"><span class="lineno">  295</span>        {</div>
-<div class="line"><span class="lineno">  296</span>            std::shared_ptr&lt;WorldModel&gt; model = <a class="code hl_define" href="../../da/dcc/WorldModelStore_8h.html#ac34a0ffef200907436157f7ccb40be46">sWorldModelStore</a>-&gt;AcquireModelInstance(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8f85b6625e1bc9a9b145f5a9255a5702">iBasePath</a>, spawn.name, spawn.flags);</div>
-<div class="line"><span class="lineno">  297</span>            <span class="comment">//VMAP_DEBUG_LOG(LOG_FILTER_MAPS, &quot;StaticMapTree::InitMap() : loading {}&quot;, spawn.name);</span></div>
-<div class="line"><span class="lineno">  298</span>            <span class="keywordflow">if</span> (model)</div>
-<div class="line"><span class="lineno">  299</span>            {</div>
-<div class="line"><span class="lineno">  300</span>                <span class="comment">// assume that global model always is the first and only tree value (could be improved...)</span></div>
-<div class="line"><span class="lineno">  301</span>                <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[0] = ModelInstance(spawn, model);</div>
-<div class="line"><span class="lineno">  302</span>            }</div>
-<div class="line"><span class="lineno">  303</span>            <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  304</span>            {</div>
-<div class="line"><span class="lineno">  305</span>                success = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  306</span>                <span class="comment">//VMAP_ERROR_LOG(LOG_FILTER_GENERAL, &quot;StaticMapTree::InitMap() : could not acquire WorldModel pointer for &#39;{}&#39;&quot;, spawn.name);</span></div>
-<div class="line"><span class="lineno">  307</span>            }</div>
-<div class="line"><span class="lineno">  308</span>        }</div>
-<div class="line"><span class="lineno">  309</span> </div>
-<div class="line"><span class="lineno">  310</span>        fclose(rf);</div>
-<div class="line"><span class="lineno">  311</span>        <span class="keywordflow">return</span> success;</div>
-<div class="line"><span class="lineno">  312</span>    }</div>
+<div class="line"><span class="lineno">  288</span>        <span class="comment">// global model spawns on non-tiled maps (global WMO and its doodads)</span></div>
+<div class="line"><span class="lineno">  289</span>        ModelSpawn spawn;</div>
+<div class="line"><span class="lineno">  290</span>        <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> spawnIndex = 0;</div>
+<div class="line"><span class="lineno">  291</span>        <span class="keywordflow">while</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a4eb6ec2ecf1977bc4fd63bbb5835f975">iIsTiled</a> &amp;&amp; <a class="code hl_function" href="../../da/d91/classVMAP_1_1ModelSpawn.html#a35d7880eb3e295ed3148ca05a2f4520e">ModelSpawn::readFromFile</a>(rf, spawn))</div>
+<div class="line"><span class="lineno">  292</span>        {</div>
+<div class="line"><span class="lineno">  293</span>            <span class="keywordflow">if</span> (spawnIndex &gt;= <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>)</div>
+<div class="line"><span class="lineno">  294</span>            {</div>
+<div class="line"><span class="lineno">  295</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::InitMap() : global spawn index {} out of bounds ({}) in &#39;{}&#39;&quot;</span>,</div>
+<div class="line"><span class="lineno">  296</span>                    spawnIndex, <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>, fname);</div>
+<div class="line"><span class="lineno">  297</span>                success = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  298</span>                <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  299</span>            }</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>            std::shared_ptr&lt;WorldModel&gt; model =</div>
+<div class="line"><span class="lineno">  302</span>                <a class="code hl_define" href="../../da/dcc/WorldModelStore_8h.html#ac34a0ffef200907436157f7ccb40be46">sWorldModelStore</a>-&gt;AcquireModelInstance(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8f85b6625e1bc9a9b145f5a9255a5702">iBasePath</a>, spawn.name, spawn.flags);</div>
+<div class="line"><span class="lineno">  303</span>            <span class="keywordflow">if</span> (model)</div>
+<div class="line"><span class="lineno">  304</span>                <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[spawnIndex] = ModelInstance(spawn, model);</div>
+<div class="line"><span class="lineno">  305</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (!(spawn.flags &amp; <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#ac540ff16efadcc07eeb9d8511b94ccceadfad2b6f6278e720b00314cd5117b673">MOD_M2</a>)) <span class="comment">// a missing doodad is skipped, as on tiled maps</span></div>
+<div class="line"><span class="lineno">  306</span>                success = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  307</span> </div>
+<div class="line"><span class="lineno">  308</span>            ++spawnIndex;</div>
+<div class="line"><span class="lineno">  309</span>        }</div>
+<div class="line"><span class="lineno">  310</span> </div>
+<div class="line"><span class="lineno">  311</span>        fclose(rf);</div>
+<div class="line"><span class="lineno">  312</span>        <span class="keywordflow">return</span> success;</div>
+<div class="line"><span class="lineno">  313</span>    }</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:173</div></div>
 <div class="ttc" id="aWorldModelStore_8h_html_ac34a0ffef200907436157f7ccb40be46"><div class="ttname"><a href="../../da/dcc/WorldModelStore_8h.html#ac34a0ffef200907436157f7ccb40be46">sWorldModelStore</a></div><div class="ttdeci">#define sWorldModelStore</div><div class="ttdef"><b>Definition</b> WorldModelStore.h:44</div></div>
 <div class="ttc" id="aclassBIH_html_acab234e905d313accddff297c2679add"><div class="ttname"><a href="../../d0/de7/classBIH.html#acab234e905d313accddff297c2679add">BIH::primCount</a></div><div class="ttdeci">uint32 primCount() const</div><div class="ttdef"><b>Definition</b> BoundingIntervalHierarchy.h:119</div></div>
 <div class="ttc" id="aclassBIH_html_adeadee1970906f38ffe28696cb650e14"><div class="ttname"><a href="../../d0/de7/classBIH.html#adeadee1970906f38ffe28696cb650e14">BIH::readFromFile</a></div><div class="ttdeci">bool readFromFile(FILE *rf)</div><div class="ttdef"><b>Definition</b> BoundingIntervalHierarchy.cpp:287</div></div>
 <div class="ttc" id="aclassVMAP_1_1ModelSpawn_html_a35d7880eb3e295ed3148ca05a2f4520e"><div class="ttname"><a href="../../da/d91/classVMAP_1_1ModelSpawn.html#a35d7880eb3e295ed3148ca05a2f4520e">VMAP::ModelSpawn::readFromFile</a></div><div class="ttdeci">static bool readFromFile(FILE *rf, ModelSpawn &amp;spawn)</div><div class="ttdef"><b>Definition</b> ModelInstance.cpp:125</div></div>
+<div class="ttc" id="anamespaceVMAP_html_ac540ff16efadcc07eeb9d8511b94ccceadfad2b6f6278e720b00314cd5117b673"><div class="ttname"><a href="../../dd/d34/namespaceVMAP.html#ac540ff16efadcc07eeb9d8511b94ccceadfad2b6f6278e720b00314cd5117b673">VMAP::MOD_M2</a></div><div class="ttdeci">@ MOD_M2</div><div class="ttdef"><b>Definition</b> ModelInstance.h:37</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00046">VMAP::ModelSpawn::flags</a>, <a class="el" href="../../#l00062">iBasePath</a>, <a class="el" href="../../#l00055">iIsTiled</a>, <a class="el" href="../../#l00058">iNTreeValues</a>, <a class="el" href="../../#l00056">iTree</a>, <a class="el" href="../../#l00057">iTreeValues</a>, <a class="el" href="../../#l00053">VMAP::ModelSpawn::name</a>, <a class="el" href="../../#l00119">BIH::primCount()</a>, <a class="el" href="../../#l00040">VMAP::readChunk()</a>, <a class="el" href="../../#l00287">BIH::readFromFile()</a>, <a class="el" href="../../#l00125">VMAP::ModelSpawn::readFromFile()</a>, <a class="el" href="../../#l00044">sWorldModelStore</a>, and <a class="el" href="../../#l00025">VMAP::VMAP_MAGIC</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00046">VMAP::ModelSpawn::flags</a>, <a class="el" href="../../#l00062">iBasePath</a>, <a class="el" href="../../#l00055">iIsTiled</a>, <a class="el" href="../../#l00058">iNTreeValues</a>, <a class="el" href="../../#l00056">iTree</a>, <a class="el" href="../../#l00057">iTreeValues</a>, <a class="el" href="../../#l00173">LOG_ERROR</a>, <a class="el" href="../../#l00037">VMAP::MOD_M2</a>, <a class="el" href="../../#l00053">VMAP::ModelSpawn::name</a>, <a class="el" href="../../#l00119">BIH::primCount()</a>, <a class="el" href="../../#l00040">VMAP::readChunk()</a>, <a class="el" href="../../#l00287">BIH::readFromFile()</a>, <a class="el" href="../../#l00125">VMAP::ModelSpawn::readFromFile()</a>, <a class="el" href="../../#l00044">sWorldModelStore</a>, and <a class="el" href="../../#l00025">VMAP::VMAP_MAGIC</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00171">TEST()</a>, <a class="el" href="../../#l00268">TEST()</a>, and <a class="el" href="../../#l00226">TEST()</a>.</p>
 
 </div>
 </div>
@@ -811,6 +819,8 @@ Static Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00068">ASSERT</a>, and <a class="el" href="../../#l00110">GetIntersectionTime()</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="../../#l00171">TEST()</a>, <a class="el" href="../../#l00268">TEST()</a>, and <a class="el" href="../../#l00226">TEST()</a>.</p>
+
 </div>
 </div>
 <a id="ad41ec5a8be2716f4cf97424fade16abb" name="ad41ec5a8be2716f4cf97424fade16abb"></a>
@@ -839,6 +849,8 @@ Static Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00055">iIsTiled</a>.</p>
 
+<p class="reference">Referenced by <a class="el" href="../../#l00171">TEST()</a>.</p>
+
 </div>
 </div>
 <a id="a88edf6fd20f3618746367b85be638c55" name="a88edf6fd20f3618746367b85be638c55"></a>
@@ -866,109 +878,107 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  324</span>    {</div>
-<div class="line"><span class="lineno">  325</span>        <span class="keywordflow">if</span> (tileX &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a> || tileY &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a>)</div>
-<div class="line"><span class="lineno">  326</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  327</span> </div>
-<div class="line"><span class="lineno">  328</span>        std::size_t <span class="keyword">const</span> bitIdx = <a class="code hl_function" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8eb752a9959f89cb33045a9ec6c9bd95">TileBitIndex</a>(tileX, tileY);</div>
-<div class="line"><span class="lineno">  329</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a4eb6ec2ecf1977bc4fd63bbb5835f975">iIsTiled</a>)</div>
-<div class="line"><span class="lineno">  330</span>        {</div>
-<div class="line"><span class="lineno">  331</span>            <span class="comment">// currently, core creates grids for all maps, whether it has terrain tiles or not</span></div>
-<div class="line"><span class="lineno">  332</span>            <span class="comment">// so we need &quot;fake&quot; tile loads to know when we can unload map geometry</span></div>
-<div class="line"><span class="lineno">  333</span>            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.set(bitIdx);</div>
-<div class="line"><span class="lineno">  334</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  335</span>        }</div>
-<div class="line"><span class="lineno">  336</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>)</div>
-<div class="line"><span class="lineno">  337</span>        {</div>
-<div class="line"><span class="lineno">  338</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : tree has not been initialized [{}, {}]&quot;</span>, tileX, tileY);</div>
-<div class="line"><span class="lineno">  339</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  340</span>        }</div>
-<div class="line"><span class="lineno">  341</span>        <span class="keywordtype">bool</span> result = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  342</span> </div>
-<div class="line"><span class="lineno">  343</span>        std::string tilefile = <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8f85b6625e1bc9a9b145f5a9255a5702">iBasePath</a> + <a class="code hl_function" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a4dea40a355b2232f31eb8822fddb7fb1">getTileFileName</a>(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>, tileX, tileY);</div>
-<div class="line"><span class="lineno">  344</span>        FILE* tf = fopen(tilefile.c_str(), <span class="stringliteral">&quot;rb&quot;</span>);</div>
-<div class="line"><span class="lineno">  345</span>        <span class="keywordflow">if</span> (tf)</div>
-<div class="line"><span class="lineno">  346</span>        {</div>
-<div class="line"><span class="lineno">  347</span>            <span class="keywordtype">char</span> chunk[8];</div>
-<div class="line"><span class="lineno">  348</span> </div>
-<div class="line"><span class="lineno">  349</span>            <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../dd/d34/namespaceVMAP.html#aa923966c6cf6ce644b8335506d5f1fce">readChunk</a>(tf, chunk, <a class="code hl_variable" href="../../dd/d34/namespaceVMAP.html#aa7e5a571fdcb9d62ceefdcf5744746cb">VMAP_MAGIC</a>, 8))</div>
-<div class="line"><span class="lineno">  350</span>            {</div>
-<div class="line"><span class="lineno">  351</span>                result = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  352</span>            }</div>
-<div class="line"><span class="lineno">  353</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> numSpawns = 0;</div>
-<div class="line"><span class="lineno">  354</span>            <span class="keywordflow">if</span> (result &amp;&amp; fread(&amp;numSpawns, <span class="keyword">sizeof</span>(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>), 1, tf) != 1)</div>
-<div class="line"><span class="lineno">  355</span>            {</div>
-<div class="line"><span class="lineno">  356</span>                result = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  357</span>            }</div>
-<div class="line"><span class="lineno">  358</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; numSpawns &amp;&amp; result; ++i)</div>
-<div class="line"><span class="lineno">  359</span>            {</div>
-<div class="line"><span class="lineno">  360</span>                <span class="comment">// read model spawns</span></div>
-<div class="line"><span class="lineno">  361</span>                ModelSpawn spawn;</div>
-<div class="line"><span class="lineno">  362</span>                result = <a class="code hl_function" href="../../da/d91/classVMAP_1_1ModelSpawn.html#a35d7880eb3e295ed3148ca05a2f4520e">ModelSpawn::readFromFile</a>(tf, spawn);</div>
-<div class="line"><span class="lineno">  363</span>                <span class="keywordflow">if</span> (result)</div>
-<div class="line"><span class="lineno">  364</span>                {</div>
-<div class="line"><span class="lineno">  365</span>                    <span class="comment">// acquire model instance</span></div>
-<div class="line"><span class="lineno">  366</span>                    std::shared_ptr&lt;WorldModel&gt; model = <a class="code hl_define" href="../../da/dcc/WorldModelStore_8h.html#ac34a0ffef200907436157f7ccb40be46">sWorldModelStore</a>-&gt;AcquireModelInstance(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8f85b6625e1bc9a9b145f5a9255a5702">iBasePath</a>, spawn.name, spawn.flags);</div>
-<div class="line"><span class="lineno">  367</span>                    <span class="keywordflow">if</span> (!model)</div>
-<div class="line"><span class="lineno">  368</span>                    {</div>
-<div class="line"><span class="lineno">  369</span>                        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : could not acquire WorldModel pointer [{}, {}]&quot;</span>, tileX, tileY);</div>
-<div class="line"><span class="lineno">  370</span>                        <span class="comment">// why do we continue to try to load if the model was unsuccessful here?</span></div>
-<div class="line"><span class="lineno">  371</span>                    }</div>
-<div class="line"><span class="lineno">  372</span> </div>
-<div class="line"><span class="lineno">  373</span>                    <span class="comment">// update tree</span></div>
-<div class="line"><span class="lineno">  374</span>                    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> referencedVal;</div>
-<div class="line"><span class="lineno">  375</span> </div>
-<div class="line"><span class="lineno">  376</span>                    <span class="keywordflow">if</span> (fread(&amp;referencedVal, <span class="keyword">sizeof</span>(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>), 1, tf) == 1)</div>
-<div class="line"><span class="lineno">  377</span>                    {</div>
-<div class="line"><span class="lineno">  378</span>                        <span class="keywordflow">if</span> (referencedVal &gt;= <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>)</div>
-<div class="line"><span class="lineno">  379</span>                        {</div>
-<div class="line"><span class="lineno">  380</span>                            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : invalid tree element ({}/{})&quot;</span>, referencedVal, <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>);</div>
-<div class="line"><span class="lineno">  381</span>                            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  382</span>                        }</div>
-<div class="line"><span class="lineno">  383</span> </div>
-<div class="line"><span class="lineno">  384</span>                        <span class="comment">// This looks odd and is confusing, took some research to figure it out:</span></div>
-<div class="line"><span class="lineno">  385</span>                        <span class="comment">// the first WorldModel will create a &quot;groupmodel&quot; of all other same-models in the tile</span></div>
-<div class="line"><span class="lineno">  386</span>                        <span class="comment">// we don&#39;t actually care about anything else</span></div>
-<div class="line"><span class="lineno">  387</span>                        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal].getWorldModel())</div>
-<div class="line"><span class="lineno">  388</span>                        {</div>
-<div class="line"><span class="lineno">  389</span>                            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal] = ModelInstance(spawn, model);</div>
-<div class="line"><span class="lineno">  390</span>                        }</div>
-<div class="line"><span class="lineno">  391</span><span class="preprocessor">#if defined(VMAP_DEBUG)</span></div>
-<div class="line"><span class="lineno">  392</span>                        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  393</span>                        {</div>
-<div class="line"><span class="lineno">  394</span>                            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal].ID != spawn.<a class="code hl_variable" href="../../da/d91/classVMAP_1_1ModelSpawn.html#ab2fdb441870d6ac7ddc05640ec1d0598">ID</a>)</div>
-<div class="line"><span class="lineno">  395</span>                            {</div>
-<div class="line"><span class="lineno">  396</span>                                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : trying to load wrong spawn in node&quot;</span>);</div>
-<div class="line"><span class="lineno">  397</span>                            }</div>
-<div class="line"><span class="lineno">  398</span>                            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal].name != spawn.<a class="code hl_variable" href="../../da/d91/classVMAP_1_1ModelSpawn.html#a66e19a4a28f8fc0c537f1315d9bddcfb">name</a>)</div>
-<div class="line"><span class="lineno">  399</span>                            {</div>
-<div class="line"><span class="lineno">  400</span>                                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : name collision on GUID={}&quot;</span>, spawn.ID);</div>
-<div class="line"><span class="lineno">  401</span>                            }</div>
-<div class="line"><span class="lineno">  402</span>                        }</div>
-<div class="line"><span class="lineno">  403</span><span class="preprocessor">#endif</span></div>
-<div class="line"><span class="lineno">  404</span>                    }</div>
-<div class="line"><span class="lineno">  405</span>                    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  406</span>                    {</div>
-<div class="line"><span class="lineno">  407</span>                        result = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  408</span>                    }</div>
-<div class="line"><span class="lineno">  409</span>                }</div>
-<div class="line"><span class="lineno">  410</span>            }</div>
-<div class="line"><span class="lineno">  411</span>            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.set(bitIdx);</div>
-<div class="line"><span class="lineno">  412</span>            fclose(tf);</div>
-<div class="line"><span class="lineno">  413</span>        }</div>
-<div class="line"><span class="lineno">  414</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  415</span>        {</div>
-<div class="line"><span class="lineno">  416</span>            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.set(bitIdx);</div>
-<div class="line"><span class="lineno">  417</span>        }</div>
-<div class="line"><span class="lineno">  418</span> </div>
-<div class="line"><span class="lineno">  419</span>        <a class="code hl_define" href="../../d9/d92/Metric_8h.html#ad57573999508dbc7a2c953379996b542">METRIC_EVENT</a>(<span class="stringliteral">&quot;map_events&quot;</span>, <span class="stringliteral">&quot;LoadMapTile&quot;</span>,</div>
-<div class="line"><span class="lineno">  420</span>            <span class="stringliteral">&quot;Map: &quot;</span> + std::to_string(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>) + <span class="stringliteral">&quot; TileX: &quot;</span> + std::to_string(tileX) + <span class="stringliteral">&quot; TileY: &quot;</span> + std::to_string(tileY));</div>
-<div class="line"><span class="lineno">  421</span> </div>
-<div class="line"><span class="lineno">  422</span>        <span class="keywordflow">return</span> result;</div>
-<div class="line"><span class="lineno">  423</span>    }</div>
-<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:171</div></div>
-<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:183</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  325</span>    {</div>
+<div class="line"><span class="lineno">  326</span>        <span class="keywordflow">if</span> (tileX &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a> || tileY &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a>)</div>
+<div class="line"><span class="lineno">  327</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>        std::size_t <span class="keyword">const</span> bitIdx = <a class="code hl_function" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8eb752a9959f89cb33045a9ec6c9bd95">TileBitIndex</a>(tileX, tileY);</div>
+<div class="line"><span class="lineno">  330</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a4eb6ec2ecf1977bc4fd63bbb5835f975">iIsTiled</a>)</div>
+<div class="line"><span class="lineno">  331</span>        {</div>
+<div class="line"><span class="lineno">  332</span>            <span class="comment">// currently, core creates grids for all maps, whether it has terrain tiles or not</span></div>
+<div class="line"><span class="lineno">  333</span>            <span class="comment">// so we need &quot;fake&quot; tile loads to know when we can unload map geometry</span></div>
+<div class="line"><span class="lineno">  334</span>            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.set(bitIdx);</div>
+<div class="line"><span class="lineno">  335</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  336</span>        }</div>
+<div class="line"><span class="lineno">  337</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>)</div>
+<div class="line"><span class="lineno">  338</span>        {</div>
+<div class="line"><span class="lineno">  339</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : tree has not been initialized [{}, {}]&quot;</span>, tileX, tileY);</div>
+<div class="line"><span class="lineno">  340</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  341</span>        }</div>
+<div class="line"><span class="lineno">  342</span>        <span class="keywordtype">bool</span> result = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  343</span> </div>
+<div class="line"><span class="lineno">  344</span>        std::string tilefile = <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8f85b6625e1bc9a9b145f5a9255a5702">iBasePath</a> + <a class="code hl_function" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a4dea40a355b2232f31eb8822fddb7fb1">getTileFileName</a>(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>, tileX, tileY);</div>
+<div class="line"><span class="lineno">  345</span>        FILE* tf = fopen(tilefile.c_str(), <span class="stringliteral">&quot;rb&quot;</span>);</div>
+<div class="line"><span class="lineno">  346</span>        <span class="keywordflow">if</span> (tf)</div>
+<div class="line"><span class="lineno">  347</span>        {</div>
+<div class="line"><span class="lineno">  348</span>            <span class="keywordtype">char</span> chunk[8];</div>
+<div class="line"><span class="lineno">  349</span> </div>
+<div class="line"><span class="lineno">  350</span>            <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../dd/d34/namespaceVMAP.html#aa923966c6cf6ce644b8335506d5f1fce">readChunk</a>(tf, chunk, <a class="code hl_variable" href="../../dd/d34/namespaceVMAP.html#aa7e5a571fdcb9d62ceefdcf5744746cb">VMAP_MAGIC</a>, 8))</div>
+<div class="line"><span class="lineno">  351</span>            {</div>
+<div class="line"><span class="lineno">  352</span>                result = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  353</span>            }</div>
+<div class="line"><span class="lineno">  354</span>            <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> numSpawns = 0;</div>
+<div class="line"><span class="lineno">  355</span>            <span class="keywordflow">if</span> (result &amp;&amp; fread(&amp;numSpawns, <span class="keyword">sizeof</span>(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>), 1, tf) != 1)</div>
+<div class="line"><span class="lineno">  356</span>            {</div>
+<div class="line"><span class="lineno">  357</span>                result = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  358</span>            }</div>
+<div class="line"><span class="lineno">  359</span>            <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; numSpawns &amp;&amp; result; ++i)</div>
+<div class="line"><span class="lineno">  360</span>            {</div>
+<div class="line"><span class="lineno">  361</span>                <span class="comment">// read model spawns</span></div>
+<div class="line"><span class="lineno">  362</span>                ModelSpawn spawn;</div>
+<div class="line"><span class="lineno">  363</span>                result = <a class="code hl_function" href="../../da/d91/classVMAP_1_1ModelSpawn.html#a35d7880eb3e295ed3148ca05a2f4520e">ModelSpawn::readFromFile</a>(tf, spawn);</div>
+<div class="line"><span class="lineno">  364</span>                <span class="keywordflow">if</span> (result)</div>
+<div class="line"><span class="lineno">  365</span>                {</div>
+<div class="line"><span class="lineno">  366</span>                    <span class="comment">// acquire model instance</span></div>
+<div class="line"><span class="lineno">  367</span>                    std::shared_ptr&lt;WorldModel&gt; model = <a class="code hl_define" href="../../da/dcc/WorldModelStore_8h.html#ac34a0ffef200907436157f7ccb40be46">sWorldModelStore</a>-&gt;AcquireModelInstance(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8f85b6625e1bc9a9b145f5a9255a5702">iBasePath</a>, spawn.name, spawn.flags);</div>
+<div class="line"><span class="lineno">  368</span>                    <span class="keywordflow">if</span> (!model)</div>
+<div class="line"><span class="lineno">  369</span>                    {</div>
+<div class="line"><span class="lineno">  370</span>                        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : could not acquire WorldModel pointer [{}, {}]&quot;</span>, tileX, tileY);</div>
+<div class="line"><span class="lineno">  371</span>                        <span class="comment">// why do we continue to try to load if the model was unsuccessful here?</span></div>
+<div class="line"><span class="lineno">  372</span>                    }</div>
+<div class="line"><span class="lineno">  373</span> </div>
+<div class="line"><span class="lineno">  374</span>                    <span class="comment">// update tree</span></div>
+<div class="line"><span class="lineno">  375</span>                    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> referencedVal;</div>
+<div class="line"><span class="lineno">  376</span> </div>
+<div class="line"><span class="lineno">  377</span>                    <span class="keywordflow">if</span> (fread(&amp;referencedVal, <span class="keyword">sizeof</span>(<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>), 1, tf) == 1)</div>
+<div class="line"><span class="lineno">  378</span>                    {</div>
+<div class="line"><span class="lineno">  379</span>                        <span class="keywordflow">if</span> (referencedVal &gt;= <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>)</div>
+<div class="line"><span class="lineno">  380</span>                        {</div>
+<div class="line"><span class="lineno">  381</span>                            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : invalid tree element ({}/{})&quot;</span>, referencedVal, <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a253f73ac82a7dd102385deaed890f456">iNTreeValues</a>);</div>
+<div class="line"><span class="lineno">  382</span>                            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  383</span>                        }</div>
+<div class="line"><span class="lineno">  384</span> </div>
+<div class="line"><span class="lineno">  385</span>                        <span class="comment">// This looks odd and is confusing, took some research to figure it out:</span></div>
+<div class="line"><span class="lineno">  386</span>                        <span class="comment">// the first WorldModel will create a &quot;groupmodel&quot; of all other same-models in the tile</span></div>
+<div class="line"><span class="lineno">  387</span>                        <span class="comment">// we don&#39;t actually care about anything else</span></div>
+<div class="line"><span class="lineno">  388</span>                        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal].getWorldModel())</div>
+<div class="line"><span class="lineno">  389</span>                        {</div>
+<div class="line"><span class="lineno">  390</span>                            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal] = ModelInstance(spawn, model);</div>
+<div class="line"><span class="lineno">  391</span>                        }</div>
+<div class="line"><span class="lineno">  392</span><span class="preprocessor">#if defined(VMAP_DEBUG)</span></div>
+<div class="line"><span class="lineno">  393</span>                        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  394</span>                        {</div>
+<div class="line"><span class="lineno">  395</span>                            <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal].ID != spawn.<a class="code hl_variable" href="../../da/d91/classVMAP_1_1ModelSpawn.html#ab2fdb441870d6ac7ddc05640ec1d0598">ID</a>)</div>
+<div class="line"><span class="lineno">  396</span>                            {</div>
+<div class="line"><span class="lineno">  397</span>                                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : trying to load wrong spawn in node&quot;</span>);</div>
+<div class="line"><span class="lineno">  398</span>                            }</div>
+<div class="line"><span class="lineno">  399</span>                            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a9d23cba57dd975b664c2cf1e75575a92">iTreeValues</a>[referencedVal].name != spawn.<a class="code hl_variable" href="../../da/d91/classVMAP_1_1ModelSpawn.html#a66e19a4a28f8fc0c537f1315d9bddcfb">name</a>)</div>
+<div class="line"><span class="lineno">  400</span>                            {</div>
+<div class="line"><span class="lineno">  401</span>                                <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::LoadMapTile() : name collision on GUID={}&quot;</span>, spawn.ID);</div>
+<div class="line"><span class="lineno">  402</span>                            }</div>
+<div class="line"><span class="lineno">  403</span>                        }</div>
+<div class="line"><span class="lineno">  404</span><span class="preprocessor">#endif</span></div>
+<div class="line"><span class="lineno">  405</span>                    }</div>
+<div class="line"><span class="lineno">  406</span>                    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  407</span>                    {</div>
+<div class="line"><span class="lineno">  408</span>                        result = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  409</span>                    }</div>
+<div class="line"><span class="lineno">  410</span>                }</div>
+<div class="line"><span class="lineno">  411</span>            }</div>
+<div class="line"><span class="lineno">  412</span>            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.set(bitIdx);</div>
+<div class="line"><span class="lineno">  413</span>            fclose(tf);</div>
+<div class="line"><span class="lineno">  414</span>        }</div>
+<div class="line"><span class="lineno">  415</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  416</span>        {</div>
+<div class="line"><span class="lineno">  417</span>            <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.set(bitIdx);</div>
+<div class="line"><span class="lineno">  418</span>        }</div>
+<div class="line"><span class="lineno">  419</span> </div>
+<div class="line"><span class="lineno">  420</span>        <a class="code hl_define" href="../../d9/d92/Metric_8h.html#ad57573999508dbc7a2c953379996b542">METRIC_EVENT</a>(<span class="stringliteral">&quot;map_events&quot;</span>, <span class="stringliteral">&quot;LoadMapTile&quot;</span>,</div>
+<div class="line"><span class="lineno">  421</span>            <span class="stringliteral">&quot;Map: &quot;</span> + std::to_string(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>) + <span class="stringliteral">&quot; TileX: &quot;</span> + std::to_string(tileX) + <span class="stringliteral">&quot; TileY: &quot;</span> + std::to_string(tileY));</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>        <span class="keywordflow">return</span> result;</div>
+<div class="line"><span class="lineno">  424</span>    }</div>
+<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:185</div></div>
 <div class="ttc" id="aMapDefines_8h_html_a857252154f120575d940ffbdf63bace6"><div class="ttname"><a href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a></div><div class="ttdeci">#define MAX_NUMBER_OF_GRIDS</div><div class="ttdef"><b>Definition</b> MapDefines.h:24</div></div>
 <div class="ttc" id="aMetric_8h_html_ad57573999508dbc7a2c953379996b542"><div class="ttname"><a href="../../d9/d92/Metric_8h.html#ad57573999508dbc7a2c953379996b542">METRIC_EVENT</a></div><div class="ttdeci">#define METRIC_EVENT(category, title, description)</div><div class="ttdef"><b>Definition</b> Metric.h:215</div></div>
 <div class="ttc" id="aclassVMAP_1_1ModelSpawn_html_a66e19a4a28f8fc0c537f1315d9bddcfb"><div class="ttname"><a href="../../da/d91/classVMAP_1_1ModelSpawn.html#a66e19a4a28f8fc0c537f1315d9bddcfb">VMAP::ModelSpawn::name</a></div><div class="ttdeci">std::string name</div><div class="ttdef"><b>Definition</b> ModelInstance.h:53</div></div>
@@ -976,9 +986,9 @@ Static Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassVMAP_1_1StaticMapTree_html_a8eb752a9959f89cb33045a9ec6c9bd95"><div class="ttname"><a href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8eb752a9959f89cb33045a9ec6c9bd95">VMAP::StaticMapTree::TileBitIndex</a></div><div class="ttdeci">static constexpr std::size_t TileBitIndex(uint32 tileX, uint32 tileY)</div><div class="ttdef"><b>Definition</b> MapTree.h:52</div></div>
 <div class="ttc" id="aclassVMAP_1_1StaticMapTree_html_ae402a406e8bc6460f80fe7b7f241cdb9"><div class="ttname"><a href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">VMAP::StaticMapTree::iLoadedTiles</a></div><div class="ttdeci">std::bitset&lt; MAX_TILES &gt; iLoadedTiles</div><div class="ttdef"><b>Definition</b> MapTree.h:61</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00046">VMAP::ModelSpawn::flags</a>, <a class="el" href="../../#l00076">getTileFileName()</a>, <a class="el" href="../../#l00062">iBasePath</a>, <a class="el" href="../../#l00048">VMAP::ModelSpawn::ID</a>, <a class="el" href="../../#l00055">iIsTiled</a>, <a class="el" href="../../#l00061">iLoadedTiles</a>, <a class="el" href="../../#l00054">iMapID</a>, <a class="el" href="../../#l00058">iNTreeValues</a>, <a class="el" href="../../#l00057">iTreeValues</a>, <a class="el" href="../../#l00183">LOG_DEBUG</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, <a class="el" href="../../#l00024">MAX_NUMBER_OF_GRIDS</a>, <a class="el" href="../../#l00215">METRIC_EVENT</a>, <a class="el" href="../../#l00053">VMAP::ModelSpawn::name</a>, <a class="el" href="../../#l00040">VMAP::readChunk()</a>, <a class="el" href="../../#l00125">VMAP::ModelSpawn::readFromFile()</a>, <a class="el" href="../../#l00044">sWorldModelStore</a>, <a class="el" href="../../#l00052">TileBitIndex()</a>, and <a class="el" href="../../#l00025">VMAP::VMAP_MAGIC</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00046">VMAP::ModelSpawn::flags</a>, <a class="el" href="../../#l00076">getTileFileName()</a>, <a class="el" href="../../#l00062">iBasePath</a>, <a class="el" href="../../#l00048">VMAP::ModelSpawn::ID</a>, <a class="el" href="../../#l00055">iIsTiled</a>, <a class="el" href="../../#l00061">iLoadedTiles</a>, <a class="el" href="../../#l00054">iMapID</a>, <a class="el" href="../../#l00058">iNTreeValues</a>, <a class="el" href="../../#l00057">iTreeValues</a>, <a class="el" href="../../#l00185">LOG_DEBUG</a>, <a class="el" href="../../#l00173">LOG_ERROR</a>, <a class="el" href="../../#l00024">MAX_NUMBER_OF_GRIDS</a>, <a class="el" href="../../#l00215">METRIC_EVENT</a>, <a class="el" href="../../#l00053">VMAP::ModelSpawn::name</a>, <a class="el" href="../../#l00040">VMAP::readChunk()</a>, <a class="el" href="../../#l00125">VMAP::ModelSpawn::readFromFile()</a>, <a class="el" href="../../#l00044">sWorldModelStore</a>, <a class="el" href="../../#l00052">TileBitIndex()</a>, and <a class="el" href="../../#l00025">VMAP::VMAP_MAGIC</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00539">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00555">TEST()</a>.</p>
 
 </div>
 </div>
@@ -1008,7 +1018,7 @@ Static Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00061">iLoadedTiles</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00539">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00555">TEST()</a>.</p>
 
 </div>
 </div>
@@ -1047,7 +1057,7 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   69</span>{ <span class="keywordflow">return</span> tileX &lt;&lt; 16 | tileY; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00067">VMAP::TileAssembler::convertWorld2()</a>, <a class="el" href="../../#l00096">MMAP::MapBuilder::discoverTiles()</a>, and <a class="el" href="../../#l00219">VMAP::TileAssembler::readMapSpawns()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00067">VMAP::TileAssembler::convertWorld2()</a>, <a class="el" href="../../#l00087">MMAP::MapBuilder::discoverTiles()</a>, and <a class="el" href="../../#l00225">VMAP::TileAssembler::readMapSpawns()</a>.</p>
 
 </div>
 </div>
@@ -1088,7 +1098,7 @@ Static Private Attributes</h2></td></tr>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00024">MAX_NUMBER_OF_GRIDS</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00323">LoadMapTile()</a>, and <a class="el" href="../../#l00427">UnloadMapTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00324">LoadMapTile()</a>, and <a class="el" href="../../#l00428">UnloadMapTile()</a>.</p>
 
 </div>
 </div>
@@ -1106,13 +1116,13 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  317</span>    {</div>
-<div class="line"><span class="lineno">  318</span>        <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.reset();</div>
-<div class="line"><span class="lineno">  319</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  318</span>    {</div>
+<div class="line"><span class="lineno">  319</span>        <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.reset();</div>
+<div class="line"><span class="lineno">  320</span>    }</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00061">iLoadedTiles</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00539">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00555">TEST()</a>.</p>
 
 </div>
 </div>
@@ -1141,29 +1151,29 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  428</span>    {</div>
-<div class="line"><span class="lineno">  429</span>        <span class="keywordflow">if</span> (tileX &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a> || tileY &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a>)</div>
-<div class="line"><span class="lineno">  430</span>        {</div>
-<div class="line"><span class="lineno">  431</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::UnloadMapTile() : invalid tile coords - Map:{} X:{} Y:{}&quot;</span>, <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>, tileX, tileY);</div>
-<div class="line"><span class="lineno">  432</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  433</span>        }</div>
-<div class="line"><span class="lineno">  434</span> </div>
-<div class="line"><span class="lineno">  435</span>        std::size_t <span class="keyword">const</span> bitIdx = <a class="code hl_function" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8eb752a9959f89cb33045a9ec6c9bd95">TileBitIndex</a>(tileX, tileY);</div>
-<div class="line"><span class="lineno">  436</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.test(bitIdx))</div>
-<div class="line"><span class="lineno">  437</span>        {</div>
-<div class="line"><span class="lineno">  438</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::UnloadMapTile() : trying to unload non-loaded tile - Map:{} X:{} Y:{}&quot;</span>, <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>, tileX, tileY);</div>
-<div class="line"><span class="lineno">  439</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  440</span>        }</div>
-<div class="line"><span class="lineno">  441</span> </div>
-<div class="line"><span class="lineno">  442</span>        <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.reset(bitIdx);</div>
-<div class="line"><span class="lineno">  443</span> </div>
-<div class="line"><span class="lineno">  444</span>        <a class="code hl_define" href="../../d9/d92/Metric_8h.html#ad57573999508dbc7a2c953379996b542">METRIC_EVENT</a>(<span class="stringliteral">&quot;map_events&quot;</span>, <span class="stringliteral">&quot;UnloadMapTile&quot;</span>,</div>
-<div class="line"><span class="lineno">  445</span>            <span class="stringliteral">&quot;Map: &quot;</span> + std::to_string(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>) + <span class="stringliteral">&quot; TileX: &quot;</span> + std::to_string(tileX) + <span class="stringliteral">&quot; TileY: &quot;</span> + std::to_string(tileY));</div>
-<div class="line"><span class="lineno">  446</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  429</span>    {</div>
+<div class="line"><span class="lineno">  430</span>        <span class="keywordflow">if</span> (tileX &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a> || tileY &gt;= <a class="code hl_define" href="../../d6/d2a/MapDefines_8h.html#a857252154f120575d940ffbdf63bace6">MAX_NUMBER_OF_GRIDS</a>)</div>
+<div class="line"><span class="lineno">  431</span>        {</div>
+<div class="line"><span class="lineno">  432</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::UnloadMapTile() : invalid tile coords - Map:{} X:{} Y:{}&quot;</span>, <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>, tileX, tileY);</div>
+<div class="line"><span class="lineno">  433</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  434</span>        }</div>
+<div class="line"><span class="lineno">  435</span> </div>
+<div class="line"><span class="lineno">  436</span>        std::size_t <span class="keyword">const</span> bitIdx = <a class="code hl_function" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a8eb752a9959f89cb33045a9ec6c9bd95">TileBitIndex</a>(tileX, tileY);</div>
+<div class="line"><span class="lineno">  437</span>        <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.test(bitIdx))</div>
+<div class="line"><span class="lineno">  438</span>        {</div>
+<div class="line"><span class="lineno">  439</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;maps&quot;</span>, <span class="stringliteral">&quot;StaticMapTree::UnloadMapTile() : trying to unload non-loaded tile - Map:{} X:{} Y:{}&quot;</span>, <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>, tileX, tileY);</div>
+<div class="line"><span class="lineno">  440</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  441</span>        }</div>
+<div class="line"><span class="lineno">  442</span> </div>
+<div class="line"><span class="lineno">  443</span>        <a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#ae402a406e8bc6460f80fe7b7f241cdb9">iLoadedTiles</a>.reset(bitIdx);</div>
+<div class="line"><span class="lineno">  444</span> </div>
+<div class="line"><span class="lineno">  445</span>        <a class="code hl_define" href="../../d9/d92/Metric_8h.html#ad57573999508dbc7a2c953379996b542">METRIC_EVENT</a>(<span class="stringliteral">&quot;map_events&quot;</span>, <span class="stringliteral">&quot;UnloadMapTile&quot;</span>,</div>
+<div class="line"><span class="lineno">  446</span>            <span class="stringliteral">&quot;Map: &quot;</span> + std::to_string(<a class="code hl_variable" href="../../d9/d67/classVMAP_1_1StaticMapTree.html#a3f687b2c51b06f62f256cd897899c4ed">iMapID</a>) + <span class="stringliteral">&quot; TileX: &quot;</span> + std::to_string(tileX) + <span class="stringliteral">&quot; TileY: &quot;</span> + std::to_string(tileY));</div>
+<div class="line"><span class="lineno">  447</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00061">iLoadedTiles</a>, <a class="el" href="../../#l00054">iMapID</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, <a class="el" href="../../#l00024">MAX_NUMBER_OF_GRIDS</a>, <a class="el" href="../../#l00215">METRIC_EVENT</a>, and <a class="el" href="../../#l00052">TileBitIndex()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00061">iLoadedTiles</a>, <a class="el" href="../../#l00054">iMapID</a>, <a class="el" href="../../#l00173">LOG_ERROR</a>, <a class="el" href="../../#l00024">MAX_NUMBER_OF_GRIDS</a>, <a class="el" href="../../#l00215">METRIC_EVENT</a>, and <a class="el" href="../../#l00052">TileBitIndex()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00539">TEST()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00555">TEST()</a>.</p>
 
 </div>
 </div>
@@ -1208,7 +1218,7 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   70</span>{ tileX = ID &gt;&gt; 16; tileY = ID &amp; 0xFF; }</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00418">MMAP::MapBuilder::buildMap()</a>, <a class="el" href="../../#l00508">MMAP::MapBuilder::buildNavMesh()</a>, and <a class="el" href="../../#l00067">VMAP::TileAssembler::convertWorld2()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00406">MMAP::MapBuilder::buildMap()</a>, <a class="el" href="../../#l00496">MMAP::MapBuilder::buildNavMesh()</a>, and <a class="el" href="../../#l00067">VMAP::TileAssembler::convertWorld2()</a>.</p>
 
 </div>
 </div>
@@ -1233,7 +1243,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00261">InitMap()</a>, <a class="el" href="../../#l00323">LoadMapTile()</a>, and <a class="el" href="../../#l00088">StaticMapTree()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00261">InitMap()</a>, <a class="el" href="../../#l00324">LoadMapTile()</a>, and <a class="el" href="../../#l00088">StaticMapTree()</a>.</p>
 
 </div>
 </div>
@@ -1257,7 +1267,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00261">InitMap()</a>, <a class="el" href="../../#l00085">isTiled()</a>, and <a class="el" href="../../#l00323">LoadMapTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00261">InitMap()</a>, <a class="el" href="../../#l00085">isTiled()</a>, and <a class="el" href="../../#l00324">LoadMapTile()</a>.</p>
 
 </div>
 </div>
@@ -1281,7 +1291,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00323">LoadMapTile()</a>, <a class="el" href="../../#l00086">numLoadedTiles()</a>, <a class="el" href="../../#l00316">UnloadMap()</a>, and <a class="el" href="../../#l00427">UnloadMapTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00324">LoadMapTile()</a>, <a class="el" href="../../#l00086">numLoadedTiles()</a>, <a class="el" href="../../#l00317">UnloadMap()</a>, and <a class="el" href="../../#l00428">UnloadMapTile()</a>.</p>
 
 </div>
 </div>
@@ -1305,7 +1315,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00323">LoadMapTile()</a>, and <a class="el" href="../../#l00427">UnloadMapTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00324">LoadMapTile()</a>, and <a class="el" href="../../#l00428">UnloadMapTile()</a>.</p>
 
 </div>
 </div>
@@ -1329,7 +1339,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00448">GetModelInstances()</a>, <a class="el" href="../../#l00261">InitMap()</a>, and <a class="el" href="../../#l00323">LoadMapTile()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00449">GetModelInstances()</a>, <a class="el" href="../../#l00261">InitMap()</a>, and <a class="el" href="../../#l00324">LoadMapTile()</a>.</p>
 
 </div>
 </div>
@@ -1377,7 +1387,7 @@ Static Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00110">GetIntersectionTime()</a>, <a class="el" href="../../#l00081">GetLocationInfo()</a>, <a class="el" href="../../#l00448">GetModelInstances()</a>, <a class="el" href="../../#l00261">InitMap()</a>, <a class="el" href="../../#l00323">LoadMapTile()</a>, and <a class="el" href="../../#l00099">~StaticMapTree()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00110">GetIntersectionTime()</a>, <a class="el" href="../../#l00081">GetLocationInfo()</a>, <a class="el" href="../../#l00449">GetModelInstances()</a>, <a class="el" href="../../#l00261">InitMap()</a>, <a class="el" href="../../#l00324">LoadMapTile()</a>, and <a class="el" href="../../#l00099">~StaticMapTree()</a>.</p>
 
 </div>
 </div>
@@ -1413,7 +1423,7 @@ Static Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dd/d34/namespaceVMAP.html">VMAP</a></li><li class="navelem"><a class="el" href="../../d9/d67/classVMAP_1_1StaticMapTree.html">StaticMapTree</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:45 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:09:06 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

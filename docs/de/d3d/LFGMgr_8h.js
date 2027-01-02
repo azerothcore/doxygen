@@ -119,5 +119,6 @@ var LFGMgr_8h =
     [ "GetDungeonRewardXP", "de/d3d/LFGMgr_8h.html#a83c8fc2502b5a087ba6d90b7761d7e1d", null ],
     [ "IsDungeonQueueBlockedByCooldown", "de/d3d/LFGMgr_8h.html#a94e980d2e0a9fd6e8c6dd8ad5ba3768e", null ],
     [ "ShouldApplyDungeonCooldown", "de/d3d/LFGMgr_8h.html#a13c9068277835cde65a37528e5c96839", null ],
-    [ "ShouldApplyDungeonDeserter", "de/d3d/LFGMgr_8h.html#a9b9c9faa5b8d41e27aaa897c95ba0394", null ]
+    [ "ShouldApplyDungeonDeserter", "de/d3d/LFGMgr_8h.html#a9b9c9faa5b8d41e27aaa897c95ba0394", null ],
+    [ "UsesPartyLfgUpdate", "de/d3d/LFGMgr_8h.html#afa289191f80436412b76f5bde977b511", null ]
 ];

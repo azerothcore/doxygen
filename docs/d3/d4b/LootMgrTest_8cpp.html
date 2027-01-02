@@ -116,6 +116,7 @@ $(document).ready(function(){initNavTree('d3/d4b/LootMgrTest_8cpp.html','../../'
 <code>#include &quot;<a class="el" href="../../">Field.h</a>&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">LootMgr.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">LootStore.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">QuestDef.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
@@ -182,33 +183,33 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  289</span>{</div>
-<div class="line"><span class="lineno">  290</span>    ReferenceQuestItemQuest quest;</div>
-<div class="line"><span class="lineno">  291</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;AddQuestTemplateForTest(&amp;quest);</div>
-<div class="line"><span class="lineno">  292</span>    QuestRegistered = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  293</span> </div>
-<div class="line"><span class="lineno">  294</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9701, <span class="stringliteral">&quot;QuestLooter&quot;</span>);</div>
-<div class="line"><span class="lineno">  295</span>    <a class="code hl_struct" href="../../d3/da3/structQuestStatusData.html">QuestStatusData</a> status;</div>
-<div class="line"><span class="lineno">  296</span>    status.<a class="code hl_variable" href="../../d3/da3/structQuestStatusData.html#a4ce7af3a64737d7961b6dfa19189c932">Status</a> = <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a>;</div>
-<div class="line"><span class="lineno">  297</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a218f48b60269525adf800c1a7278f232">getQuestStatusMap</a>()[TEST_QUEST_ID] = status;</div>
-<div class="line"><span class="lineno">  298</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a92675cf0a2e48ee6d04764081743b8ea">SetQuestSlot</a>(0, TEST_QUEST_ID);</div>
-<div class="line"><span class="lineno">  299</span> </div>
-<div class="line"><span class="lineno">  300</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootForPlayer(TEST_UNGROUPED_COLLIDING_LOOT, player));</div>
-<div class="line"><span class="lineno">  301</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootForPlayer(TEST_UNGROUPED_REF_QUEST_LOOT, player));</div>
-<div class="line"><span class="lineno">  302</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootForPlayer(TEST_EXPLICIT_GROUP_COLLIDING_LOOT, player));</div>
-<div class="line"><span class="lineno">  303</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootForPlayer(TEST_EXPLICIT_GROUP_REF_QUEST_LOOT, player));</div>
-<div class="line"><span class="lineno">  304</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootForPlayer(TEST_EQUAL_GROUP_COLLIDING_LOOT, player));</div>
-<div class="line"><span class="lineno">  305</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootForPlayer(TEST_EQUAL_GROUP_REF_QUEST_LOOT, player));</div>
-<div class="line"><span class="lineno">  306</span>}</div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1835</div></div>
-<div class="ttc" id="aQuestDef_8h_html_abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a></div><div class="ttdeci">@ QUEST_STATUS_INCOMPLETE</div><div class="ttdef"><b>Definition</b> QuestDef.h:103</div></div>
-<div class="ttc" id="aclassPlayer_html_a218f48b60269525adf800c1a7278f232"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a218f48b60269525adf800c1a7278f232">Player::getQuestStatusMap</a></div><div class="ttdeci">QuestStatusMap &amp; getQuestStatusMap()</div><div class="ttdef"><b>Definition</b> Player.h:1667</div></div>
-<div class="ttc" id="aclassPlayer_html_a92675cf0a2e48ee6d04764081743b8ea"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a92675cf0a2e48ee6d04764081743b8ea">Player::SetQuestSlot</a></div><div class="ttdeci">void SetQuestSlot(uint16 slot, uint32 quest_id, uint32 timer=0)</div><div class="ttdef"><b>Definition</b> Player.h:1511</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  290</span>{</div>
+<div class="line"><span class="lineno">  291</span>    ReferenceQuestItemQuest quest;</div>
+<div class="line"><span class="lineno">  292</span>    <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;AddQuestTemplateForTest(&amp;quest);</div>
+<div class="line"><span class="lineno">  293</span>    QuestRegistered = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  294</span> </div>
+<div class="line"><span class="lineno">  295</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* player = CreateTestPlayer(9701, <span class="stringliteral">&quot;QuestLooter&quot;</span>);</div>
+<div class="line"><span class="lineno">  296</span>    <a class="code hl_struct" href="../../d3/da3/structQuestStatusData.html">QuestStatusData</a> status;</div>
+<div class="line"><span class="lineno">  297</span>    status.<a class="code hl_variable" href="../../d3/da3/structQuestStatusData.html#a4ce7af3a64737d7961b6dfa19189c932">Status</a> = <a class="code hl_enumvalue" href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a>;</div>
+<div class="line"><span class="lineno">  298</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a218f48b60269525adf800c1a7278f232">getQuestStatusMap</a>()[TEST_QUEST_ID] = status;</div>
+<div class="line"><span class="lineno">  299</span>    player-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a92675cf0a2e48ee6d04764081743b8ea">SetQuestSlot</a>(0, TEST_QUEST_ID);</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootForPlayer(TEST_UNGROUPED_COLLIDING_LOOT, player));</div>
+<div class="line"><span class="lineno">  302</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootForPlayer(TEST_UNGROUPED_REF_QUEST_LOOT, player));</div>
+<div class="line"><span class="lineno">  303</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootForPlayer(TEST_EXPLICIT_GROUP_COLLIDING_LOOT, player));</div>
+<div class="line"><span class="lineno">  304</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootForPlayer(TEST_EXPLICIT_GROUP_REF_QUEST_LOOT, player));</div>
+<div class="line"><span class="lineno">  305</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootForPlayer(TEST_EQUAL_GROUP_COLLIDING_LOOT, player));</div>
+<div class="line"><span class="lineno">  306</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootForPlayer(TEST_EQUAL_GROUP_REF_QUEST_LOOT, player));</div>
+<div class="line"><span class="lineno">  307</span>}</div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1844</div></div>
+<div class="ttc" id="aQuestDef_8h_html_abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484"><div class="ttname"><a href="../../d2/d27/QuestDef_8h.html#abfc87d39d69176ad25e800fb4aa6f0d8a9d062f65bead287785d9b540987bb484">QUEST_STATUS_INCOMPLETE</a></div><div class="ttdeci">@ QUEST_STATUS_INCOMPLETE</div><div class="ttdef"><b>Definition</b> QuestDef.h:104</div></div>
+<div class="ttc" id="aclassPlayer_html_a218f48b60269525adf800c1a7278f232"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a218f48b60269525adf800c1a7278f232">Player::getQuestStatusMap</a></div><div class="ttdeci">QuestStatusMap &amp; getQuestStatusMap()</div><div class="ttdef"><b>Definition</b> Player.h:1670</div></div>
+<div class="ttc" id="aclassPlayer_html_a92675cf0a2e48ee6d04764081743b8ea"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a92675cf0a2e48ee6d04764081743b8ea">Player::SetQuestSlot</a></div><div class="ttdeci">void SetQuestSlot(uint16 slot, uint32 quest_id, uint32 timer=0)</div><div class="ttdef"><b>Definition</b> Player.h:1514</div></div>
 <div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
-<div class="ttc" id="astructQuestStatusData_html"><div class="ttname"><a href="../../d3/da3/structQuestStatusData.html">QuestStatusData</a></div><div class="ttdef"><b>Definition</b> QuestDef.h:412</div></div>
-<div class="ttc" id="astructQuestStatusData_html_a4ce7af3a64737d7961b6dfa19189c932"><div class="ttname"><a href="../../d3/da3/structQuestStatusData.html#a4ce7af3a64737d7961b6dfa19189c932">QuestStatusData::Status</a></div><div class="ttdeci">QuestStatus Status</div><div class="ttdef"><b>Definition</b> QuestDef.h:419</div></div>
+<div class="ttc" id="astructQuestStatusData_html"><div class="ttname"><a href="../../d3/da3/structQuestStatusData.html">QuestStatusData</a></div><div class="ttdef"><b>Definition</b> QuestDef.h:413</div></div>
+<div class="ttc" id="astructQuestStatusData_html_a4ce7af3a64737d7961b6dfa19189c932"><div class="ttname"><a href="../../d3/da3/structQuestStatusData.html#a4ce7af3a64737d7961b6dfa19189c932">QuestStatusData::Status</a></div><div class="ttdeci">QuestStatus Status</div><div class="ttdef"><b>Definition</b> QuestDef.h:420</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01667">Player::getQuestStatusMap()</a>, <a class="el" href="../../#l00103">QUEST_STATUS_INCOMPLETE</a>, <a class="el" href="../../#l01511">Player::SetQuestSlot()</a>, <a class="el" href="../../#l01835">sObjectMgr</a>, and <a class="el" href="../../#l00419">QuestStatusData::Status</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01670">Player::getQuestStatusMap()</a>, <a class="el" href="../../#l00104">QUEST_STATUS_INCOMPLETE</a>, <a class="el" href="../../#l01514">Player::SetQuestSlot()</a>, <a class="el" href="../../#l01844">sObjectMgr</a>, and <a class="el" href="../../#l00420">QuestStatusData::Status</a>.</p>
 
 </div>
 </div>
@@ -237,12 +238,12 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  281</span>{</div>
-<div class="line"><span class="lineno">  282</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootFor(TEST_EXPLICIT_GROUP_COLLIDING_LOOT));</div>
-<div class="line"><span class="lineno">  283</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootFor(TEST_EXPLICIT_GROUP_REF_QUEST_LOOT));</div>
-<div class="line"><span class="lineno">  284</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootFor(TEST_EQUAL_GROUP_COLLIDING_LOOT));</div>
-<div class="line"><span class="lineno">  285</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootFor(TEST_EQUAL_GROUP_REF_QUEST_LOOT));</div>
-<div class="line"><span class="lineno">  286</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  282</span>{</div>
+<div class="line"><span class="lineno">  283</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootFor(TEST_EXPLICIT_GROUP_COLLIDING_LOOT));</div>
+<div class="line"><span class="lineno">  284</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootFor(TEST_EXPLICIT_GROUP_REF_QUEST_LOOT));</div>
+<div class="line"><span class="lineno">  285</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootFor(TEST_EQUAL_GROUP_COLLIDING_LOOT));</div>
+<div class="line"><span class="lineno">  286</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootFor(TEST_EQUAL_GROUP_REF_QUEST_LOOT));</div>
+<div class="line"><span class="lineno">  287</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -271,10 +272,10 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  275</span>{</div>
-<div class="line"><span class="lineno">  276</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootFor(TEST_UNGROUPED_COLLIDING_LOOT));</div>
-<div class="line"><span class="lineno">  277</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootFor(TEST_UNGROUPED_REF_QUEST_LOOT));</div>
-<div class="line"><span class="lineno">  278</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  276</span>{</div>
+<div class="line"><span class="lineno">  277</span>    EXPECT_FALSE(Store-&gt;HaveQuestLootFor(TEST_UNGROUPED_COLLIDING_LOOT));</div>
+<div class="line"><span class="lineno">  278</span>    EXPECT_TRUE(Store-&gt;HaveQuestLootFor(TEST_UNGROUPED_REF_QUEST_LOOT));</div>
+<div class="line"><span class="lineno">  279</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -303,21 +304,21 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  125</span>{</div>
-<div class="line"><span class="lineno">  126</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
-<div class="line"><span class="lineno">  127</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(100, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  128</span> </div>
-<div class="line"><span class="lineno">  129</span>    std::set&lt;uint32&gt; itemIds{42};</div>
-<div class="line"><span class="lineno">  130</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
-<div class="line"><span class="lineno">  131</span> </div>
-<div class="line"><span class="lineno">  132</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{42, 100}));</div>
-<div class="line"><span class="lineno">  133</span>}</div>
-<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:257</div></div>
-<div class="ttc" id="aclassLootTemplate_html_a6efe32c6f83184ae0bf0423a7f23118a"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">LootTemplate::AddEntry</a></div><div class="ttdeci">void AddEntry(LootStoreItem *item)</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1919</div></div>
-<div class="ttc" id="aclassLootTemplate_html_a6f4778cbfca17cf846afb6f255a827cf"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">LootTemplate::CollectItemIds</a></div><div class="ttdeci">void CollectItemIds(std::set&lt; uint32 &gt; &amp;itemIds) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1939</div></div>
-<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:135</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  126</span>{</div>
+<div class="line"><span class="lineno">  127</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
+<div class="line"><span class="lineno">  128</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(100, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  129</span> </div>
+<div class="line"><span class="lineno">  130</span>    std::set&lt;uint32&gt; itemIds{42};</div>
+<div class="line"><span class="lineno">  131</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
+<div class="line"><span class="lineno">  132</span> </div>
+<div class="line"><span class="lineno">  133</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{42, 100}));</div>
+<div class="line"><span class="lineno">  134</span>}</div>
+<div class="ttc" id="aclassLootTemplate_html"><div class="ttname"><a href="../../db/d14/classLootTemplate.html">LootTemplate</a></div><div class="ttdef"><b>Definition</b> LootStore.h:82</div></div>
+<div class="ttc" id="aclassLootTemplate_html_a6efe32c6f83184ae0bf0423a7f23118a"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">LootTemplate::AddEntry</a></div><div class="ttdeci">void AddEntry(LootStoreItem *item)</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1922</div></div>
+<div class="ttc" id="aclassLootTemplate_html_a6f4778cbfca17cf846afb6f255a827cf"><div class="ttname"><a href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">LootTemplate::CollectItemIds</a></div><div class="ttdeci">void CollectItemIds(std::set&lt; uint32 &gt; &amp;itemIds) const</div><div class="ttdef"><b>Definition</b> LootMgr.cpp:1942</div></div>
+<div class="ttc" id="astructLootStoreItem_html"><div class="ttname"><a href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a></div><div class="ttdef"><b>Definition</b> LootMgr.h:133</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01919">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01939">LootTemplate::CollectItemIds()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01922">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01942">LootTemplate::CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -346,22 +347,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  109</span>{</div>
-<div class="line"><span class="lineno">  110</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
-<div class="line"><span class="lineno">  111</span> </div>
-<div class="line"><span class="lineno">  112</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(100, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));  <span class="comment">// ungrouped</span></div>
-<div class="line"><span class="lineno">  113</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(200, 0, 100.0f, <span class="keyword">false</span>, 1, 1, 1, 1));  <span class="comment">// group 1, explicit chance</span></div>
-<div class="line"><span class="lineno">  114</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(300, 0, 0.0f, <span class="keyword">false</span>, 1, 1, 1, 1));    <span class="comment">// group 1, equal chanced</span></div>
-<div class="line"><span class="lineno">  115</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(400, 0, 50.0f, <span class="keyword">false</span>, 1, 2, 1, 1));   <span class="comment">// group 2</span></div>
-<div class="line"><span class="lineno">  116</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(100, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));  <span class="comment">// duplicate collapses</span></div>
-<div class="line"><span class="lineno">  117</span> </div>
-<div class="line"><span class="lineno">  118</span>    std::set&lt;uint32&gt; itemIds;</div>
-<div class="line"><span class="lineno">  119</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
-<div class="line"><span class="lineno">  120</span> </div>
-<div class="line"><span class="lineno">  121</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{100, 200, 300, 400}));</div>
-<div class="line"><span class="lineno">  122</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  110</span>{</div>
+<div class="line"><span class="lineno">  111</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
+<div class="line"><span class="lineno">  112</span> </div>
+<div class="line"><span class="lineno">  113</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(100, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));  <span class="comment">// ungrouped</span></div>
+<div class="line"><span class="lineno">  114</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(200, 0, 100.0f, <span class="keyword">false</span>, 1, 1, 1, 1));  <span class="comment">// group 1, explicit chance</span></div>
+<div class="line"><span class="lineno">  115</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(300, 0, 0.0f, <span class="keyword">false</span>, 1, 1, 1, 1));    <span class="comment">// group 1, equal chanced</span></div>
+<div class="line"><span class="lineno">  116</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(400, 0, 50.0f, <span class="keyword">false</span>, 1, 2, 1, 1));   <span class="comment">// group 2</span></div>
+<div class="line"><span class="lineno">  117</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(100, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));  <span class="comment">// duplicate collapses</span></div>
+<div class="line"><span class="lineno">  118</span> </div>
+<div class="line"><span class="lineno">  119</span>    std::set&lt;uint32&gt; itemIds;</div>
+<div class="line"><span class="lineno">  120</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
+<div class="line"><span class="lineno">  121</span> </div>
+<div class="line"><span class="lineno">  122</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{100, 200, 300, 400}));</div>
+<div class="line"><span class="lineno">  123</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01919">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01939">LootTemplate::CollectItemIds()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01922">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01942">LootTemplate::CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -390,18 +391,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  136</span>{</div>
-<div class="line"><span class="lineno">  137</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
-<div class="line"><span class="lineno">  138</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(700, 0, 100.0f, <span class="keyword">true</span>, 2, 0, 1, 1));   <span class="comment">// quest drop, loot mode 2</span></div>
-<div class="line"><span class="lineno">  139</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(800, 0, 100.0f, <span class="keyword">false</span>, 4, 1, 1, 1));  <span class="comment">// group, loot mode 4</span></div>
-<div class="line"><span class="lineno">  140</span> </div>
-<div class="line"><span class="lineno">  141</span>    std::set&lt;uint32&gt; itemIds;</div>
-<div class="line"><span class="lineno">  142</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
-<div class="line"><span class="lineno">  143</span> </div>
-<div class="line"><span class="lineno">  144</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{700, 800}));</div>
-<div class="line"><span class="lineno">  145</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  137</span>{</div>
+<div class="line"><span class="lineno">  138</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
+<div class="line"><span class="lineno">  139</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(700, 0, 100.0f, <span class="keyword">true</span>, 2, 0, 1, 1));   <span class="comment">// quest drop, loot mode 2</span></div>
+<div class="line"><span class="lineno">  140</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(800, 0, 100.0f, <span class="keyword">false</span>, 4, 1, 1, 1));  <span class="comment">// group, loot mode 4</span></div>
+<div class="line"><span class="lineno">  141</span> </div>
+<div class="line"><span class="lineno">  142</span>    std::set&lt;uint32&gt; itemIds;</div>
+<div class="line"><span class="lineno">  143</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
+<div class="line"><span class="lineno">  144</span> </div>
+<div class="line"><span class="lineno">  145</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{700, 800}));</div>
+<div class="line"><span class="lineno">  146</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01919">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01939">LootTemplate::CollectItemIds()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01922">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01942">LootTemplate::CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -430,16 +431,16 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  148</span>{</div>
-<div class="line"><span class="lineno">  149</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
-<div class="line"><span class="lineno">  150</span> </div>
-<div class="line"><span class="lineno">  151</span>    std::set&lt;uint32&gt; itemIds;</div>
-<div class="line"><span class="lineno">  152</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
-<div class="line"><span class="lineno">  153</span> </div>
-<div class="line"><span class="lineno">  154</span>    EXPECT_TRUE(itemIds.empty());</div>
-<div class="line"><span class="lineno">  155</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  149</span>{</div>
+<div class="line"><span class="lineno">  150</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
+<div class="line"><span class="lineno">  151</span> </div>
+<div class="line"><span class="lineno">  152</span>    std::set&lt;uint32&gt; itemIds;</div>
+<div class="line"><span class="lineno">  153</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
+<div class="line"><span class="lineno">  154</span> </div>
+<div class="line"><span class="lineno">  155</span>    EXPECT_TRUE(itemIds.empty());</div>
+<div class="line"><span class="lineno">  156</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01939">LootTemplate::CollectItemIds()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01942">LootTemplate::CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -468,20 +469,20 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  158</span>{</div>
-<div class="line"><span class="lineno">  159</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
-<div class="line"><span class="lineno">  160</span> </div>
-<div class="line"><span class="lineno">  161</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(400, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  162</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(0, TEST_REFERENCE_ID_A, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  163</span> </div>
-<div class="line"><span class="lineno">  164</span>    std::set&lt;uint32&gt; itemIds;</div>
-<div class="line"><span class="lineno">  165</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
-<div class="line"><span class="lineno">  166</span> </div>
-<div class="line"><span class="lineno">  167</span>    <span class="comment">// A -&gt; B -&gt; A must terminate, collecting each referenced item once.</span></div>
-<div class="line"><span class="lineno">  168</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{400, 500, 600}));</div>
-<div class="line"><span class="lineno">  169</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  159</span>{</div>
+<div class="line"><span class="lineno">  160</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(400, 0, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  163</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(0, TEST_REFERENCE_ID_A, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  164</span> </div>
+<div class="line"><span class="lineno">  165</span>    std::set&lt;uint32&gt; itemIds;</div>
+<div class="line"><span class="lineno">  166</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
+<div class="line"><span class="lineno">  167</span> </div>
+<div class="line"><span class="lineno">  168</span>    <span class="comment">// A -&gt; B -&gt; A must terminate, collecting each referenced item once.</span></div>
+<div class="line"><span class="lineno">  169</span>    EXPECT_EQ(itemIds, (std::set&lt;uint32&gt;{400, 500, 600}));</div>
+<div class="line"><span class="lineno">  170</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01919">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01939">LootTemplate::CollectItemIds()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01922">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01942">LootTemplate::CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -510,18 +511,18 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  172</span>{</div>
-<div class="line"><span class="lineno">  173</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
-<div class="line"><span class="lineno">  174</span> </div>
-<div class="line"><span class="lineno">  175</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(0, TEST_MISSING_REFERENCE_ID, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
-<div class="line"><span class="lineno">  176</span> </div>
-<div class="line"><span class="lineno">  177</span>    std::set&lt;uint32&gt; itemIds;</div>
-<div class="line"><span class="lineno">  178</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
-<div class="line"><span class="lineno">  179</span> </div>
-<div class="line"><span class="lineno">  180</span>    EXPECT_TRUE(itemIds.empty());</div>
-<div class="line"><span class="lineno">  181</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  173</span>{</div>
+<div class="line"><span class="lineno">  174</span>    <a class="code hl_class" href="../../db/d14/classLootTemplate.html">LootTemplate</a> loot;</div>
+<div class="line"><span class="lineno">  175</span> </div>
+<div class="line"><span class="lineno">  176</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6efe32c6f83184ae0bf0423a7f23118a">AddEntry</a>(<span class="keyword">new</span> <a class="code hl_struct" href="../../d6/d79/structLootStoreItem.html">LootStoreItem</a>(0, TEST_MISSING_REFERENCE_ID, 100.0f, <span class="keyword">false</span>, 1, 0, 1, 1));</div>
+<div class="line"><span class="lineno">  177</span> </div>
+<div class="line"><span class="lineno">  178</span>    std::set&lt;uint32&gt; itemIds;</div>
+<div class="line"><span class="lineno">  179</span>    loot.<a class="code hl_function" href="../../db/d14/classLootTemplate.html#a6f4778cbfca17cf846afb6f255a827cf">CollectItemIds</a>(itemIds);</div>
+<div class="line"><span class="lineno">  180</span> </div>
+<div class="line"><span class="lineno">  181</span>    EXPECT_TRUE(itemIds.empty());</div>
+<div class="line"><span class="lineno">  182</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l01919">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01939">LootTemplate::CollectItemIds()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l01922">LootTemplate::AddEntry()</a>, and <a class="el" href="../../#l01942">LootTemplate::CollectItemIds()</a>.</p>
 
 </div>
 </div>
@@ -531,7 +532,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7e401295d0bf4bbcc69a1b7de0c2c765.html">Loot</a></li><li class="navelem"><a class="el" href="../../d3/d4b/LootMgrTest_8cpp.html">LootMgrTest.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

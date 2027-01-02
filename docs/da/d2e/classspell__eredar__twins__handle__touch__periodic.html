@@ -408,7 +408,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="ttc" id="aclassAuraScript_html_a4e53f9ab5182bab19267607e4d33c5d7"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#a4e53f9ab5182bab19267607e4d33c5d7">AuraScript::GetOwner</a></div><div class="ttdeci">WorldObject * GetOwner() const</div><div class="ttdef"><b>Definition</b> SpellScript.cpp:1098</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:700</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00469">_touchSpell</a>, <a class="el" href="../../#l00445">AuraEffect::GetId()</a>, <a class="el" href="../../#l01098">AuraScript::GetOwner()</a>, <a class="el" href="../../#l00088">AuraEffect::GetTickNumber()</a>, and <a class="el" href="../../#l00069">SPELL_FLAME_SEAR</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00469">_touchSpell</a>, <a class="el" href="../../#l00443">AuraEffect::GetId()</a>, <a class="el" href="../../#l01098">AuraScript::GetOwner()</a>, <a class="el" href="../../#l00098">AuraEffect::GetTickNumber()</a>, and <a class="el" href="../../#l00069">SPELL_FLAME_SEAR</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00463">Register()</a>.</p>
 
@@ -467,11 +467,11 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  464</span>    {</div>
 <div class="line"><span class="lineno">  465</span>        <a class="code hl_variable" href="../../d5/d0f/classAuraScript.html#a491e7fc0a1acd202b60fa1aed79a9377">OnEffectPeriodic</a> += <a class="code hl_define" href="../../dc/db2/SpellScript_8h.html#a63dd33eaa91292bfb53b1d9f2b0eba29">AuraEffectPeriodicFn</a>(<a class="code hl_function" href="../../da/d2e/classspell__eredar__twins__handle__touch__periodic.html#a8d863af82300eacc1456a08f8461d5a7">spell_eredar_twins_handle_touch_periodic::OnPeriodic</a>, <a class="code hl_variable" href="../../da/d2e/classspell__eredar__twins__handle__touch__periodic.html#aa873d0475c70db5c5ba9cea802dc3569">_effectIndex</a>, <a class="code hl_variable" href="../../da/d2e/classspell__eredar__twins__handle__touch__periodic.html#a0b1df96674584554d53688e993c2a310">_aura</a>);</div>
 <div class="line"><span class="lineno">  466</span>    }</div>
-<div class="ttc" id="aSpellScript_8h_html_a63dd33eaa91292bfb53b1d9f2b0eba29"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#a63dd33eaa91292bfb53b1d9f2b0eba29">AuraEffectPeriodicFn</a></div><div class="ttdeci">#define AuraEffectPeriodicFn(F, I, N)</div><div class="ttdef"><b>Definition</b> SpellScript.h:773</div></div>
-<div class="ttc" id="aclassAuraScript_html_a491e7fc0a1acd202b60fa1aed79a9377"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#a491e7fc0a1acd202b60fa1aed79a9377">AuraScript::OnEffectPeriodic</a></div><div class="ttdeci">HookList&lt; EffectPeriodicHandler &gt; OnEffectPeriodic</div><div class="ttdef"><b>Definition</b> SpellScript.h:772</div></div>
+<div class="ttc" id="aSpellScript_8h_html_a63dd33eaa91292bfb53b1d9f2b0eba29"><div class="ttname"><a href="../../dc/db2/SpellScript_8h.html#a63dd33eaa91292bfb53b1d9f2b0eba29">AuraEffectPeriodicFn</a></div><div class="ttdeci">#define AuraEffectPeriodicFn(F, I, N)</div><div class="ttdef"><b>Definition</b> SpellScript.h:785</div></div>
+<div class="ttc" id="aclassAuraScript_html_a491e7fc0a1acd202b60fa1aed79a9377"><div class="ttname"><a href="../../d5/d0f/classAuraScript.html#a491e7fc0a1acd202b60fa1aed79a9377">AuraScript::OnEffectPeriodic</a></div><div class="ttdeci">HookList&lt; EffectPeriodicHandler &gt; OnEffectPeriodic</div><div class="ttdef"><b>Definition</b> SpellScript.h:784</div></div>
 <div class="ttc" id="aclassspell__eredar__twins__handle__touch__periodic_html_a8d863af82300eacc1456a08f8461d5a7"><div class="ttname"><a href="../../da/d2e/classspell__eredar__twins__handle__touch__periodic.html#a8d863af82300eacc1456a08f8461d5a7">spell_eredar_twins_handle_touch_periodic::OnPeriodic</a></div><div class="ttdeci">void OnPeriodic(AuraEffect const *aurEff)</div><div class="ttdef"><b>Definition</b> boss_eredar_twins.cpp:450</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00471">_aura</a>, <a class="el" href="../../#l00470">_effectIndex</a>, <a class="el" href="../../#l00773">AuraEffectPeriodicFn</a>, <a class="el" href="../../#l00772">AuraScript::OnEffectPeriodic</a>, and <a class="el" href="../../#l00450">OnPeriodic()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00471">_aura</a>, <a class="el" href="../../#l00470">_effectIndex</a>, <a class="el" href="../../#l00785">AuraEffectPeriodicFn</a>, <a class="el" href="../../#l00784">AuraScript::OnEffectPeriodic</a>, and <a class="el" href="../../#l00450">OnPeriodic()</a>.</p>
 
 </div>
 </div>
@@ -503,9 +503,9 @@ Additional Inherited Members</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">  446</span>    {</div>
 <div class="line"><span class="lineno">  447</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">ValidateSpellInfo</a>({ <a class="code hl_variable" href="../../da/d2e/classspell__eredar__twins__handle__touch__periodic.html#ae60a5c2918105785805dc45b3942ee4a">_touchSpell</a> });</div>
 <div class="line"><span class="lineno">  448</span>    }</div>
-<div class="ttc" id="aclass__SpellScript_html_a9f7c76ac56838fbe61bf67d534979159"><div class="ttname"><a href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">_SpellScript::ValidateSpellInfo</a></div><div class="ttdeci">static bool ValidateSpellInfo(std::initializer_list&lt; uint32 &gt; spellIds)</div><div class="ttdef"><b>Definition</b> SpellScript.h:125</div></div>
+<div class="ttc" id="aclass__SpellScript_html_a9f7c76ac56838fbe61bf67d534979159"><div class="ttname"><a href="../../dd/ddb/class__SpellScript.html#a9f7c76ac56838fbe61bf67d534979159">_SpellScript::ValidateSpellInfo</a></div><div class="ttdeci">static bool ValidateSpellInfo(std::initializer_list&lt; uint32 &gt; spellIds)</div><div class="ttdef"><b>Definition</b> SpellScript.h:137</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00469">_touchSpell</a>, and <a class="el" href="../../#l00125">_SpellScript::ValidateSpellInfo()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00469">_touchSpell</a>, and <a class="el" href="../../#l00137">_SpellScript::ValidateSpellInfo()</a>.</p>
 
 </div>
 </div>
@@ -591,7 +591,7 @@ Additional Inherited Members</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../da/d2e/classspell__eredar__twins__handle__touch__periodic.html">spell_eredar_twins_handle_touch_periodic</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:27 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

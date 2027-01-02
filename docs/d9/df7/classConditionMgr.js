@@ -28,6 +28,7 @@ var classConditionMgr =
     [ "isSourceTypeValid", "d9/df7/classConditionMgr.html#a99dad9182b2e88287f8e11b34ad66dd4", null ],
     [ "LoadConditions", "d9/df7/classConditionMgr.html#afef825ca94a043d238af8cd4ae2acda4", null ],
     [ "ItemWorldObjectUpdateTest", "d9/df7/classConditionMgr.html#a0dbe42ec65e2ba335842e552310d605d", null ],
+    [ "QuestDialogStatusTest", "d9/df7/classConditionMgr.html#ace58b6caebdd4d335a05d9f357c1f443", null ],
     [ "_hasGemCondition", "d9/df7/classConditionMgr.html#aaecc438a1fd2f044dea0dc38fd3531c0", null ],
     [ "_itemConditionIds", "d9/df7/classConditionMgr.html#a9b74ca3fceed2e4a15f01200ef63c59c", null ],
     [ "AllocatedMemoryStore", "d9/df7/classConditionMgr.html#a22800da327fd3c5c3e4d72b4e8c217ea", null ],

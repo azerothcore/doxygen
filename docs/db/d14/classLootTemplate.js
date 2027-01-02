@@ -19,6 +19,6 @@ var classLootTemplate =
     [ "operator=", "db/d14/classLootTemplate.html#a92de3d68e0ec2ab31b1dd17279a3f832", null ],
     [ "Process", "db/d14/classLootTemplate.html#a115f93392db3f2fa4d8a0d5ae44c0451", null ],
     [ "Verify", "db/d14/classLootTemplate.html#adedb1f03278aaeac63deb3dd32e07329", null ],
-    [ "Entries", "db/d14/classLootTemplate.html#aba1fdfb69c34a9d4a09428114d385621", null ],
-    [ "Groups", "db/d14/classLootTemplate.html#aec4552a98c1e27935da8ef29c9449f87", null ]
+    [ "_entries", "db/d14/classLootTemplate.html#afafb586b3d8661155dd564a73bbdef00", null ],
+    [ "_groups", "db/d14/classLootTemplate.html#a4fdcb75cf6da66b6fdea7e39e6740469", null ]
 ];

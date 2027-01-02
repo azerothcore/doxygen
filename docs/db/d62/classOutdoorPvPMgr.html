@@ -202,10 +202,10 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   25</span>{</div>
-<div class="line"><span class="lineno">   26</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> = 0;</div>
-<div class="line"><span class="lineno">   27</span>    <span class="comment">//LOG_DEBUG(&quot;outdoorpvp&quot;, &quot;Instantiating OutdoorPvPMgr&quot;);</span></div>
-<div class="line"><span class="lineno">   28</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   26</span>{</div>
+<div class="line"><span class="lineno">   27</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> = 0;</div>
+<div class="line"><span class="lineno">   28</span>    <span class="comment">//LOG_DEBUG(&quot;outdoorpvp&quot;, &quot;Instantiating OutdoorPvPMgr&quot;);</span></div>
+<div class="line"><span class="lineno">   29</span>}</div>
 <div class="ttc" id="aclassOutdoorPvPMgr_html_ad07d15d5bbdf9d2e67a576d61e942b40"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">OutdoorPvPMgr::m_UpdateTimer</a></div><div class="ttdeci">uint32 m_UpdateTimer</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.h:99</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00099">m_UpdateTimer</a>.</p>
@@ -263,9 +263,9 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  111</span>{</div>
-<div class="line"><span class="lineno">  112</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>[zoneid] = handle;</div>
-<div class="line"><span class="lineno">  113</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  112</span>{</div>
+<div class="line"><span class="lineno">  113</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>[zoneid] = handle;</div>
+<div class="line"><span class="lineno">  114</span>}</div>
 <div class="ttc" id="aclassOutdoorPvPMgr_html_a0927b39028f4060b0125bb63fe73a53a"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">OutdoorPvPMgr::m_OutdoorPvPMap</a></div><div class="ttdeci">std::map&lt; uint32, OutdoorPvP * &gt; m_OutdoorPvPMap</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.h:93</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>.</p>
@@ -303,17 +303,17 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  227</span>{</div>
-<div class="line"><span class="lineno">  228</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
-<div class="line"><span class="lineno">  229</span>    {</div>
-<div class="line"><span class="lineno">  230</span>        <span class="keywordflow">if</span> (itr-&gt;CanTalkTo(player, creature, gso))</div>
-<div class="line"><span class="lineno">  231</span>        {</div>
-<div class="line"><span class="lineno">  232</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  233</span>        }</div>
-<div class="line"><span class="lineno">  234</span>    }</div>
-<div class="line"><span class="lineno">  235</span> </div>
-<div class="line"><span class="lineno">  236</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  237</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  228</span>{</div>
+<div class="line"><span class="lineno">  229</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
+<div class="line"><span class="lineno">  230</span>    {</div>
+<div class="line"><span class="lineno">  231</span>        <span class="keywordflow">if</span> (itr-&gt;CanTalkTo(player, creature, gso))</div>
+<div class="line"><span class="lineno">  232</span>        {</div>
+<div class="line"><span class="lineno">  233</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  234</span>        }</div>
+<div class="line"><span class="lineno">  235</span>    }</div>
+<div class="line"><span class="lineno">  236</span> </div>
+<div class="line"><span class="lineno">  237</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  238</span>}</div>
 <div class="ttc" id="aclassOutdoorPvPMgr_html_a4dc1a3a28d95a63b2ac6e5c9310730d6"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">OutdoorPvPMgr::m_OutdoorPvPSet</a></div><div class="ttdeci">std::vector&lt; std::unique_ptr&lt; OutdoorPvP &gt; &gt; m_OutdoorPvPSet</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.h:89</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>.</p>
@@ -334,10 +334,10 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   37</span>{</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>.clear();</div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>.clear();</div>
-<div class="line"><span class="lineno">   40</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   38</span>{</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>.clear();</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>.clear();</div>
+<div class="line"><span class="lineno">   41</span>}</div>
 <div class="ttc" id="aclassOutdoorPvPMgr_html_aae1d441ea9e1715154b8f630b4cd4b2c"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">OutdoorPvPMgr::m_OutdoorPvPDatas</a></div><div class="ttdeci">std::map&lt; OutdoorPvPTypes, std::unique_ptr&lt; OutdoorPvPData &gt; &gt; m_OutdoorPvPDatas</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.h:96</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00096">m_OutdoorPvPDatas</a>, and <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>.</p>
@@ -359,16 +359,16 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  147</span>{</div>
-<div class="line"><span class="lineno">  148</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
-<div class="line"><span class="lineno">  149</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
-<div class="line"><span class="lineno">  150</span>    {</div>
-<div class="line"><span class="lineno">  151</span>        <span class="comment">// no handle for this zone, return</span></div>
-<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  153</span>    }</div>
-<div class="line"><span class="lineno">  154</span> </div>
-<div class="line"><span class="lineno">  155</span>    <span class="keywordflow">return</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">  156</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  148</span>{</div>
+<div class="line"><span class="lineno">  149</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
+<div class="line"><span class="lineno">  150</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
+<div class="line"><span class="lineno">  151</span>    {</div>
+<div class="line"><span class="lineno">  152</span>        <span class="comment">// no handle for this zone, return</span></div>
+<div class="line"><span class="lineno">  153</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  154</span>    }</div>
+<div class="line"><span class="lineno">  155</span> </div>
+<div class="line"><span class="lineno">  156</span>    <span class="keywordflow">return</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">  157</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>.</p>
 
@@ -389,15 +389,15 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
-<div class="line"><span class="lineno">  189</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneId);</div>
-<div class="line"><span class="lineno">  190</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
-<div class="line"><span class="lineno">  191</span>    {</div>
-<div class="line"><span class="lineno">  192</span>        <span class="keywordflow">return</span> itr-&gt;second;</div>
-<div class="line"><span class="lineno">  193</span>    }</div>
-<div class="line"><span class="lineno">  194</span> </div>
-<div class="line"><span class="lineno">  195</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  196</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  189</span>{</div>
+<div class="line"><span class="lineno">  190</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneId);</div>
+<div class="line"><span class="lineno">  191</span>    <span class="keywordflow">if</span> (itr != <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
+<div class="line"><span class="lineno">  192</span>    {</div>
+<div class="line"><span class="lineno">  193</span>        <span class="keywordflow">return</span> itr-&gt;second;</div>
+<div class="line"><span class="lineno">  194</span>    }</div>
+<div class="line"><span class="lineno">  195</span> </div>
+<div class="line"><span class="lineno">  196</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  197</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>.</p>
 
@@ -434,18 +434,18 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  174</span>{</div>
-<div class="line"><span class="lineno">  175</span>    <span class="comment">// pussywizard: no mutex because not affecting other players</span></div>
-<div class="line"><span class="lineno">  176</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
-<div class="line"><span class="lineno">  177</span>    {</div>
-<div class="line"><span class="lineno">  178</span>        <span class="keywordflow">if</span> (itr-&gt;HandleCustomSpell(player, spellId, go))</div>
-<div class="line"><span class="lineno">  179</span>        {</div>
-<div class="line"><span class="lineno">  180</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  181</span>        }</div>
-<div class="line"><span class="lineno">  182</span>    }</div>
-<div class="line"><span class="lineno">  183</span> </div>
-<div class="line"><span class="lineno">  184</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  185</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  175</span>{</div>
+<div class="line"><span class="lineno">  176</span>    <span class="comment">// pussywizard: no mutex because not affecting other players</span></div>
+<div class="line"><span class="lineno">  177</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
+<div class="line"><span class="lineno">  178</span>    {</div>
+<div class="line"><span class="lineno">  179</span>        <span class="keywordflow">if</span> (itr-&gt;HandleCustomSpell(player, spellId, go))</div>
+<div class="line"><span class="lineno">  180</span>        {</div>
+<div class="line"><span class="lineno">  181</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  182</span>        }</div>
+<div class="line"><span class="lineno">  183</span>    }</div>
+<div class="line"><span class="lineno">  184</span> </div>
+<div class="line"><span class="lineno">  185</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  186</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>.</p>
 
@@ -476,16 +476,16 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  240</span>{</div>
-<div class="line"><span class="lineno">  241</span>    <span class="comment">// pussywizard: no mutex because not affecting other players</span></div>
-<div class="line"><span class="lineno">  242</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
-<div class="line"><span class="lineno">  243</span>    {</div>
-<div class="line"><span class="lineno">  244</span>        <span class="keywordflow">if</span> (itr-&gt;HandleDropFlag(player, spellId))</div>
-<div class="line"><span class="lineno">  245</span>        {</div>
-<div class="line"><span class="lineno">  246</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  247</span>        }</div>
-<div class="line"><span class="lineno">  248</span>    }</div>
-<div class="line"><span class="lineno">  249</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  241</span>{</div>
+<div class="line"><span class="lineno">  242</span>    <span class="comment">// pussywizard: no mutex because not affecting other players</span></div>
+<div class="line"><span class="lineno">  243</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
+<div class="line"><span class="lineno">  244</span>    {</div>
+<div class="line"><span class="lineno">  245</span>        <span class="keywordflow">if</span> (itr-&gt;HandleDropFlag(player, spellId))</div>
+<div class="line"><span class="lineno">  246</span>        {</div>
+<div class="line"><span class="lineno">  247</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  248</span>        }</div>
+<div class="line"><span class="lineno">  249</span>    }</div>
+<div class="line"><span class="lineno">  250</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>.</p>
 
@@ -522,17 +522,17 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  214</span>{</div>
-<div class="line"><span class="lineno">  215</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
-<div class="line"><span class="lineno">  216</span> </div>
-<div class="line"><span class="lineno">  217</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
-<div class="line"><span class="lineno">  218</span>    {</div>
-<div class="line"><span class="lineno">  219</span>        <span class="keywordflow">if</span> (itr-&gt;HandleGossipOption(player, creature, gossipid))</div>
-<div class="line"><span class="lineno">  220</span>        {</div>
-<div class="line"><span class="lineno">  221</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  222</span>        }</div>
-<div class="line"><span class="lineno">  223</span>    }</div>
-<div class="line"><span class="lineno">  224</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  215</span>{</div>
+<div class="line"><span class="lineno">  216</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
+<div class="line"><span class="lineno">  219</span>    {</div>
+<div class="line"><span class="lineno">  220</span>        <span class="keywordflow">if</span> (itr-&gt;HandleGossipOption(player, creature, gossipid))</div>
+<div class="line"><span class="lineno">  221</span>        {</div>
+<div class="line"><span class="lineno">  222</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  223</span>        }</div>
+<div class="line"><span class="lineno">  224</span>    }</div>
+<div class="line"><span class="lineno">  225</span>}</div>
 <div class="ttc" id="aclassOutdoorPvPMgr_html_ab8f0f56d34805ccf6b7210e390b947f7"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">OutdoorPvPMgr::_lock</a></div><div class="ttdeci">std::mutex _lock</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.h:84</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00084">_lock</a>, and <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>.</p>
@@ -564,19 +564,19 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  199</span>{</div>
-<div class="line"><span class="lineno">  200</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
-<div class="line"><span class="lineno">  201</span> </div>
-<div class="line"><span class="lineno">  202</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
-<div class="line"><span class="lineno">  203</span>    {</div>
-<div class="line"><span class="lineno">  204</span>        <span class="keywordflow">if</span> (itr-&gt;HandleOpenGo(player, go))</div>
-<div class="line"><span class="lineno">  205</span>        {</div>
-<div class="line"><span class="lineno">  206</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  207</span>        }</div>
-<div class="line"><span class="lineno">  208</span>    }</div>
-<div class="line"><span class="lineno">  209</span> </div>
-<div class="line"><span class="lineno">  210</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  211</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  200</span>{</div>
+<div class="line"><span class="lineno">  201</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
+<div class="line"><span class="lineno">  202</span> </div>
+<div class="line"><span class="lineno">  203</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
+<div class="line"><span class="lineno">  204</span>    {</div>
+<div class="line"><span class="lineno">  205</span>        <span class="keywordflow">if</span> (itr-&gt;HandleOpenGo(player, go))</div>
+<div class="line"><span class="lineno">  206</span>        {</div>
+<div class="line"><span class="lineno">  207</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  208</span>        }</div>
+<div class="line"><span class="lineno">  209</span>    }</div>
+<div class="line"><span class="lineno">  210</span> </div>
+<div class="line"><span class="lineno">  211</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  212</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00084">_lock</a>, and <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>.</p>
 
@@ -607,24 +607,24 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  116</span>{</div>
-<div class="line"><span class="lineno">  117</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
-<div class="line"><span class="lineno">  118</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
-<div class="line"><span class="lineno">  119</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  120</span> </div>
-<div class="line"><span class="lineno">  121</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
-<div class="line"><span class="lineno">  122</span> </div>
-<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">if</span> (itr-&gt;second-&gt;HasPlayer(player))</div>
-<div class="line"><span class="lineno">  124</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  125</span> </div>
-<div class="line"><span class="lineno">  126</span>    itr-&gt;second-&gt;HandlePlayerEnterZone(player, zoneid);</div>
-<div class="line"><span class="lineno">  127</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Player {} entered outdoorpvp id {}&quot;</span>, player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ToString</a>(), itr-&gt;second-&gt;GetTypeId());</div>
-<div class="line"><span class="lineno">  128</span>}</div>
-<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:183</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  117</span>{</div>
+<div class="line"><span class="lineno">  118</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
+<div class="line"><span class="lineno">  119</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
+<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  121</span> </div>
+<div class="line"><span class="lineno">  122</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
+<div class="line"><span class="lineno">  123</span> </div>
+<div class="line"><span class="lineno">  124</span>    <span class="keywordflow">if</span> (itr-&gt;second-&gt;HasPlayer(player))</div>
+<div class="line"><span class="lineno">  125</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  126</span> </div>
+<div class="line"><span class="lineno">  127</span>    itr-&gt;second-&gt;HandlePlayerEnterZone(player, zoneid);</div>
+<div class="line"><span class="lineno">  128</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Player {} entered outdoorpvp id {}&quot;</span>, player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ToString</a>(), itr-&gt;second-&gt;GetTypeId());</div>
+<div class="line"><span class="lineno">  129</span>}</div>
+<div class="ttc" id="aLog_8h_html_a47ac782b14a7531c6232777165a1a161"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a></div><div class="ttdeci">#define LOG_DEBUG(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:185</div></div>
 <div class="ttc" id="aclassObjectGuid_html_a78f5fb47e3b35addf8984000c175125b"><div class="ttname"><a href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ObjectGuid::ToString</a></div><div class="ttdeci">std::string ToString() const</div><div class="ttdef"><b>Definition</b> ObjectGuid.cpp:50</div></div>
 <div class="ttc" id="aclassObject_html_ad23b997e2442fa6a6228ba73a7ecc138"><div class="ttname"><a href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">Object::GetGUID</a></div><div class="ttdeci">static ObjectGuid GetGUID(Object const *o)</div><div class="ttdef"><b>Definition</b> Object.h:124</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00084">_lock</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00183">LOG_DEBUG</a>, <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00084">_lock</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00185">LOG_DEBUG</a>, <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
 
 </div>
 </div>
@@ -653,22 +653,22 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  131</span>{</div>
-<div class="line"><span class="lineno">  132</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
-<div class="line"><span class="lineno">  133</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
-<div class="line"><span class="lineno">  134</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  135</span> </div>
-<div class="line"><span class="lineno">  136</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
-<div class="line"><span class="lineno">  137</span> </div>
-<div class="line"><span class="lineno">  138</span>    <span class="comment">// teleport: remove once in removefromworld, once in updatezone</span></div>
-<div class="line"><span class="lineno">  139</span>    <span class="keywordflow">if</span> (!itr-&gt;second-&gt;HasPlayer(player))</div>
-<div class="line"><span class="lineno">  140</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  141</span> </div>
-<div class="line"><span class="lineno">  142</span>    itr-&gt;second-&gt;HandlePlayerLeaveZone(player, zoneid);</div>
-<div class="line"><span class="lineno">  143</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Player {} left outdoorpvp id {}&quot;</span>, player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ToString</a>(), itr-&gt;second-&gt;GetTypeId());</div>
-<div class="line"><span class="lineno">  144</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  132</span>{</div>
+<div class="line"><span class="lineno">  133</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
+<div class="line"><span class="lineno">  134</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
+<div class="line"><span class="lineno">  135</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  136</span> </div>
+<div class="line"><span class="lineno">  137</span>    std::lock_guard&lt;std::mutex&gt; guard(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ab8f0f56d34805ccf6b7210e390b947f7">_lock</a>); <span class="comment">// pussywizard</span></div>
+<div class="line"><span class="lineno">  138</span> </div>
+<div class="line"><span class="lineno">  139</span>    <span class="comment">// teleport: remove once in removefromworld, once in updatezone</span></div>
+<div class="line"><span class="lineno">  140</span>    <span class="keywordflow">if</span> (!itr-&gt;second-&gt;HasPlayer(player))</div>
+<div class="line"><span class="lineno">  141</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  142</span> </div>
+<div class="line"><span class="lineno">  143</span>    itr-&gt;second-&gt;HandlePlayerLeaveZone(player, zoneid);</div>
+<div class="line"><span class="lineno">  144</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a47ac782b14a7531c6232777165a1a161">LOG_DEBUG</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Player {} left outdoorpvp id {}&quot;</span>, player-&gt;<a class="code hl_function" href="../../d8/d4b/classObject.html#ad23b997e2442fa6a6228ba73a7ecc138">GetGUID</a>().<a class="code hl_function" href="../../d0/d0a/classObjectGuid.html#a78f5fb47e3b35addf8984000c175125b">ToString</a>(), itr-&gt;second-&gt;GetTypeId());</div>
+<div class="line"><span class="lineno">  145</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00084">_lock</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00183">LOG_DEBUG</a>, <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00084">_lock</a>, <a class="el" href="../../#l00124">Object::GetGUID()</a>, <a class="el" href="../../#l00185">LOG_DEBUG</a>, <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>, and <a class="el" href="../../#l00050">ObjectGuid::ToString()</a>.</p>
 
 </div>
 </div>
@@ -697,18 +697,18 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  252</span>{</div>
-<div class="line"><span class="lineno">  253</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
-<div class="line"><span class="lineno">  254</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
-<div class="line"><span class="lineno">  255</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  256</span> </div>
-<div class="line"><span class="lineno">  257</span>    <span class="comment">// pussywizard: no mutex because not affecting other players</span></div>
-<div class="line"><span class="lineno">  258</span> </div>
-<div class="line"><span class="lineno">  259</span>    <span class="keywordflow">if</span> (itr-&gt;second-&gt;HasPlayer(player))</div>
-<div class="line"><span class="lineno">  260</span>    {</div>
-<div class="line"><span class="lineno">  261</span>        itr-&gt;second-&gt;HandlePlayerResurrects(player, zoneid);</div>
-<div class="line"><span class="lineno">  262</span>    }</div>
-<div class="line"><span class="lineno">  263</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  253</span>{</div>
+<div class="line"><span class="lineno">  254</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.find(zoneid);</div>
+<div class="line"><span class="lineno">  255</span>    <span class="keywordflow">if</span> (itr == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a0927b39028f4060b0125bb63fe73a53a">m_OutdoorPvPMap</a>.end())</div>
+<div class="line"><span class="lineno">  256</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  257</span> </div>
+<div class="line"><span class="lineno">  258</span>    <span class="comment">// pussywizard: no mutex because not affecting other players</span></div>
+<div class="line"><span class="lineno">  259</span> </div>
+<div class="line"><span class="lineno">  260</span>    <span class="keywordflow">if</span> (itr-&gt;second-&gt;HasPlayer(player))</div>
+<div class="line"><span class="lineno">  261</span>    {</div>
+<div class="line"><span class="lineno">  262</span>        itr-&gt;second-&gt;HandlePlayerResurrects(player, zoneid);</div>
+<div class="line"><span class="lineno">  263</span>    }</div>
+<div class="line"><span class="lineno">  264</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00093">m_OutdoorPvPMap</a>.</p>
 
@@ -728,89 +728,89 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   43</span>{</div>
-<div class="line"><span class="lineno">   44</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
-<div class="line"><span class="lineno">   45</span> </div>
-<div class="line"><span class="lineno">   46</span>    <span class="comment">//                                                 0       1</span></div>
-<div class="line"><span class="lineno">   47</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#afa9a6509f9913c9c7dd3081523badd7c">WorldDatabase</a>.Query(<span class="stringliteral">&quot;SELECT TypeId, ScriptName FROM outdoorpvp_template&quot;</span>);</div>
-<div class="line"><span class="lineno">   48</span> </div>
-<div class="line"><span class="lineno">   49</span>    <span class="keywordflow">if</span> (!result)</div>
-<div class="line"><span class="lineno">   50</span>    {</div>
-<div class="line"><span class="lineno">   51</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 outdoor PvP definitions. DB table `outdoorpvp_template` is empty.&quot;</span>);</div>
-<div class="line"><span class="lineno">   52</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   54</span>    }</div>
-<div class="line"><span class="lineno">   55</span> </div>
-<div class="line"><span class="lineno">   56</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
-<div class="line"><span class="lineno">   57</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> typeId = 0;</div>
-<div class="line"><span class="lineno">   58</span> </div>
-<div class="line"><span class="lineno">   59</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; fields : *result)</div>
-<div class="line"><span class="lineno">   60</span>    {</div>
-<div class="line"><span class="lineno">   61</span>        typeId = fields[0].Get&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;();</div>
-<div class="line"><span class="lineno">   62</span> </div>
-<div class="line"><span class="lineno">   63</span>        <span class="keywordflow">if</span> (<a class="code hl_define" href="../../de/d43/DisableMgr_8h.html#a1a184d22bd27210ea5af79573927826a">sDisableMgr</a>-&gt;IsDisabledFor(<a class="code hl_enumvalue" href="../../de/d43/DisableMgr_8h.html#affa2a0d7ee61f6e1bc7c6cb7d2c1b64caf73f51beb622b9096abd95821ac52296">DISABLE_TYPE_OUTDOORPVP</a>, typeId, <span class="keyword">nullptr</span>))</div>
-<div class="line"><span class="lineno">   64</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   65</span> </div>
-<div class="line"><span class="lineno">   66</span>        <span class="keywordflow">if</span> (typeId &gt;= <a class="code hl_define" href="../../dd/d19/OutdoorPvP_8h.html#a61d2d26058751cc92ed3744e7216a061">MAX_OUTDOORPVP_TYPES</a>)</div>
-<div class="line"><span class="lineno">   67</span>        {</div>
-<div class="line"><span class="lineno">   68</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Invalid OutdoorPvPTypes value {} in outdoorpvp_template; skipped.&quot;</span>, typeId);</div>
-<div class="line"><span class="lineno">   69</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   70</span>        }</div>
-<div class="line"><span class="lineno">   71</span> </div>
-<div class="line"><span class="lineno">   72</span>        <span class="keyword">auto</span> data = std::make_unique&lt;OutdoorPvPData&gt;();</div>
-<div class="line"><span class="lineno">   73</span>        <span class="keyword">auto</span> realTypeId = <a class="code hl_enumeration" href="../../dd/d19/OutdoorPvP_8h.html#a56e7764289940901c2a230103f78adee">OutdoorPvPTypes</a>(typeId);</div>
-<div class="line"><span class="lineno">   74</span>        data-&gt;TypeId = realTypeId;</div>
-<div class="line"><span class="lineno">   75</span>        data-&gt;ScriptId = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetScriptId(fields[1].Get&lt;std::string&gt;());</div>
-<div class="line"><span class="lineno">   76</span>        <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>[realTypeId] = std::move(data);</div>
-<div class="line"><span class="lineno">   77</span> </div>
-<div class="line"><span class="lineno">   78</span>        ++count;</div>
-<div class="line"><span class="lineno">   79</span>    }</div>
-<div class="line"><span class="lineno">   80</span> </div>
-<div class="line"><span class="lineno">   81</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 1; i &lt; <a class="code hl_define" href="../../dd/d19/OutdoorPvP_8h.html#a61d2d26058751cc92ed3744e7216a061">MAX_OUTDOORPVP_TYPES</a>; ++i)</div>
-<div class="line"><span class="lineno">   82</span>    {</div>
-<div class="line"><span class="lineno">   83</span>        <span class="keyword">auto</span> iter = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>.find(<a class="code hl_enumeration" href="../../dd/d19/OutdoorPvP_8h.html#a56e7764289940901c2a230103f78adee">OutdoorPvPTypes</a>(i));</div>
-<div class="line"><span class="lineno">   84</span>        <span class="keywordflow">if</span> (iter == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>.end())</div>
-<div class="line"><span class="lineno">   85</span>        {</div>
-<div class="line"><span class="lineno">   86</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Could not initialize OutdoorPvP object for type ID {}; no entry in database.&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(i));</div>
-<div class="line"><span class="lineno">   87</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   88</span>        }</div>
-<div class="line"><span class="lineno">   89</span> </div>
-<div class="line"><span class="lineno">   90</span>        <span class="keyword">auto</span> pvp = std::unique_ptr&lt;OutdoorPvP&gt;(<a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;CreateOutdoorPvP(iter-&gt;second.get()));</div>
-<div class="line"><span class="lineno">   91</span>        <span class="keywordflow">if</span> (!pvp)</div>
-<div class="line"><span class="lineno">   92</span>        {</div>
-<div class="line"><span class="lineno">   93</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Could not initialize OutdoorPvP object for type ID {}; got nullptr pointer from script.&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(i));</div>
-<div class="line"><span class="lineno">   94</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">   95</span>        }</div>
-<div class="line"><span class="lineno">   96</span> </div>
-<div class="line"><span class="lineno">   97</span>        <span class="keywordflow">if</span> (!pvp-&gt;SetupOutdoorPvP())</div>
-<div class="line"><span class="lineno">   98</span>        {</div>
-<div class="line"><span class="lineno">   99</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Could not initialize OutdoorPvP object for type ID {}; SetupOutdoorPvP failed.&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(i));</div>
-<div class="line"><span class="lineno">  100</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  101</span>        }</div>
-<div class="line"><span class="lineno">  102</span> </div>
-<div class="line"><span class="lineno">  103</span>        <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>.emplace_back(std::move(pvp));</div>
-<div class="line"><span class="lineno">  104</span>    }</div>
-<div class="line"><span class="lineno">  105</span> </div>
-<div class="line"><span class="lineno">  106</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} outdoor PvP definitions in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
-<div class="line"><span class="lineno">  107</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
-<div class="line"><span class="lineno">  108</span>}</div>
-<div class="ttc" id="aDatabaseEnvFwd_8h_html_ab0c9feeec448a181290fcb39565b8253"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; ResultSet &gt; QueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:27</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   44</span>{</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> oldMSTime = <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a>();</div>
+<div class="line"><span class="lineno">   46</span> </div>
+<div class="line"><span class="lineno">   47</span>    <span class="comment">//                                                 0       1</span></div>
+<div class="line"><span class="lineno">   48</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a> result = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#afa9a6509f9913c9c7dd3081523badd7c">WorldDatabase</a>.Query(<span class="stringliteral">&quot;SELECT TypeId, ScriptName FROM outdoorpvp_template&quot;</span>);</div>
+<div class="line"><span class="lineno">   49</span> </div>
+<div class="line"><span class="lineno">   50</span>    <span class="keywordflow">if</span> (!result)</div>
+<div class="line"><span class="lineno">   51</span>    {</div>
+<div class="line"><span class="lineno">   52</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded 0 outdoor PvP definitions. DB table `outdoorpvp_template` is empty.&quot;</span>);</div>
+<div class="line"><span class="lineno">   53</span>        <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">   54</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   55</span>    }</div>
+<div class="line"><span class="lineno">   56</span> </div>
+<div class="line"><span class="lineno">   57</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> count = 0;</div>
+<div class="line"><span class="lineno">   58</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> typeId = 0;</div>
+<div class="line"><span class="lineno">   59</span> </div>
+<div class="line"><span class="lineno">   60</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; fields : *result)</div>
+<div class="line"><span class="lineno">   61</span>    {</div>
+<div class="line"><span class="lineno">   62</span>        typeId = fields[0].Get&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>&gt;();</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>        <span class="keywordflow">if</span> (<a class="code hl_define" href="../../de/d43/DisableMgr_8h.html#a1a184d22bd27210ea5af79573927826a">sDisableMgr</a>-&gt;IsDisabledFor(<a class="code hl_enumvalue" href="../../de/d43/DisableMgr_8h.html#affa2a0d7ee61f6e1bc7c6cb7d2c1b64caf73f51beb622b9096abd95821ac52296">DISABLE_TYPE_OUTDOORPVP</a>, typeId, <span class="keyword">nullptr</span>))</div>
+<div class="line"><span class="lineno">   65</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   66</span> </div>
+<div class="line"><span class="lineno">   67</span>        <span class="keywordflow">if</span> (typeId &gt;= <a class="code hl_define" href="../../dd/d19/OutdoorPvP_8h.html#a61d2d26058751cc92ed3744e7216a061">MAX_OUTDOORPVP_TYPES</a>)</div>
+<div class="line"><span class="lineno">   68</span>        {</div>
+<div class="line"><span class="lineno">   69</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Invalid OutdoorPvPTypes value {} in outdoorpvp_template; skipped.&quot;</span>, typeId);</div>
+<div class="line"><span class="lineno">   70</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   71</span>        }</div>
+<div class="line"><span class="lineno">   72</span> </div>
+<div class="line"><span class="lineno">   73</span>        <span class="keyword">auto</span> data = std::make_unique&lt;OutdoorPvPData&gt;();</div>
+<div class="line"><span class="lineno">   74</span>        <span class="keyword">auto</span> realTypeId = <a class="code hl_enumeration" href="../../dd/d19/OutdoorPvP_8h.html#a56e7764289940901c2a230103f78adee">OutdoorPvPTypes</a>(typeId);</div>
+<div class="line"><span class="lineno">   75</span>        data-&gt;TypeId = realTypeId;</div>
+<div class="line"><span class="lineno">   76</span>        data-&gt;ScriptId = <a class="code hl_define" href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a>-&gt;GetScriptId(fields[1].Get&lt;std::string&gt;());</div>
+<div class="line"><span class="lineno">   77</span>        <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>[realTypeId] = std::move(data);</div>
+<div class="line"><span class="lineno">   78</span> </div>
+<div class="line"><span class="lineno">   79</span>        ++count;</div>
+<div class="line"><span class="lineno">   80</span>    }</div>
+<div class="line"><span class="lineno">   81</span> </div>
+<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> i = 1; i &lt; <a class="code hl_define" href="../../dd/d19/OutdoorPvP_8h.html#a61d2d26058751cc92ed3744e7216a061">MAX_OUTDOORPVP_TYPES</a>; ++i)</div>
+<div class="line"><span class="lineno">   83</span>    {</div>
+<div class="line"><span class="lineno">   84</span>        <span class="keyword">auto</span> iter = <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>.find(<a class="code hl_enumeration" href="../../dd/d19/OutdoorPvP_8h.html#a56e7764289940901c2a230103f78adee">OutdoorPvPTypes</a>(i));</div>
+<div class="line"><span class="lineno">   85</span>        <span class="keywordflow">if</span> (iter == <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#aae1d441ea9e1715154b8f630b4cd4b2c">m_OutdoorPvPDatas</a>.end())</div>
+<div class="line"><span class="lineno">   86</span>        {</div>
+<div class="line"><span class="lineno">   87</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;sql.sql&quot;</span>, <span class="stringliteral">&quot;Could not initialize OutdoorPvP object for type ID {}; no entry in database.&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(i));</div>
+<div class="line"><span class="lineno">   88</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   89</span>        }</div>
+<div class="line"><span class="lineno">   90</span> </div>
+<div class="line"><span class="lineno">   91</span>        <span class="keyword">auto</span> pvp = std::unique_ptr&lt;OutdoorPvP&gt;(<a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;CreateOutdoorPvP(iter-&gt;second.get()));</div>
+<div class="line"><span class="lineno">   92</span>        <span class="keywordflow">if</span> (!pvp)</div>
+<div class="line"><span class="lineno">   93</span>        {</div>
+<div class="line"><span class="lineno">   94</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Could not initialize OutdoorPvP object for type ID {}; got nullptr pointer from script.&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(i));</div>
+<div class="line"><span class="lineno">   95</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">   96</span>        }</div>
+<div class="line"><span class="lineno">   97</span> </div>
+<div class="line"><span class="lineno">   98</span>        <span class="keywordflow">if</span> (!pvp-&gt;SetupOutdoorPvP())</div>
+<div class="line"><span class="lineno">   99</span>        {</div>
+<div class="line"><span class="lineno">  100</span>            <a class="code hl_define" href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a>(<span class="stringliteral">&quot;outdoorpvp&quot;</span>, <span class="stringliteral">&quot;Could not initialize OutdoorPvP object for type ID {}; SetupOutdoorPvP failed.&quot;</span>, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(i));</div>
+<div class="line"><span class="lineno">  101</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  102</span>        }</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>        <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>.emplace_back(std::move(pvp));</div>
+<div class="line"><span class="lineno">  105</span>    }</div>
+<div class="line"><span class="lineno">  106</span> </div>
+<div class="line"><span class="lineno">  107</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot;&gt;&gt; Loaded {} outdoor PvP definitions in {} ms&quot;</span>, count, <a class="code hl_function" href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a>(oldMSTime));</div>
+<div class="line"><span class="lineno">  108</span>    <a class="code hl_define" href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a>(<span class="stringliteral">&quot;server.loading&quot;</span>, <span class="stringliteral">&quot; &quot;</span>);</div>
+<div class="line"><span class="lineno">  109</span>}</div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_ab0c9feeec448a181290fcb39565b8253"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ab0c9feeec448a181290fcb39565b8253">QueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; ResultSet &gt; QueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:28</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_afa9a6509f9913c9c7dd3081523badd7c"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#afa9a6509f9913c9c7dd3081523badd7c">WorldDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; WorldDatabaseConnection &gt; WorldDatabase</div><div class="ttdoc">Accessor to the world database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:20</div></div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aDisableMgr_8h_html_a1a184d22bd27210ea5af79573927826a"><div class="ttname"><a href="../../de/d43/DisableMgr_8h.html#a1a184d22bd27210ea5af79573927826a">sDisableMgr</a></div><div class="ttdeci">#define sDisableMgr</div><div class="ttdef"><b>Definition</b> DisableMgr.h:88</div></div>
 <div class="ttc" id="aDisableMgr_8h_html_affa2a0d7ee61f6e1bc7c6cb7d2c1b64caf73f51beb622b9096abd95821ac52296"><div class="ttname"><a href="../../de/d43/DisableMgr_8h.html#affa2a0d7ee61f6e1bc7c6cb7d2c1b64caf73f51beb622b9096abd95821ac52296">DISABLE_TYPE_OUTDOORPVP</a></div><div class="ttdeci">@ DISABLE_TYPE_OUTDOORPVP</div><div class="ttdef"><b>Definition</b> DisableMgr.h:33</div></div>
-<div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:179</div></div>
-<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:171</div></div>
-<div class="ttc" id="aLog_8h_html_adf09840a666e1d86bcd3439105db6edc"><div class="ttname"><a href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a></div><div class="ttdeci">#define LOG_WARN(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:175</div></div>
-<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1835</div></div>
+<div class="ttc" id="aLog_8h_html_a271e427d8e8481efd5cd5f537ec9e419"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a271e427d8e8481efd5cd5f537ec9e419">LOG_INFO</a></div><div class="ttdeci">#define LOG_INFO(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:181</div></div>
+<div class="ttc" id="aLog_8h_html_a43832e3fa8508deb4ce43e520005fcd9"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a43832e3fa8508deb4ce43e520005fcd9">LOG_ERROR</a></div><div class="ttdeci">#define LOG_ERROR(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:173</div></div>
+<div class="ttc" id="aLog_8h_html_adf09840a666e1d86bcd3439105db6edc"><div class="ttname"><a href="../../d1/d45/Log_8h.html#adf09840a666e1d86bcd3439105db6edc">LOG_WARN</a></div><div class="ttdeci">#define LOG_WARN(filterType__,...)</div><div class="ttdef"><b>Definition</b> Log.h:177</div></div>
+<div class="ttc" id="aObjectMgr_8h_html_a736e30da2b5261060ac6cdbb5de3b787"><div class="ttname"><a href="../../de/d25/ObjectMgr_8h.html#a736e30da2b5261060ac6cdbb5de3b787">sObjectMgr</a></div><div class="ttdeci">#define sObjectMgr</div><div class="ttdef"><b>Definition</b> ObjectMgr.h:1844</div></div>
 <div class="ttc" id="aOutdoorPvP_8h_html_a56e7764289940901c2a230103f78adee"><div class="ttname"><a href="../../dd/d19/OutdoorPvP_8h.html#a56e7764289940901c2a230103f78adee">OutdoorPvPTypes</a></div><div class="ttdeci">OutdoorPvPTypes</div><div class="ttdef"><b>Definition</b> OutdoorPvP.h:29</div></div>
 <div class="ttc" id="aOutdoorPvP_8h_html_a61d2d26058751cc92ed3744e7216a061"><div class="ttname"><a href="../../dd/d19/OutdoorPvP_8h.html#a61d2d26058751cc92ed3744e7216a061">MAX_OUTDOORPVP_TYPES</a></div><div class="ttdeci">#define MAX_OUTDOORPVP_TYPES</div><div class="ttdef"><b>Definition</b> OutdoorPvP.h:39</div></div>
-<div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:778</div></div>
+<div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:789</div></div>
 <div class="ttc" id="aTimer_8h_html_a23a2c8663a05f2b03a6f85501972e8c0"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#a23a2c8663a05f2b03a6f85501972e8c0">GetMSTimeDiffToNow</a></div><div class="ttdeci">uint32 GetMSTimeDiffToNow(uint32 oldMSTime)</div><div class="ttdef"><b>Definition</b> Timer.h:131</div></div>
 <div class="ttc" id="aTimer_8h_html_a4476c8e13ea790c3536f2749105f9cb9"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#a4476c8e13ea790c3536f2749105f9cb9">getMSTime</a></div><div class="ttdeci">uint32 getMSTime()</div><div class="ttdef"><b>Definition</b> Timer.h:103</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00033">DISABLE_TYPE_OUTDOORPVP</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00171">LOG_ERROR</a>, <a class="el" href="../../#l00179">LOG_INFO</a>, <a class="el" href="../../#l00175">LOG_WARN</a>, <a class="el" href="../../#l00096">m_OutdoorPvPDatas</a>, <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>, <a class="el" href="../../#l00039">MAX_OUTDOORPVP_TYPES</a>, <a class="el" href="../../#l00088">sDisableMgr</a>, <a class="el" href="../../#l01835">sObjectMgr</a>, <a class="el" href="../../#l00778">sScriptMgr</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00033">DISABLE_TYPE_OUTDOORPVP</a>, <a class="el" href="../../#l00103">getMSTime()</a>, <a class="el" href="../../#l00131">GetMSTimeDiffToNow()</a>, <a class="el" href="../../#l00173">LOG_ERROR</a>, <a class="el" href="../../#l00181">LOG_INFO</a>, <a class="el" href="../../#l00177">LOG_WARN</a>, <a class="el" href="../../#l00096">m_OutdoorPvPDatas</a>, <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>, <a class="el" href="../../#l00039">MAX_OUTDOORPVP_TYPES</a>, <a class="el" href="../../#l00088">sDisableMgr</a>, <a class="el" href="../../#l01844">sObjectMgr</a>, <a class="el" href="../../#l00789">sScriptMgr</a>, and <a class="el" href="../../#l00020">WorldDatabase</a>.</p>
 
 </div>
 </div>
@@ -836,16 +836,16 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   31</span>{</div>
-<div class="line"><span class="lineno">   32</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../db/d62/classOutdoorPvPMgr.html">OutdoorPvPMgr</a> <a class="code hl_function" href="../../db/d62/classOutdoorPvPMgr.html#a0a92945f30266985e289742c29b13ed2">instance</a>;</div>
-<div class="line"><span class="lineno">   33</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../db/d62/classOutdoorPvPMgr.html#a0a92945f30266985e289742c29b13ed2">instance</a>;</div>
-<div class="line"><span class="lineno">   34</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
+<div class="line"><span class="lineno">   33</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../db/d62/classOutdoorPvPMgr.html">OutdoorPvPMgr</a> <a class="code hl_function" href="../../db/d62/classOutdoorPvPMgr.html#a0a92945f30266985e289742c29b13ed2">instance</a>;</div>
+<div class="line"><span class="lineno">   34</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../db/d62/classOutdoorPvPMgr.html#a0a92945f30266985e289742c29b13ed2">instance</a>;</div>
+<div class="line"><span class="lineno">   35</span>}</div>
 <div class="ttc" id="aclassOutdoorPvPMgr_html"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html">OutdoorPvPMgr</a></div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.h:39</div></div>
-<div class="ttc" id="aclassOutdoorPvPMgr_html_a0a92945f30266985e289742c29b13ed2"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html#a0a92945f30266985e289742c29b13ed2">OutdoorPvPMgr::instance</a></div><div class="ttdeci">static OutdoorPvPMgr * instance()</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.cpp:30</div></div>
+<div class="ttc" id="aclassOutdoorPvPMgr_html_a0a92945f30266985e289742c29b13ed2"><div class="ttname"><a href="../../db/d62/classOutdoorPvPMgr.html#a0a92945f30266985e289742c29b13ed2">OutdoorPvPMgr::instance</a></div><div class="ttdeci">static OutdoorPvPMgr * instance()</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.cpp:31</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00030">instance()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00031">instance()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00030">instance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00031">instance()</a>.</p>
 
 </div>
 </div>
@@ -864,22 +864,22 @@ Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  159</span>{</div>
-<div class="line"><span class="lineno">  160</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> += diff;</div>
-<div class="line"><span class="lineno">  161</span> </div>
-<div class="line"><span class="lineno">  162</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> &gt; <a class="code hl_define" href="../../db/d36/OutdoorPvPMgr_8h.html#af3942e94a2b618e59d9a607df883023b">OUTDOORPVP_OBJECTIVE_UPDATE_INTERVAL</a>)</div>
-<div class="line"><span class="lineno">  163</span>    {</div>
-<div class="line"><span class="lineno">  164</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
-<div class="line"><span class="lineno">  165</span>        {</div>
-<div class="line"><span class="lineno">  166</span>            itr-&gt;Update(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a>);</div>
-<div class="line"><span class="lineno">  167</span>        }</div>
-<div class="line"><span class="lineno">  168</span> </div>
-<div class="line"><span class="lineno">  169</span>        <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> = 0;</div>
-<div class="line"><span class="lineno">  170</span>    }</div>
-<div class="line"><span class="lineno">  171</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  160</span>{</div>
+<div class="line"><span class="lineno">  161</span>    <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> += diff;</div>
+<div class="line"><span class="lineno">  162</span> </div>
+<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> &gt; <a class="code hl_define" href="../../db/d36/OutdoorPvPMgr_8h.html#af3942e94a2b618e59d9a607df883023b">OUTDOORPVP_OBJECTIVE_UPDATE_INTERVAL</a>)</div>
+<div class="line"><span class="lineno">  164</span>    {</div>
+<div class="line"><span class="lineno">  165</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; itr : <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#a4dc1a3a28d95a63b2ac6e5c9310730d6">m_OutdoorPvPSet</a>)</div>
+<div class="line"><span class="lineno">  166</span>        {</div>
+<div class="line"><span class="lineno">  167</span>            itr-&gt;Update(<a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a>);</div>
+<div class="line"><span class="lineno">  168</span>        }</div>
+<div class="line"><span class="lineno">  169</span> </div>
+<div class="line"><span class="lineno">  170</span>        <a class="code hl_variable" href="../../db/d62/classOutdoorPvPMgr.html#ad07d15d5bbdf9d2e67a576d61e942b40">m_UpdateTimer</a> = 0;</div>
+<div class="line"><span class="lineno">  171</span>    }</div>
+<div class="line"><span class="lineno">  172</span>}</div>
 <div class="ttc" id="aOutdoorPvPMgr_8h_html_af3942e94a2b618e59d9a607df883023b"><div class="ttname"><a href="../../db/d36/OutdoorPvPMgr_8h.html#af3942e94a2b618e59d9a607df883023b">OUTDOORPVP_OBJECTIVE_UPDATE_INTERVAL</a></div><div class="ttdeci">#define OUTDOORPVP_OBJECTIVE_UPDATE_INTERVAL</div><div class="ttdef"><b>Definition</b> OutdoorPvPMgr.h:21</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>, <a class="el" href="../../#l00099">m_UpdateTimer</a>, <a class="el" href="../../#l00021">OUTDOORPVP_OBJECTIVE_UPDATE_INTERVAL</a>, and <a class="el" href="../../#l00311">OutdoorPvP::Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00089">m_OutdoorPvPSet</a>, <a class="el" href="../../#l00099">m_UpdateTimer</a>, <a class="el" href="../../#l00021">OUTDOORPVP_OBJECTIVE_UPDATE_INTERVAL</a>, and <a class="el" href="../../#l00313">OutdoorPvP::Update()</a>.</p>
 
 </div>
 </div>
@@ -896,7 +896,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00213">HandleGossipOption()</a>, <a class="el" href="../../#l00198">HandleOpenGo()</a>, <a class="el" href="../../#l00115">HandlePlayerEnterZone()</a>, and <a class="el" href="../../#l00130">HandlePlayerLeaveZone()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00214">HandleGossipOption()</a>, <a class="el" href="../../#l00199">HandleOpenGo()</a>, <a class="el" href="../../#l00116">HandlePlayerEnterZone()</a>, and <a class="el" href="../../#l00131">HandlePlayerLeaveZone()</a>.</p>
 
 </div>
 </div>
@@ -920,7 +920,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00036">Die()</a>, and <a class="el" href="../../#l00042">InitOutdoorPvP()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00037">Die()</a>, and <a class="el" href="../../#l00043">InitOutdoorPvP()</a>.</p>
 
 </div>
 </div>
@@ -944,7 +944,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00110">AddZone()</a>, <a class="el" href="../../#l00146">GetOutdoorPvPToZoneId()</a>, <a class="el" href="../../#l00187">GetZoneScript()</a>, <a class="el" href="../../#l00115">HandlePlayerEnterZone()</a>, <a class="el" href="../../#l00130">HandlePlayerLeaveZone()</a>, and <a class="el" href="../../#l00251">HandlePlayerResurrects()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00111">AddZone()</a>, <a class="el" href="../../#l00147">GetOutdoorPvPToZoneId()</a>, <a class="el" href="../../#l00188">GetZoneScript()</a>, <a class="el" href="../../#l00116">HandlePlayerEnterZone()</a>, <a class="el" href="../../#l00131">HandlePlayerLeaveZone()</a>, and <a class="el" href="../../#l00252">HandlePlayerResurrects()</a>.</p>
 
 </div>
 </div>
@@ -968,7 +968,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00226">CanTalkTo()</a>, <a class="el" href="../../#l00036">Die()</a>, <a class="el" href="../../#l00173">HandleCustomSpell()</a>, <a class="el" href="../../#l00239">HandleDropFlag()</a>, <a class="el" href="../../#l00213">HandleGossipOption()</a>, <a class="el" href="../../#l00198">HandleOpenGo()</a>, <a class="el" href="../../#l00042">InitOutdoorPvP()</a>, and <a class="el" href="../../#l00158">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00227">CanTalkTo()</a>, <a class="el" href="../../#l00037">Die()</a>, <a class="el" href="../../#l00174">HandleCustomSpell()</a>, <a class="el" href="../../#l00240">HandleDropFlag()</a>, <a class="el" href="../../#l00214">HandleGossipOption()</a>, <a class="el" href="../../#l00199">HandleOpenGo()</a>, <a class="el" href="../../#l00043">InitOutdoorPvP()</a>, and <a class="el" href="../../#l00159">Update()</a>.</p>
 
 </div>
 </div>
@@ -992,7 +992,7 @@ Private Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00024">OutdoorPvPMgr()</a>, and <a class="el" href="../../#l00158">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00025">OutdoorPvPMgr()</a>, and <a class="el" href="../../#l00159">Update()</a>.</p>
 
 </div>
 </div>
@@ -1006,7 +1006,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d62/classOutdoorPvPMgr.html">OutdoorPvPMgr</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:21 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:40 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

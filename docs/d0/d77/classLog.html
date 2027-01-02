@@ -137,6 +137,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a66e501b6951649526caf61b6bcfe4cac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad411393eef0563894d47f014727e32ec" id="r_ad411393eef0563894d47f014727e32ec"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d77/classLog.html#ad411393eef0563894d47f014727e32ec">LoadAdditionalFromConfig</a> ()</td></tr>
 <tr class="separator:ad411393eef0563894d47f014727e32ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f9d07b0a8a7339984b62e64f10047a7" id="r_a5f9d07b0a8a7339984b62e64f10047a7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d77/classLog.html#a5f9d07b0a8a7339984b62e64f10047a7">CreateAppenderFromConfigLine</a> (std::string const &amp;name, std::string const &amp;options)</td></tr>
+<tr class="separator:a5f9d07b0a8a7339984b62e64f10047a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89c19c5e6e1c7ca1f7f7a6c639567189" id="r_a89c19c5e6e1c7ca1f7f7a6c639567189"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d77/classLog.html#a89c19c5e6e1c7ca1f7f7a6c639567189">CreateLoggerFromConfigLine</a> (std::string const &amp;name, std::string const &amp;options)</td></tr>
+<tr class="separator:a89c19c5e6e1c7ca1f7f7a6c639567189"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad836545209976c5bf2e028f7036c68a6" id="r_ad836545209976c5bf2e028f7036c68a6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Close</a> ()</td></tr>
 <tr class="separator:ad836545209976c5bf2e028f7036c68a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ace8a93d5036f22268eea22c6de36d7d0" id="r_ace8a93d5036f22268eea22c6de36d7d0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d77/classLog.html#ace8a93d5036f22268eea22c6de36d7d0">ShouldLog</a> (std::string_view type, <a class="el" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> level) const</td></tr>
@@ -297,12 +301,12 @@ Static Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   42</span>}</div>
 <div class="ttc" id="aLogCommon_8h_html_ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a></div><div class="ttdeci">@ LOG_LEVEL_DISABLED</div><div class="ttdef"><b>Definition</b> LogCommon.h:26</div></div>
 <div class="ttc" id="aclassLog_html_a245ff4745d7d0c670706a7d251d4cf36"><div class="ttname"><a href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">Log::_highestLogLevel</a></div><div class="ttdeci">static std::atomic&lt; LogLevel &gt; _highestLogLevel</div><div class="ttdef"><b>Definition</b> Log.h:34</div></div>
-<div class="ttc" id="aclassLog_html_a7ae682c6d1aa26dd2cbda948d41871f6"><div class="ttname"><a href="../../d0/d77/classLog.html#a7ae682c6d1aa26dd2cbda948d41871f6">Log::m_logsTimestamp</a></div><div class="ttdeci">std::string m_logsTimestamp</div><div class="ttdef"><b>Definition</b> Log.h:146</div></div>
-<div class="ttc" id="aclassLog_html_a90022da6d95dcba62a2b1a57c351939b"><div class="ttname"><a href="../../d0/d77/classLog.html#a90022da6d95dcba62a2b1a57c351939b">Log::AppenderId</a></div><div class="ttdeci">uint8 AppenderId</div><div class="ttdef"><b>Definition</b> Log.h:142</div></div>
-<div class="ttc" id="aclassLog_html_a9b11fb99bed178e9c8516ae7e7e925a6"><div class="ttname"><a href="../../d0/d77/classLog.html#a9b11fb99bed178e9c8516ae7e7e925a6">Log::GetTimestampStr</a></div><div class="ttdeci">static std::string GetTimestampStr()</div><div class="ttdef"><b>Definition</b> Log.cpp:276</div></div>
-<div class="ttc" id="aclassLog_html_adec17b0dcf06807dd40a91f0eca4b8a4"><div class="ttname"><a href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">Log::_ioContext</a></div><div class="ttdeci">Acore::Asio::IoContext * _ioContext</div><div class="ttdef"><b>Definition</b> Log.h:148</div></div>
+<div class="ttc" id="aclassLog_html_a7ae682c6d1aa26dd2cbda948d41871f6"><div class="ttname"><a href="../../d0/d77/classLog.html#a7ae682c6d1aa26dd2cbda948d41871f6">Log::m_logsTimestamp</a></div><div class="ttdeci">std::string m_logsTimestamp</div><div class="ttdef"><b>Definition</b> Log.h:148</div></div>
+<div class="ttc" id="aclassLog_html_a90022da6d95dcba62a2b1a57c351939b"><div class="ttname"><a href="../../d0/d77/classLog.html#a90022da6d95dcba62a2b1a57c351939b">Log::AppenderId</a></div><div class="ttdeci">uint8 AppenderId</div><div class="ttdef"><b>Definition</b> Log.h:144</div></div>
+<div class="ttc" id="aclassLog_html_a9b11fb99bed178e9c8516ae7e7e925a6"><div class="ttname"><a href="../../d0/d77/classLog.html#a9b11fb99bed178e9c8516ae7e7e925a6">Log::GetTimestampStr</a></div><div class="ttdeci">static std::string GetTimestampStr()</div><div class="ttdef"><b>Definition</b> Log.cpp:286</div></div>
+<div class="ttc" id="aclassLog_html_adec17b0dcf06807dd40a91f0eca4b8a4"><div class="ttname"><a href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">Log::_ioContext</a></div><div class="ttdeci">Acore::Asio::IoContext * _ioContext</div><div class="ttdef"><b>Definition</b> Log.h:150</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00276">GetTimestampStr()</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, and <a class="el" href="../../#l00146">m_logsTimestamp</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00286">GetTimestampStr()</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, and <a class="el" href="../../#l00148">m_logsTimestamp</a>.</p>
 
 </div>
 </div>
@@ -331,9 +335,9 @@ Static Private Attributes</h2></td></tr>
 <div class="fragment"><div class="line"><span class="lineno">   45</span>{</div>
 <div class="line"><span class="lineno">   46</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Close</a>();</div>
 <div class="line"><span class="lineno">   47</span>}</div>
-<div class="ttc" id="aclassLog_html_ad836545209976c5bf2e028f7036c68a6"><div class="ttname"><a href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Log::Close</a></div><div class="ttdeci">void Close()</div><div class="ttdef"><b>Definition</b> Log.cpp:333</div></div>
+<div class="ttc" id="aclassLog_html_ad836545209976c5bf2e028f7036c68a6"><div class="ttname"><a href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Log::Close</a></div><div class="ttdeci">void Close()</div><div class="ttdef"><b>Definition</b> Log.cpp:343</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00333">Close()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00343">Close()</a>.</p>
 
 </div>
 </div>
@@ -423,13 +427,13 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  241</span>{</div>
-<div class="line"><span class="lineno">  242</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a9a5fc1e92a616d33130ef832cbbd3918">write</a>(std::make_unique&lt;LogMessage&gt;(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4">LOG_LEVEL_INFO</a>, <span class="stringliteral">&quot;commands.gm&quot;</span>, message, param1));</div>
-<div class="line"><span class="lineno">  243</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  251</span>{</div>
+<div class="line"><span class="lineno">  252</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a9a5fc1e92a616d33130ef832cbbd3918">write</a>(std::make_unique&lt;LogMessage&gt;(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4">LOG_LEVEL_INFO</a>, <span class="stringliteral">&quot;commands.gm&quot;</span>, message, param1));</div>
+<div class="line"><span class="lineno">  253</span>}</div>
 <div class="ttc" id="aLogCommon_8h_html_ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4">LOG_LEVEL_INFO</a></div><div class="ttdeci">@ LOG_LEVEL_INFO</div><div class="ttdef"><b>Definition</b> LogCommon.h:30</div></div>
-<div class="ttc" id="aclassLog_html_a9a5fc1e92a616d33130ef832cbbd3918"><div class="ttname"><a href="../../d0/d77/classLog.html#a9a5fc1e92a616d33130ef832cbbd3918">Log::write</a></div><div class="ttdeci">void write(std::unique_ptr&lt; LogMessage &gt; &amp;&amp;msg) const</div><div class="ttdef"><b>Definition</b> Log.cpp:245</div></div>
+<div class="ttc" id="aclassLog_html_a9a5fc1e92a616d33130ef832cbbd3918"><div class="ttname"><a href="../../d0/d77/classLog.html#a9a5fc1e92a616d33130ef832cbbd3918">Log::write</a></div><div class="ttdeci">void write(std::unique_ptr&lt; LogMessage &gt; &amp;&amp;msg) const</div><div class="ttdef"><b>Definition</b> Log.cpp:255</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00030">LOG_LEVEL_INFO</a>, and <a class="el" href="../../#l00245">write()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00030">LOG_LEVEL_INFO</a>, and <a class="el" href="../../#l00255">write()</a>.</p>
 
 </div>
 </div>
@@ -472,11 +476,11 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  236</span>{</div>
-<div class="line"><span class="lineno">  237</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a9a5fc1e92a616d33130ef832cbbd3918">write</a>(std::make_unique&lt;LogMessage&gt;(level, filter, message));</div>
-<div class="line"><span class="lineno">  238</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  246</span>{</div>
+<div class="line"><span class="lineno">  247</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a9a5fc1e92a616d33130ef832cbbd3918">write</a>(std::make_unique&lt;LogMessage&gt;(level, filter, message));</div>
+<div class="line"><span class="lineno">  248</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00245">write()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00255">write()</a>.</p>
 
 </div>
 </div>
@@ -494,17 +498,17 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  334</span>{</div>
-<div class="line"><span class="lineno">  335</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.store(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a>, std::memory_order_release);</div>
-<div class="line"><span class="lineno">  336</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.clear();</div>
-<div class="line"><span class="lineno">  337</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>.clear();</div>
-<div class="line"><span class="lineno">  338</span>}</div>
-<div class="ttc" id="aclassLog_html_a589c40e90cd9ed521b525fd42010d33d"><div class="ttname"><a href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">Log::appenders</a></div><div class="ttdeci">std::unordered_map&lt; uint8, std::unique_ptr&lt; Appender &gt; &gt; appenders</div><div class="ttdef"><b>Definition</b> Log.h:140</div></div>
-<div class="ttc" id="aclassLog_html_afa1605eddcb574cfc9fa694e747c4ac2"><div class="ttname"><a href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">Log::loggers</a></div><div class="ttdeci">std::unordered_map&lt; std::string, std::unique_ptr&lt; Logger &gt;, StringViewHash, std::equal_to&lt;&gt; &gt; loggers</div><div class="ttdef"><b>Definition</b> Log.h:141</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  344</span>{</div>
+<div class="line"><span class="lineno">  345</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.store(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a>, std::memory_order_release);</div>
+<div class="line"><span class="lineno">  346</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.clear();</div>
+<div class="line"><span class="lineno">  347</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>.clear();</div>
+<div class="line"><span class="lineno">  348</span>}</div>
+<div class="ttc" id="aclassLog_html_a589c40e90cd9ed521b525fd42010d33d"><div class="ttname"><a href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">Log::appenders</a></div><div class="ttdeci">std::unordered_map&lt; uint8, std::unique_ptr&lt; Appender &gt; &gt; appenders</div><div class="ttdef"><b>Definition</b> Log.h:142</div></div>
+<div class="ttc" id="aclassLog_html_afa1605eddcb574cfc9fa694e747c4ac2"><div class="ttname"><a href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">Log::loggers</a></div><div class="ttdeci">std::unordered_map&lt; std::string, std::unique_ptr&lt; Logger &gt;, StringViewHash, std::equal_to&lt;&gt; &gt; loggers</div><div class="ttdef"><b>Definition</b> Log.h:143</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00140">appenders</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, and <a class="el" href="../../#l00141">loggers</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00142">appenders</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, and <a class="el" href="../../#l00143">loggers</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00388">LoadFromConfig()</a>, <a class="el" href="../../#l00196">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00044">~Log()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00398">LoadFromConfig()</a>, <a class="el" href="../../#l00206">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00044">~Log()</a>.</p>
 
 </div>
 </div>
@@ -533,66 +537,103 @@ Static Private Attributes</h2></td></tr>
 </div><div class="memdoc">
 <div class="fragment"><div class="line"><span class="lineno">   66</span>{</div>
 <div class="line"><span class="lineno">   67</span>    <span class="keywordflow">if</span> (appenderName.empty())</div>
-<div class="line"><span class="lineno">   68</span>    {</div>
-<div class="line"><span class="lineno">   69</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   70</span>    }</div>
-<div class="line"><span class="lineno">   71</span> </div>
-<div class="line"><span class="lineno">   72</span>    <span class="comment">// Format = type, level, flags, optional1, optional2</span></div>
-<div class="line"><span class="lineno">   73</span>    <span class="comment">// if type = File. optional1 = file and option2 = mode</span></div>
-<div class="line"><span class="lineno">   74</span>    <span class="comment">// if type = Console. optional1 = Color</span></div>
-<div class="line"><span class="lineno">   75</span>    std::string options = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(appenderName, <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">   76</span> </div>
-<div class="line"><span class="lineno">   77</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(options, <span class="charliteral">&#39;,&#39;</span>, <span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">   78</span> </div>
-<div class="line"><span class="lineno">   79</span>    std::size_t <span class="keyword">const</span> size = tokens.size();</div>
-<div class="line"><span class="lineno">   80</span>    std::string name = appenderName.substr(9);</div>
+<div class="line"><span class="lineno">   68</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   69</span> </div>
+<div class="line"><span class="lineno">   70</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a5f9d07b0a8a7339984b62e64f10047a7">CreateAppenderFromConfigLine</a>(appenderName, <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(appenderName, <span class="stringliteral">&quot;&quot;</span>));</div>
+<div class="line"><span class="lineno">   71</span>}</div>
+<div class="ttc" id="aclassLog_html_a5f9d07b0a8a7339984b62e64f10047a7"><div class="ttname"><a href="../../d0/d77/classLog.html#a5f9d07b0a8a7339984b62e64f10047a7">Log::CreateAppenderFromConfigLine</a></div><div class="ttdeci">void CreateAppenderFromConfigLine(std::string const &amp;name, std::string const &amp;options)</div><div class="ttdef"><b>Definition</b> Log.cpp:73</div></div>
+<div class="ttc" id="acommon_2Configuration_2Config_8h_html_a7236988e98bdd405bf435a029b70a26f"><div class="ttname"><a href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a></div><div class="ttdeci">#define sConfigMgr</div><div class="ttdef"><b>Definition</b> Config.h:93</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00073">CreateAppenderFromConfigLine()</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00366">LoadAdditionalFromConfig()</a>, and <a class="el" href="../../#l00197">ReadAppendersFromConfig()</a>.</p>
+
+</div>
+</div>
+<a id="a5f9d07b0a8a7339984b62e64f10047a7" name="a5f9d07b0a8a7339984b62e64f10047a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f9d07b0a8a7339984b62e64f10047a7">&#9670;&#160;</a></span>CreateAppenderFromConfigLine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Log::CreateAppenderFromConfigLine </td>
+          <td>(</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">   74</span>{</div>
+<div class="line"><span class="lineno">   75</span>    <span class="keywordflow">if</span> (appenderName.size() &lt;= 9 || !appenderName.starts_with(<span class="stringliteral">&quot;Appender.&quot;</span>))</div>
+<div class="line"><span class="lineno">   76</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   77</span> </div>
+<div class="line"><span class="lineno">   78</span>    <span class="comment">// Format = type, level, flags, optional1, optional2</span></div>
+<div class="line"><span class="lineno">   79</span>    <span class="comment">// if type = File. optional1 = file and option2 = mode</span></div>
+<div class="line"><span class="lineno">   80</span>    <span class="comment">// if type = Console. optional1 = Color</span></div>
 <div class="line"><span class="lineno">   81</span> </div>
-<div class="line"><span class="lineno">   82</span>    <span class="keywordflow">if</span> (size &lt; 2)</div>
-<div class="line"><span class="lineno">   83</span>    {</div>
-<div class="line"><span class="lineno">   84</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Wrong configuration for appender {}. Config line: {}\n&quot;</span>, name, options);</div>
-<div class="line"><span class="lineno">   85</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   86</span>    }</div>
-<div class="line"><span class="lineno">   87</span> </div>
-<div class="line"><span class="lineno">   88</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803">AppenderFlags</a> flags = <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803a184efa87bd2e31eb7cbcb9d9d9da282b">APPENDER_FLAGS_NONE</a>;</div>
-<div class="line"><span class="lineno">   89</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#aacbd2dccb14fcb75d2651dce582364df">AppenderType</a> type = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#aacbd2dccb14fcb75d2651dce582364df">AppenderType</a>(Acore::StringTo&lt;uint8&gt;(tokens[0]).value_or(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#aacbd2dccb14fcb75d2651dce582364dfa7cb05f13eacfc1d54ef111d7b8375301">APPENDER_INVALID</a>));</div>
-<div class="line"><span class="lineno">   90</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> level = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a>(Acore::StringTo&lt;uint8&gt;(tokens[1]).value_or(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a385a9fffad0d67363b55e833e0395c96">LOG_LEVEL_INVALID</a>));</div>
-<div class="line"><span class="lineno">   91</span> </div>
-<div class="line"><span class="lineno">   92</span>    <span class="keyword">auto</span> factoryFunction = <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.find(type);</div>
-<div class="line"><span class="lineno">   93</span>    <span class="keywordflow">if</span> (factoryFunction == <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.end())</div>
-<div class="line"><span class="lineno">   94</span>    {</div>
-<div class="line"><span class="lineno">   95</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Unknown type &#39;{}&#39; for appender {}\n&quot;</span>, tokens[0], name);</div>
-<div class="line"><span class="lineno">   96</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">   97</span>    }</div>
-<div class="line"><span class="lineno">   98</span> </div>
-<div class="line"><span class="lineno">   99</span>    <span class="keywordflow">if</span> (level &gt; <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a02115b12f9d2c08405f3ea32fb8dea7d">NUM_ENABLED_LOG_LEVELS</a>)</div>
-<div class="line"><span class="lineno">  100</span>    {</div>
-<div class="line"><span class="lineno">  101</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Wrong Log Level &#39;{}&#39; for appender {}\n&quot;</span>, tokens[1], name);</div>
-<div class="line"><span class="lineno">  102</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  103</span>    }</div>
-<div class="line"><span class="lineno">  104</span> </div>
-<div class="line"><span class="lineno">  105</span>    <span class="keywordflow">if</span> (size &gt; 2)</div>
-<div class="line"><span class="lineno">  106</span>    {</div>
-<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint8&gt;</a> flagsVal = Acore::StringTo&lt;uint8&gt;(tokens[2]))</div>
-<div class="line"><span class="lineno">  108</span>        {</div>
-<div class="line"><span class="lineno">  109</span>            flags = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803">AppenderFlags</a>(*flagsVal);</div>
-<div class="line"><span class="lineno">  110</span>        }</div>
-<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  112</span>        {</div>
-<div class="line"><span class="lineno">  113</span>            fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Unknown flags &#39;{}&#39; for appender {}\n&quot;</span>, tokens[2], name);</div>
-<div class="line"><span class="lineno">  114</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   82</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(options, <span class="charliteral">&#39;,&#39;</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">   83</span> </div>
+<div class="line"><span class="lineno">   84</span>    std::size_t <span class="keyword">const</span> size = tokens.size();</div>
+<div class="line"><span class="lineno">   85</span>    std::string name = appenderName.substr(9);</div>
+<div class="line"><span class="lineno">   86</span> </div>
+<div class="line"><span class="lineno">   87</span>    <span class="keywordflow">if</span> (size &lt; 2)</div>
+<div class="line"><span class="lineno">   88</span>    {</div>
+<div class="line"><span class="lineno">   89</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Wrong configuration for appender {}. Config line: {}\n&quot;</span>, name, options);</div>
+<div class="line"><span class="lineno">   90</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">   91</span>    }</div>
+<div class="line"><span class="lineno">   92</span> </div>
+<div class="line"><span class="lineno">   93</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803">AppenderFlags</a> flags = <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803a184efa87bd2e31eb7cbcb9d9d9da282b">APPENDER_FLAGS_NONE</a>;</div>
+<div class="line"><span class="lineno">   94</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#aacbd2dccb14fcb75d2651dce582364df">AppenderType</a> type = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#aacbd2dccb14fcb75d2651dce582364df">AppenderType</a>(Acore::StringTo&lt;uint8&gt;(tokens[0]).value_or(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#aacbd2dccb14fcb75d2651dce582364dfa7cb05f13eacfc1d54ef111d7b8375301">APPENDER_INVALID</a>));</div>
+<div class="line"><span class="lineno">   95</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> level = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a>(Acore::StringTo&lt;uint8&gt;(tokens[1]).value_or(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a385a9fffad0d67363b55e833e0395c96">LOG_LEVEL_INVALID</a>));</div>
+<div class="line"><span class="lineno">   96</span> </div>
+<div class="line"><span class="lineno">   97</span>    <span class="keyword">auto</span> factoryFunction = <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.find(type);</div>
+<div class="line"><span class="lineno">   98</span>    <span class="keywordflow">if</span> (factoryFunction == <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.end())</div>
+<div class="line"><span class="lineno">   99</span>    {</div>
+<div class="line"><span class="lineno">  100</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Unknown type &#39;{}&#39; for appender {}\n&quot;</span>, tokens[0], name);</div>
+<div class="line"><span class="lineno">  101</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  102</span>    }</div>
+<div class="line"><span class="lineno">  103</span> </div>
+<div class="line"><span class="lineno">  104</span>    <span class="keywordflow">if</span> (level &gt; <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a02115b12f9d2c08405f3ea32fb8dea7d">NUM_ENABLED_LOG_LEVELS</a>)</div>
+<div class="line"><span class="lineno">  105</span>    {</div>
+<div class="line"><span class="lineno">  106</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Wrong Log Level &#39;{}&#39; for appender {}\n&quot;</span>, tokens[1], name);</div>
+<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  108</span>    }</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>    <span class="keywordflow">if</span> (size &gt; 2)</div>
+<div class="line"><span class="lineno">  111</span>    {</div>
+<div class="line"><span class="lineno">  112</span>        <span class="keywordflow">if</span> (<a class="code hl_typedef" href="../../d2/dae/Optional_8h.html#aaf8f4d77efd311ec7818ab421294ef82">Optional&lt;uint8&gt;</a> flagsVal = Acore::StringTo&lt;uint8&gt;(tokens[2]))</div>
+<div class="line"><span class="lineno">  113</span>        {</div>
+<div class="line"><span class="lineno">  114</span>            flags = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803">AppenderFlags</a>(*flagsVal);</div>
 <div class="line"><span class="lineno">  115</span>        }</div>
-<div class="line"><span class="lineno">  116</span>    }</div>
-<div class="line"><span class="lineno">  117</span> </div>
-<div class="line"><span class="lineno">  118</span>    <span class="keywordflow">try</span></div>
-<div class="line"><span class="lineno">  119</span>    {</div>
-<div class="line"><span class="lineno">  120</span>        <a class="code hl_class" href="../../d9/d13/classAppender.html">Appender</a>* appender = factoryFunction-&gt;second(<a class="code hl_function" href="../../d0/d77/classLog.html#a20f1c9877dbe19a75a46d756757d3fc2">NextAppenderId</a>(), name, level, flags, tokens);</div>
-<div class="line"><span class="lineno">  121</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>[appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>()].reset(appender);</div>
-<div class="line"><span class="lineno">  122</span>    }</div>
-<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">catch</span> (<a class="code hl_class" href="../../da/d21/classInvalidAppenderArgsException.html">InvalidAppenderArgsException</a> <span class="keyword">const</span>&amp; iaae)</div>
+<div class="line"><span class="lineno">  116</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  117</span>        {</div>
+<div class="line"><span class="lineno">  118</span>            fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateAppenderFromConfig: Unknown flags &#39;{}&#39; for appender {}\n&quot;</span>, tokens[2], name);</div>
+<div class="line"><span class="lineno">  119</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  120</span>        }</div>
+<div class="line"><span class="lineno">  121</span>    }</div>
+<div class="line"><span class="lineno">  122</span> </div>
+<div class="line"><span class="lineno">  123</span>    <span class="keywordflow">try</span></div>
 <div class="line"><span class="lineno">  124</span>    {</div>
-<div class="line"><span class="lineno">  125</span>        fmt::print(stderr, <span class="stringliteral">&quot;{}\n&quot;</span>, iaae.what());</div>
-<div class="line"><span class="lineno">  126</span>    }</div>
-<div class="line"><span class="lineno">  127</span>}</div>
+<div class="line"><span class="lineno">  125</span>        <a class="code hl_class" href="../../d9/d13/classAppender.html">Appender</a>* appender = factoryFunction-&gt;second(<a class="code hl_function" href="../../d0/d77/classLog.html#a20f1c9877dbe19a75a46d756757d3fc2">NextAppenderId</a>(), name, level, flags, tokens);</div>
+<div class="line"><span class="lineno">  126</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>[appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>()].reset(appender);</div>
+<div class="line"><span class="lineno">  127</span>    }</div>
+<div class="line"><span class="lineno">  128</span>    <span class="keywordflow">catch</span> (<a class="code hl_class" href="../../da/d21/classInvalidAppenderArgsException.html">InvalidAppenderArgsException</a> <span class="keyword">const</span>&amp; iaae)</div>
+<div class="line"><span class="lineno">  129</span>    {</div>
+<div class="line"><span class="lineno">  130</span>        fmt::print(stderr, <span class="stringliteral">&quot;{}\n&quot;</span>, iaae.what());</div>
+<div class="line"><span class="lineno">  131</span>    }</div>
+<div class="line"><span class="lineno">  132</span>}</div>
 <div class="ttc" id="aLogCommon_8h_html_a94c1c25ceab6db205eb6a5d5a2e0e803"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803">AppenderFlags</a></div><div class="ttdeci">AppenderFlags</div><div class="ttdef"><b>Definition</b> LogCommon.h:51</div></div>
 <div class="ttc" id="aLogCommon_8h_html_a94c1c25ceab6db205eb6a5d5a2e0e803a184efa87bd2e31eb7cbcb9d9d9da282b"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803a184efa87bd2e31eb7cbcb9d9d9da282b">APPENDER_FLAGS_NONE</a></div><div class="ttdeci">@ APPENDER_FLAGS_NONE</div><div class="ttdef"><b>Definition</b> LogCommon.h:52</div></div>
 <div class="ttc" id="aLogCommon_8h_html_aacbd2dccb14fcb75d2651dce582364df"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#aacbd2dccb14fcb75d2651dce582364df">AppenderType</a></div><div class="ttdeci">AppenderType</div><div class="ttdef"><b>Definition</b> LogCommon.h:40</div></div>
@@ -605,13 +646,12 @@ Static Private Attributes</h2></td></tr>
 <div class="ttc" id="aclassAppender_html_a643046505390b3988572c53051d7d4c1"><div class="ttname"><a href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">Appender::getId</a></div><div class="ttdeci">uint8 getId() const</div><div class="ttdef"><b>Definition</b> Appender.cpp:26</div></div>
 <div class="ttc" id="aclassInvalidAppenderArgsException_html"><div class="ttname"><a href="../../da/d21/classInvalidAppenderArgsException.html">InvalidAppenderArgsException</a></div><div class="ttdef"><b>Definition</b> Appender.h:56</div></div>
 <div class="ttc" id="aclassLog_html_a20f1c9877dbe19a75a46d756757d3fc2"><div class="ttname"><a href="../../d0/d77/classLog.html#a20f1c9877dbe19a75a46d756757d3fc2">Log::NextAppenderId</a></div><div class="ttdeci">uint8 NextAppenderId()</div><div class="ttdef"><b>Definition</b> Log.cpp:49</div></div>
-<div class="ttc" id="aclassLog_html_aea6024bb1b054aef15a7851238721d24"><div class="ttname"><a href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">Log::appenderFactory</a></div><div class="ttdeci">std::unordered_map&lt; uint8, AppenderCreatorFn &gt; appenderFactory</div><div class="ttdef"><b>Definition</b> Log.h:139</div></div>
-<div class="ttc" id="acommon_2Configuration_2Config_8h_html_a7236988e98bdd405bf435a029b70a26f"><div class="ttname"><a href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a></div><div class="ttdeci">#define sConfigMgr</div><div class="ttdef"><b>Definition</b> Config.h:93</div></div>
+<div class="ttc" id="aclassLog_html_aea6024bb1b054aef15a7851238721d24"><div class="ttname"><a href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">Log::appenderFactory</a></div><div class="ttdeci">std::unordered_map&lt; uint8, AppenderCreatorFn &gt; appenderFactory</div><div class="ttdef"><b>Definition</b> Log.h:141</div></div>
 <div class="ttc" id="anamespaceAcore_html_a6b121485ace4118b9006db1fb89f90f2"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a></div><div class="ttdeci">std::vector&lt; std::string_view &gt; Tokenize(std::string_view str, char sep, bool keepEmpty)</div><div class="ttdef"><b>Definition</b> Tokenize.cpp:20</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00052">APPENDER_FLAGS_NONE</a>, <a class="el" href="../../#l00046">APPENDER_INVALID</a>, <a class="el" href="../../#l00139">appenderFactory</a>, <a class="el" href="../../#l00140">appenders</a>, <a class="el" href="../../#l00026">Appender::getId()</a>, <a class="el" href="../../#l00035">LOG_LEVEL_INVALID</a>, <a class="el" href="../../#l00049">NextAppenderId()</a>, <a class="el" href="../../#l00034">NUM_ENABLED_LOG_LEVELS</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">APPENDER_FLAGS_NONE</a>, <a class="el" href="../../#l00046">APPENDER_INVALID</a>, <a class="el" href="../../#l00141">appenderFactory</a>, <a class="el" href="../../#l00142">appenders</a>, <a class="el" href="../../#l00026">Appender::getId()</a>, <a class="el" href="../../#l00035">LOG_LEVEL_INVALID</a>, <a class="el" href="../../#l00049">NextAppenderId()</a>, <a class="el" href="../../#l00034">NUM_ENABLED_LOG_LEVELS</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00356">LoadAdditionalFromConfig()</a>, and <a class="el" href="../../#l00187">ReadAppendersFromConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00065">CreateAppenderFromConfig()</a>.</p>
 
 </div>
 </div>
@@ -638,68 +678,104 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  130</span>{</div>
-<div class="line"><span class="lineno">  131</span>    <span class="keywordflow">if</span> (appenderName.empty())</div>
-<div class="line"><span class="lineno">  132</span>    {</div>
-<div class="line"><span class="lineno">  133</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  134</span>    }</div>
-<div class="line"><span class="lineno">  135</span> </div>
-<div class="line"><span class="lineno">  136</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> level = <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a>;</div>
-<div class="line"><span class="lineno">  137</span> </div>
-<div class="line"><span class="lineno">  138</span>    std::string options = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(appenderName, <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  139</span>    std::string name = appenderName.substr(7);</div>
-<div class="line"><span class="lineno">  140</span> </div>
-<div class="line"><span class="lineno">  141</span>    <span class="keywordflow">if</span> (options.empty())</div>
-<div class="line"><span class="lineno">  142</span>    {</div>
-<div class="line"><span class="lineno">  143</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateLoggerFromConfig: Missing config option Logger.{}\n&quot;</span>, name);</div>
-<div class="line"><span class="lineno">  144</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  145</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  135</span>{</div>
+<div class="line"><span class="lineno">  136</span>    <span class="keywordflow">if</span> (loggerName.empty())</div>
+<div class="line"><span class="lineno">  137</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  138</span> </div>
+<div class="line"><span class="lineno">  139</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a89c19c5e6e1c7ca1f7f7a6c639567189">CreateLoggerFromConfigLine</a>(loggerName, <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(loggerName, <span class="stringliteral">&quot;&quot;</span>));</div>
+<div class="line"><span class="lineno">  140</span>}</div>
+<div class="ttc" id="aclassLog_html_a89c19c5e6e1c7ca1f7f7a6c639567189"><div class="ttname"><a href="../../d0/d77/classLog.html#a89c19c5e6e1c7ca1f7f7a6c639567189">Log::CreateLoggerFromConfigLine</a></div><div class="ttdeci">void CreateLoggerFromConfigLine(std::string const &amp;name, std::string const &amp;options)</div><div class="ttdef"><b>Definition</b> Log.cpp:142</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00142">CreateLoggerFromConfigLine()</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="../../#l00366">LoadAdditionalFromConfig()</a>, and <a class="el" href="../../#l00206">ReadLoggersFromConfig()</a>.</p>
+
+</div>
+</div>
+<a id="a89c19c5e6e1c7ca1f7f7a6c639567189" name="a89c19c5e6e1c7ca1f7f7a6c639567189"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89c19c5e6e1c7ca1f7f7a6c639567189">&#9670;&#160;</a></span>CreateLoggerFromConfigLine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Log::CreateLoggerFromConfigLine </td>
+          <td>(</td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string const &amp;&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  143</span>{</div>
+<div class="line"><span class="lineno">  144</span>    <span class="keywordflow">if</span> (loggerName.size() &lt;= 7 || !loggerName.starts_with(<span class="stringliteral">&quot;Logger.&quot;</span>))</div>
+<div class="line"><span class="lineno">  145</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno">  146</span> </div>
-<div class="line"><span class="lineno">  147</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(options, <span class="charliteral">&#39;,&#39;</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  147</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> level = <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a>;</div>
 <div class="line"><span class="lineno">  148</span> </div>
-<div class="line"><span class="lineno">  149</span>    <span class="keywordflow">if</span> (tokens.size() != 2)</div>
-<div class="line"><span class="lineno">  150</span>    {</div>
-<div class="line"><span class="lineno">  151</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateLoggerFromConfig: Wrong config option Logger.%s=%s\n&quot;</span>, name, options);</div>
-<div class="line"><span class="lineno">  152</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  153</span>    }</div>
-<div class="line"><span class="lineno">  154</span> </div>
-<div class="line"><span class="lineno">  155</span>    std::unique_ptr&lt;Logger&gt;&amp; logger = <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>[name];</div>
-<div class="line"><span class="lineno">  156</span>    <span class="keywordflow">if</span> (logger)</div>
-<div class="line"><span class="lineno">  157</span>    {</div>
-<div class="line"><span class="lineno">  158</span>        fmt::print(stderr, <span class="stringliteral">&quot;Error while configuring Logger {}. Already defined\n&quot;</span>, name);</div>
-<div class="line"><span class="lineno">  159</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  160</span>    }</div>
-<div class="line"><span class="lineno">  161</span> </div>
-<div class="line"><span class="lineno">  162</span>    level = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a>(Acore::StringTo&lt;uint8&gt;(tokens[0]).value_or(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a385a9fffad0d67363b55e833e0395c96">LOG_LEVEL_INVALID</a>));</div>
-<div class="line"><span class="lineno">  163</span>    <span class="keywordflow">if</span> (level &gt; <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a02115b12f9d2c08405f3ea32fb8dea7d">NUM_ENABLED_LOG_LEVELS</a>)</div>
-<div class="line"><span class="lineno">  164</span>    {</div>
-<div class="line"><span class="lineno">  165</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateLoggerFromConfig: Wrong Log Level &#39;{}&#39; for logger {}\n&quot;</span>, tokens[0], name);</div>
-<div class="line"><span class="lineno">  166</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  167</span>    }</div>
-<div class="line"><span class="lineno">  168</span> </div>
-<div class="line"><span class="lineno">  169</span>    logger = std::make_unique&lt;Logger&gt;(name, level);</div>
-<div class="line"><span class="lineno">  170</span> </div>
-<div class="line"><span class="lineno">  171</span>    <span class="keywordflow">for</span> (std::string_view appendName : <a class="code hl_namespace" href="../../d3/d0b/namespaceAcore.html">Acore</a>::<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Tokenize</a>(tokens[1], <span class="stringliteral">&#39; &#39;</span>, false))</div>
-<div class="line"><span class="lineno">  172</span>    {</div>
-<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d9/d13/classAppender.html">Appender</a>* appender = <a class="code hl_function" href="../../d0/d77/classLog.html#adda18599ad1bf5315c532ffa55df7562">GetAppenderByName</a>(appendName))</div>
-<div class="line"><span class="lineno">  174</span>        {</div>
-<div class="line"><span class="lineno">  175</span>            logger-&gt;addAppender(appender-&gt;getId(), appender);</div>
-<div class="line"><span class="lineno">  176</span>        }</div>
-<div class="line"><span class="lineno">  177</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  178</span>        {</div>
-<div class="line"><span class="lineno">  179</span>            fmt::print(stderr, <span class="stringliteral">&quot;Error while configuring Appender {} in Logger {}. Appender does not exist\n&quot;</span>, appendName, name);</div>
-<div class="line"><span class="lineno">  180</span>        }</div>
-<div class="line"><span class="lineno">  181</span>    }</div>
-<div class="line"><span class="lineno">  182</span> </div>
-<div class="line"><span class="lineno">  183</span>    <span class="keywordflow">if</span> (level &gt; <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.load(std::memory_order_relaxed))</div>
-<div class="line"><span class="lineno">  184</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.store(level, std::memory_order_release);</div>
-<div class="line"><span class="lineno">  185</span>}</div>
+<div class="line"><span class="lineno">  149</span>    std::string name = loggerName.substr(7);</div>
+<div class="line"><span class="lineno">  150</span> </div>
+<div class="line"><span class="lineno">  151</span>    <span class="keywordflow">if</span> (options.empty())</div>
+<div class="line"><span class="lineno">  152</span>    {</div>
+<div class="line"><span class="lineno">  153</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateLoggerFromConfig: Missing config option Logger.{}\n&quot;</span>, name);</div>
+<div class="line"><span class="lineno">  154</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  155</span>    }</div>
+<div class="line"><span class="lineno">  156</span> </div>
+<div class="line"><span class="lineno">  157</span>    std::vector&lt;std::string_view&gt; tokens = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Acore::Tokenize</a>(options, <span class="charliteral">&#39;,&#39;</span>, <span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  158</span> </div>
+<div class="line"><span class="lineno">  159</span>    <span class="keywordflow">if</span> (tokens.size() != 2)</div>
+<div class="line"><span class="lineno">  160</span>    {</div>
+<div class="line"><span class="lineno">  161</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateLoggerFromConfig: Wrong config option Logger.{}={}\n&quot;</span>, name, options);</div>
+<div class="line"><span class="lineno">  162</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  163</span>    }</div>
+<div class="line"><span class="lineno">  164</span> </div>
+<div class="line"><span class="lineno">  165</span>    std::unique_ptr&lt;Logger&gt;&amp; logger = <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>[name];</div>
+<div class="line"><span class="lineno">  166</span>    <span class="keywordflow">if</span> (logger)</div>
+<div class="line"><span class="lineno">  167</span>    {</div>
+<div class="line"><span class="lineno">  168</span>        fmt::print(stderr, <span class="stringliteral">&quot;Error while configuring Logger {}. Already defined\n&quot;</span>, name);</div>
+<div class="line"><span class="lineno">  169</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  170</span>    }</div>
+<div class="line"><span class="lineno">  171</span> </div>
+<div class="line"><span class="lineno">  172</span>    level = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a>(Acore::StringTo&lt;uint8&gt;(tokens[0]).value_or(<a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a385a9fffad0d67363b55e833e0395c96">LOG_LEVEL_INVALID</a>));</div>
+<div class="line"><span class="lineno">  173</span>    <span class="keywordflow">if</span> (level &gt; <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a02115b12f9d2c08405f3ea32fb8dea7d">NUM_ENABLED_LOG_LEVELS</a>)</div>
+<div class="line"><span class="lineno">  174</span>    {</div>
+<div class="line"><span class="lineno">  175</span>        fmt::print(stderr, <span class="stringliteral">&quot;Log::CreateLoggerFromConfig: Wrong Log Level &#39;{}&#39; for logger {}\n&quot;</span>, tokens[0], name);</div>
+<div class="line"><span class="lineno">  176</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  177</span>    }</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>    logger = std::make_unique&lt;Logger&gt;(name, level);</div>
+<div class="line"><span class="lineno">  180</span> </div>
+<div class="line"><span class="lineno">  181</span>    <span class="keywordflow">for</span> (std::string_view appendName : <a class="code hl_namespace" href="../../d3/d0b/namespaceAcore.html">Acore</a>::<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a6b121485ace4118b9006db1fb89f90f2">Tokenize</a>(tokens[1], <span class="stringliteral">&#39; &#39;</span>, false))</div>
+<div class="line"><span class="lineno">  182</span>    {</div>
+<div class="line"><span class="lineno">  183</span>        <span class="keywordflow">if</span> (<a class="code hl_class" href="../../d9/d13/classAppender.html">Appender</a>* appender = <a class="code hl_function" href="../../d0/d77/classLog.html#adda18599ad1bf5315c532ffa55df7562">GetAppenderByName</a>(appendName))</div>
+<div class="line"><span class="lineno">  184</span>        {</div>
+<div class="line"><span class="lineno">  185</span>            logger-&gt;addAppender(appender-&gt;getId(), appender);</div>
+<div class="line"><span class="lineno">  186</span>        }</div>
+<div class="line"><span class="lineno">  187</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  188</span>        {</div>
+<div class="line"><span class="lineno">  189</span>            fmt::print(stderr, <span class="stringliteral">&quot;Error while configuring Appender {} in Logger {}. Appender does not exist\n&quot;</span>, appendName, name);</div>
+<div class="line"><span class="lineno">  190</span>        }</div>
+<div class="line"><span class="lineno">  191</span>    }</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>    <span class="keywordflow">if</span> (level &gt; <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.load(std::memory_order_relaxed))</div>
+<div class="line"><span class="lineno">  194</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.store(level, std::memory_order_release);</div>
+<div class="line"><span class="lineno">  195</span>}</div>
 <div class="ttc" id="aclassLog_html_adda18599ad1bf5315c532ffa55df7562"><div class="ttname"><a href="../../d0/d77/classLog.html#adda18599ad1bf5315c532ffa55df7562">Log::GetAppenderByName</a></div><div class="ttdeci">Appender * GetAppenderByName(std::string_view name)</div><div class="ttdef"><b>Definition</b> Log.cpp:54</div></div>
 <div class="ttc" id="anamespaceAcore_html"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html">Acore</a></div><div class="ttdef"><b>Definition</b> AsioHacksFwd.h:47</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, <a class="el" href="../../#l00035">LOG_LEVEL_INVALID</a>, <a class="el" href="../../#l00141">loggers</a>, <a class="el" href="../../#l00034">NUM_ENABLED_LOG_LEVELS</a>, <a class="el" href="../../#l00093">sConfigMgr</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, <a class="el" href="../../#l00035">LOG_LEVEL_INVALID</a>, <a class="el" href="../../#l00143">loggers</a>, <a class="el" href="../../#l00034">NUM_ENABLED_LOG_LEVELS</a>, and <a class="el" href="../../#l00020">Acore::Tokenize()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00356">LoadAdditionalFromConfig()</a>, and <a class="el" href="../../#l00196">ReadLoggersFromConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00134">CreateLoggerFromConfig()</a>.</p>
 
 </div>
 </div>
@@ -736,9 +812,9 @@ Static Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   62</span>    <span class="keywordflow">return</span> it == <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>.end() ? nullptr : it-&gt;second.get();</div>
 <div class="line"><span class="lineno">   63</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00140">appenders</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00142">appenders</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00129">CreateLoggerFromConfig()</a>, <a class="el" href="../../#l00356">LoadAdditionalFromConfig()</a>, and <a class="el" href="../../#l00297">SetLogLevel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00142">CreateLoggerFromConfigLine()</a>, <a class="el" href="../../#l00366">LoadAdditionalFromConfig()</a>, and <a class="el" href="../../#l00307">SetLogLevel()</a>.</p>
 
 </div>
 </div>
@@ -764,7 +840,7 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   84</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.load(std::memory_order_relaxed); }</div>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.load(std::memory_order_relaxed); }</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="../../#l00161">TEST_F()</a>, <a class="el" href="../../#l00214">TEST_F()</a>, <a class="el" href="../../#l00116">TEST_F()</a>, and <a class="el" href="../../#l00073">TEST_F()</a>.</p>
 
@@ -793,27 +869,27 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  259</span>{</div>
-<div class="line"><span class="lineno">  260</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>)</div>
-<div class="line"><span class="lineno">  261</span>    {</div>
-<div class="line"><span class="lineno">  262</span>        <span class="keywordflow">if</span> (<span class="keyword">auto</span> it = <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(type); it != <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end())</div>
-<div class="line"><span class="lineno">  263</span>            <span class="keywordflow">return</span> it-&gt;second.get();</div>
-<div class="line"><span class="lineno">  264</span> </div>
-<div class="line"><span class="lineno">  265</span>        <span class="keywordflow">if</span> (type == <a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>)</div>
-<div class="line"><span class="lineno">  266</span>            <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>        std::size_t <span class="keyword">const</span> found = type.find_last_of(<span class="charliteral">&#39;.&#39;</span>);</div>
-<div class="line"><span class="lineno">  269</span>        <span class="keywordflow">if</span> (found != std::string_view::npos)</div>
-<div class="line"><span class="lineno">  270</span>            type = type.substr(0, found);</div>
-<div class="line"><span class="lineno">  271</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  272</span>            type = <a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>;</div>
-<div class="line"><span class="lineno">  273</span>    }</div>
-<div class="line"><span class="lineno">  274</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  269</span>{</div>
+<div class="line"><span class="lineno">  270</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>)</div>
+<div class="line"><span class="lineno">  271</span>    {</div>
+<div class="line"><span class="lineno">  272</span>        <span class="keywordflow">if</span> (<span class="keyword">auto</span> it = <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(type); it != <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end())</div>
+<div class="line"><span class="lineno">  273</span>            <span class="keywordflow">return</span> it-&gt;second.get();</div>
+<div class="line"><span class="lineno">  274</span> </div>
+<div class="line"><span class="lineno">  275</span>        <span class="keywordflow">if</span> (type == <a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>)</div>
+<div class="line"><span class="lineno">  276</span>            <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>        std::size_t <span class="keyword">const</span> found = type.find_last_of(<span class="charliteral">&#39;.&#39;</span>);</div>
+<div class="line"><span class="lineno">  279</span>        <span class="keywordflow">if</span> (found != std::string_view::npos)</div>
+<div class="line"><span class="lineno">  280</span>            type = type.substr(0, found);</div>
+<div class="line"><span class="lineno">  281</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  282</span>            type = <a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>;</div>
+<div class="line"><span class="lineno">  283</span>    }</div>
+<div class="line"><span class="lineno">  284</span>}</div>
 <div class="ttc" id="aLog_8h_html_a6f9b401329ff7cf191e6b1801caeb441"><div class="ttname"><a href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a></div><div class="ttdeci">#define LOGGER_ROOT</div><div class="ttdef"><b>Definition</b> Log.h:43</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00043">LOGGER_ROOT</a>, and <a class="el" href="../../#l00141">loggers</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00043">LOGGER_ROOT</a>, and <a class="el" href="../../#l00143">loggers</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00340">ShouldLogImpl()</a>, and <a class="el" href="../../#l00245">write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00350">ShouldLogImpl()</a>, and <a class="el" href="../../#l00255">write()</a>.</p>
 
 </div>
 </div>
@@ -839,8 +915,8 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  119</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>; }</div>
-<div class="ttc" id="aclassLog_html_ac77fdeba5f12d28fd53852cc8225fd74"><div class="ttname"><a href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">Log::m_logsDir</a></div><div class="ttdeci">std::string m_logsDir</div><div class="ttdef"><b>Definition</b> Log.h:145</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  121</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>; }</div>
+<div class="ttc" id="aclassLog_html_ac77fdeba5f12d28fd53852cc8225fd74"><div class="ttname"><a href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">Log::m_logsDir</a></div><div class="ttdeci">std::string m_logsDir</div><div class="ttdef"><b>Definition</b> Log.h:147</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -866,7 +942,7 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  120</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d77/classLog.html#a7ae682c6d1aa26dd2cbda948d41871f6">m_logsTimestamp</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  122</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d77/classLog.html#a7ae682c6d1aa26dd2cbda948d41871f6">m_logsTimestamp</a>; }</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -892,9 +968,9 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  277</span>{</div>
-<div class="line"><span class="lineno">  278</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../da/d02/namespaceAcore_1_1Time.html#a0f9116e063a085b763f9c19ba37f9a44">Acore::Time::TimeToTimestampStr</a>(<a class="code hl_function" href="../../dd/d27/Timer_8h.html#ac26feb8a0cb9d57ffe71c1a86ae8108e">GetEpochTime</a>(), <span class="stringliteral">&quot;%Y-%m-%d_%H_%M_%S&quot;</span>);</div>
-<div class="line"><span class="lineno">  279</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  287</span>{</div>
+<div class="line"><span class="lineno">  288</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="../../da/d02/namespaceAcore_1_1Time.html#a0f9116e063a085b763f9c19ba37f9a44">Acore::Time::TimeToTimestampStr</a>(<a class="code hl_function" href="../../dd/d27/Timer_8h.html#ac26feb8a0cb9d57ffe71c1a86ae8108e">GetEpochTime</a>(), <span class="stringliteral">&quot;%Y-%m-%d_%H_%M_%S&quot;</span>);</div>
+<div class="line"><span class="lineno">  289</span>}</div>
 <div class="ttc" id="aTimer_8h_html_ac26feb8a0cb9d57ffe71c1a86ae8108e"><div class="ttname"><a href="../../dd/d27/Timer_8h.html#ac26feb8a0cb9d57ffe71c1a86ae8108e">GetEpochTime</a></div><div class="ttdeci">Seconds GetEpochTime()</div><div class="ttdef"><b>Definition</b> Timer.h:141</div></div>
 <div class="ttc" id="anamespaceAcore_1_1Time_html_a0f9116e063a085b763f9c19ba37f9a44"><div class="ttname"><a href="../../da/d02/namespaceAcore_1_1Time.html#a0f9116e063a085b763f9c19ba37f9a44">Acore::Time::TimeToTimestampStr</a></div><div class="ttdeci">AC_COMMON_API std::string TimeToTimestampStr(Seconds time=0s, std::string_view fmt={})</div><div class="ttdef"><b>Definition</b> Timer.cpp:324</div></div>
 </div><!-- fragment -->
@@ -919,19 +995,19 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  372</span>{</div>
-<div class="line"><span class="lineno">  373</span>    <span class="keywordflow">if</span> (ioContext)</div>
-<div class="line"><span class="lineno">  374</span>    {</div>
-<div class="line"><span class="lineno">  375</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a> = ioContext;</div>
-<div class="line"><span class="lineno">  376</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">_strand</a> = std::make_unique&lt;Acore::Asio::Strand&gt;(*ioContext);</div>
-<div class="line"><span class="lineno">  377</span>    }</div>
-<div class="line"><span class="lineno">  378</span> </div>
-<div class="line"><span class="lineno">  379</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a66e501b6951649526caf61b6bcfe4cac">LoadFromConfig</a>();</div>
-<div class="line"><span class="lineno">  380</span>}</div>
-<div class="ttc" id="aclassLog_html_a66e501b6951649526caf61b6bcfe4cac"><div class="ttname"><a href="../../d0/d77/classLog.html#a66e501b6951649526caf61b6bcfe4cac">Log::LoadFromConfig</a></div><div class="ttdeci">void LoadFromConfig()</div><div class="ttdef"><b>Definition</b> Log.cpp:388</div></div>
-<div class="ttc" id="aclassLog_html_ad8eddd3d71d1a145d05c2fd45316d795"><div class="ttname"><a href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">Log::_strand</a></div><div class="ttdeci">std::unique_ptr&lt; Acore::Asio::Strand &gt; _strand</div><div class="ttdef"><b>Definition</b> Log.h:149</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  382</span>{</div>
+<div class="line"><span class="lineno">  383</span>    <span class="keywordflow">if</span> (ioContext)</div>
+<div class="line"><span class="lineno">  384</span>    {</div>
+<div class="line"><span class="lineno">  385</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a> = ioContext;</div>
+<div class="line"><span class="lineno">  386</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">_strand</a> = std::make_unique&lt;Acore::Asio::Strand&gt;(*ioContext);</div>
+<div class="line"><span class="lineno">  387</span>    }</div>
+<div class="line"><span class="lineno">  388</span> </div>
+<div class="line"><span class="lineno">  389</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a66e501b6951649526caf61b6bcfe4cac">LoadFromConfig</a>();</div>
+<div class="line"><span class="lineno">  390</span>}</div>
+<div class="ttc" id="aclassLog_html_a66e501b6951649526caf61b6bcfe4cac"><div class="ttname"><a href="../../d0/d77/classLog.html#a66e501b6951649526caf61b6bcfe4cac">Log::LoadFromConfig</a></div><div class="ttdeci">void LoadFromConfig()</div><div class="ttdef"><b>Definition</b> Log.cpp:398</div></div>
+<div class="ttc" id="aclassLog_html_ad8eddd3d71d1a145d05c2fd45316d795"><div class="ttname"><a href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">Log::_strand</a></div><div class="ttdeci">std::unique_ptr&lt; Acore::Asio::Strand &gt; _strand</div><div class="ttdef"><b>Definition</b> Log.h:151</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_ioContext</a>, <a class="el" href="../../#l00149">_strand</a>, and <a class="el" href="../../#l00388">LoadFromConfig()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00150">_ioContext</a>, <a class="el" href="../../#l00151">_strand</a>, and <a class="el" href="../../#l00398">LoadFromConfig()</a>.</p>
 
 </div>
 </div>
@@ -957,16 +1033,16 @@ Static Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  351</span>{</div>
-<div class="line"><span class="lineno">  352</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../d0/d77/classLog.html">Log</a> <a class="code hl_function" href="../../d0/d77/classLog.html#a62bd4b0528aa23befb3226da3d5622f6">instance</a>;</div>
-<div class="line"><span class="lineno">  353</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../d0/d77/classLog.html#a62bd4b0528aa23befb3226da3d5622f6">instance</a>;</div>
-<div class="line"><span class="lineno">  354</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  361</span>{</div>
+<div class="line"><span class="lineno">  362</span>    <span class="keyword">static</span> <a class="code hl_class" href="../../d0/d77/classLog.html">Log</a> <a class="code hl_function" href="../../d0/d77/classLog.html#a62bd4b0528aa23befb3226da3d5622f6">instance</a>;</div>
+<div class="line"><span class="lineno">  363</span>    <span class="keywordflow">return</span> &amp;<a class="code hl_function" href="../../d0/d77/classLog.html#a62bd4b0528aa23befb3226da3d5622f6">instance</a>;</div>
+<div class="line"><span class="lineno">  364</span>}</div>
 <div class="ttc" id="aclassLog_html"><div class="ttname"><a href="../../d0/d77/classLog.html">Log</a></div><div class="ttdef"><b>Definition</b> Log.h:54</div></div>
-<div class="ttc" id="aclassLog_html_a62bd4b0528aa23befb3226da3d5622f6"><div class="ttname"><a href="../../d0/d77/classLog.html#a62bd4b0528aa23befb3226da3d5622f6">Log::instance</a></div><div class="ttdeci">static Log * instance()</div><div class="ttdef"><b>Definition</b> Log.cpp:350</div></div>
+<div class="ttc" id="aclassLog_html_a62bd4b0528aa23befb3226da3d5622f6"><div class="ttname"><a href="../../d0/d77/classLog.html#a62bd4b0528aa23befb3226da3d5622f6">Log::instance</a></div><div class="ttdeci">static Log * instance()</div><div class="ttdef"><b>Definition</b> Log.cpp:360</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00350">instance()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00360">instance()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00350">instance()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00360">instance()</a>.</p>
 
 </div>
 </div>
@@ -984,23 +1060,23 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  357</span>{</div>
-<div class="line"><span class="lineno">  358</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; configKey : <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Appender.&quot;</span>))</div>
-<div class="line"><span class="lineno">  359</span>    {</div>
-<div class="line"><span class="lineno">  360</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d0/d77/classLog.html#adda18599ad1bf5315c532ffa55df7562">GetAppenderByName</a>(configKey.substr(9)))</div>
-<div class="line"><span class="lineno">  361</span>            <a class="code hl_function" href="../../d0/d77/classLog.html#a2aa9a587a843e3a83659e8c795e7d59e">CreateAppenderFromConfig</a>(configKey);</div>
-<div class="line"><span class="lineno">  362</span>    }</div>
-<div class="line"><span class="lineno">  363</span> </div>
-<div class="line"><span class="lineno">  364</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; configKey : <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Logger.&quot;</span>))</div>
-<div class="line"><span class="lineno">  365</span>    {</div>
-<div class="line"><span class="lineno">  366</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(configKey.substr(7)) == <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end())</div>
-<div class="line"><span class="lineno">  367</span>            <a class="code hl_function" href="../../d0/d77/classLog.html#ad86e5e34ed5c40bf22467bd33c90c69a">CreateLoggerFromConfig</a>(configKey);</div>
-<div class="line"><span class="lineno">  368</span>    }</div>
-<div class="line"><span class="lineno">  369</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  367</span>{</div>
+<div class="line"><span class="lineno">  368</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; configKey : <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Appender.&quot;</span>))</div>
+<div class="line"><span class="lineno">  369</span>    {</div>
+<div class="line"><span class="lineno">  370</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d0/d77/classLog.html#adda18599ad1bf5315c532ffa55df7562">GetAppenderByName</a>(configKey.substr(9)))</div>
+<div class="line"><span class="lineno">  371</span>            <a class="code hl_function" href="../../d0/d77/classLog.html#a2aa9a587a843e3a83659e8c795e7d59e">CreateAppenderFromConfig</a>(configKey);</div>
+<div class="line"><span class="lineno">  372</span>    }</div>
+<div class="line"><span class="lineno">  373</span> </div>
+<div class="line"><span class="lineno">  374</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; configKey : <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Logger.&quot;</span>))</div>
+<div class="line"><span class="lineno">  375</span>    {</div>
+<div class="line"><span class="lineno">  376</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(configKey.substr(7)) == <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end())</div>
+<div class="line"><span class="lineno">  377</span>            <a class="code hl_function" href="../../d0/d77/classLog.html#ad86e5e34ed5c40bf22467bd33c90c69a">CreateLoggerFromConfig</a>(configKey);</div>
+<div class="line"><span class="lineno">  378</span>    }</div>
+<div class="line"><span class="lineno">  379</span>}</div>
 <div class="ttc" id="aclassLog_html_a2aa9a587a843e3a83659e8c795e7d59e"><div class="ttname"><a href="../../d0/d77/classLog.html#a2aa9a587a843e3a83659e8c795e7d59e">Log::CreateAppenderFromConfig</a></div><div class="ttdeci">void CreateAppenderFromConfig(std::string const &amp;name)</div><div class="ttdef"><b>Definition</b> Log.cpp:65</div></div>
-<div class="ttc" id="aclassLog_html_ad86e5e34ed5c40bf22467bd33c90c69a"><div class="ttname"><a href="../../d0/d77/classLog.html#ad86e5e34ed5c40bf22467bd33c90c69a">Log::CreateLoggerFromConfig</a></div><div class="ttdeci">void CreateLoggerFromConfig(std::string const &amp;name)</div><div class="ttdef"><b>Definition</b> Log.cpp:129</div></div>
+<div class="ttc" id="aclassLog_html_ad86e5e34ed5c40bf22467bd33c90c69a"><div class="ttname"><a href="../../d0/d77/classLog.html#ad86e5e34ed5c40bf22467bd33c90c69a">Log::CreateLoggerFromConfig</a></div><div class="ttdeci">void CreateLoggerFromConfig(std::string const &amp;name)</div><div class="ttdef"><b>Definition</b> Log.cpp:134</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00065">CreateAppenderFromConfig()</a>, <a class="el" href="../../#l00129">CreateLoggerFromConfig()</a>, <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00141">loggers</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00065">CreateAppenderFromConfig()</a>, <a class="el" href="../../#l00134">CreateLoggerFromConfig()</a>, <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00143">loggers</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
 
 </div>
 </div>
@@ -1018,27 +1094,27 @@ Static Private Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  389</span>{</div>
-<div class="line"><span class="lineno">  390</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Close</a>();</div>
-<div class="line"><span class="lineno">  391</span> </div>
-<div class="line"><span class="lineno">  392</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a90022da6d95dcba62a2b1a57c351939b">AppenderId</a> = 0;</div>
-<div class="line"><span class="lineno">  393</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a> = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(<span class="stringliteral">&quot;LogsDir&quot;</span>, <span class="stringliteral">&quot;&quot;</span>, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  394</span> </div>
-<div class="line"><span class="lineno">  395</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.empty())</div>
-<div class="line"><span class="lineno">  396</span>        <span class="keywordflow">if</span> ((<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.at(<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.length() - 1) != <span class="charliteral">&#39;/&#39;</span>) &amp;&amp; (<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.at(<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.length() - 1) != <span class="charliteral">&#39;\\&#39;</span>))</div>
-<div class="line"><span class="lineno">  397</span>        {</div>
-<div class="line"><span class="lineno">  398</span>            <a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.push_back(<span class="charliteral">&#39;/&#39;</span>);</div>
-<div class="line"><span class="lineno">  399</span>        }</div>
-<div class="line"><span class="lineno">  400</span> </div>
-<div class="line"><span class="lineno">  401</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a8f2cd954bb95f88d4ae4450f4a4234c1">ReadAppendersFromConfig</a>();</div>
-<div class="line"><span class="lineno">  402</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#af60e3107f02d5059105e6b24b411b32b">ReadLoggersFromConfig</a>();</div>
-<div class="line"><span class="lineno">  403</span>}</div>
-<div class="ttc" id="aclassLog_html_a8f2cd954bb95f88d4ae4450f4a4234c1"><div class="ttname"><a href="../../d0/d77/classLog.html#a8f2cd954bb95f88d4ae4450f4a4234c1">Log::ReadAppendersFromConfig</a></div><div class="ttdeci">void ReadAppendersFromConfig()</div><div class="ttdef"><b>Definition</b> Log.cpp:187</div></div>
-<div class="ttc" id="aclassLog_html_af60e3107f02d5059105e6b24b411b32b"><div class="ttname"><a href="../../d0/d77/classLog.html#af60e3107f02d5059105e6b24b411b32b">Log::ReadLoggersFromConfig</a></div><div class="ttdeci">void ReadLoggersFromConfig()</div><div class="ttdef"><b>Definition</b> Log.cpp:196</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  399</span>{</div>
+<div class="line"><span class="lineno">  400</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Close</a>();</div>
+<div class="line"><span class="lineno">  401</span> </div>
+<div class="line"><span class="lineno">  402</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a90022da6d95dcba62a2b1a57c351939b">AppenderId</a> = 0;</div>
+<div class="line"><span class="lineno">  403</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a> = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetOption&lt;std::string&gt;(<span class="stringliteral">&quot;LogsDir&quot;</span>, <span class="stringliteral">&quot;&quot;</span>, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.empty())</div>
+<div class="line"><span class="lineno">  406</span>        <span class="keywordflow">if</span> ((<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.at(<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.length() - 1) != <span class="charliteral">&#39;/&#39;</span>) &amp;&amp; (<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.at(<a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.length() - 1) != <span class="charliteral">&#39;\\&#39;</span>))</div>
+<div class="line"><span class="lineno">  407</span>        {</div>
+<div class="line"><span class="lineno">  408</span>            <a class="code hl_variable" href="../../d0/d77/classLog.html#ac77fdeba5f12d28fd53852cc8225fd74">m_logsDir</a>.push_back(<span class="charliteral">&#39;/&#39;</span>);</div>
+<div class="line"><span class="lineno">  409</span>        }</div>
+<div class="line"><span class="lineno">  410</span> </div>
+<div class="line"><span class="lineno">  411</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#a8f2cd954bb95f88d4ae4450f4a4234c1">ReadAppendersFromConfig</a>();</div>
+<div class="line"><span class="lineno">  412</span>    <a class="code hl_function" href="../../d0/d77/classLog.html#af60e3107f02d5059105e6b24b411b32b">ReadLoggersFromConfig</a>();</div>
+<div class="line"><span class="lineno">  413</span>}</div>
+<div class="ttc" id="aclassLog_html_a8f2cd954bb95f88d4ae4450f4a4234c1"><div class="ttname"><a href="../../d0/d77/classLog.html#a8f2cd954bb95f88d4ae4450f4a4234c1">Log::ReadAppendersFromConfig</a></div><div class="ttdeci">void ReadAppendersFromConfig()</div><div class="ttdef"><b>Definition</b> Log.cpp:197</div></div>
+<div class="ttc" id="aclassLog_html_af60e3107f02d5059105e6b24b411b32b"><div class="ttname"><a href="../../d0/d77/classLog.html#af60e3107f02d5059105e6b24b411b32b">Log::ReadLoggersFromConfig</a></div><div class="ttdeci">void ReadLoggersFromConfig()</div><div class="ttdef"><b>Definition</b> Log.cpp:206</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00142">AppenderId</a>, <a class="el" href="../../#l00333">Close()</a>, <a class="el" href="../../#l00145">m_logsDir</a>, <a class="el" href="../../#l00187">ReadAppendersFromConfig()</a>, <a class="el" href="../../#l00196">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00144">AppenderId</a>, <a class="el" href="../../#l00343">Close()</a>, <a class="el" href="../../#l00147">m_logsDir</a>, <a class="el" href="../../#l00197">ReadAppendersFromConfig()</a>, <a class="el" href="../../#l00206">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00371">Initialize()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00381">Initialize()</a>.</p>
 
 </div>
 </div>
@@ -1068,9 +1144,9 @@ Static Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   51</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d0/d77/classLog.html#a90022da6d95dcba62a2b1a57c351939b">AppenderId</a>++;</div>
 <div class="line"><span class="lineno">   52</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00142">AppenderId</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00144">AppenderId</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00065">CreateAppenderFromConfig()</a>, and <a class="el" href="../../#l00196">ReadLoggersFromConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00073">CreateAppenderFromConfigLine()</a>, and <a class="el" href="../../#l00206">ReadLoggersFromConfig()</a>.</p>
 
 </div>
 </div>
@@ -1167,14 +1243,14 @@ template&lt;typename... Args&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  104</span>    {</div>
-<div class="line"><span class="lineno">  105</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d0/d77/classLog.html#ace8a93d5036f22268eea22c6de36d7d0">ShouldLog</a>(<span class="stringliteral">&quot;commands.gm&quot;</span>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4">LOG_LEVEL_INFO</a>))</div>
-<div class="line"><span class="lineno">  106</span>            <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  107</span> </div>
-<div class="line"><span class="lineno">  108</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#ae38308d7812306ea967c88e482177c71">_outCommand</a>(<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(fmt, std::forward&lt;Args&gt;(args)...), std::to_string(account));</div>
-<div class="line"><span class="lineno">  109</span>    }</div>
-<div class="ttc" id="aclassLog_html_ace8a93d5036f22268eea22c6de36d7d0"><div class="ttname"><a href="../../d0/d77/classLog.html#ace8a93d5036f22268eea22c6de36d7d0">Log::ShouldLog</a></div><div class="ttdeci">bool ShouldLog(std::string_view type, LogLevel level) const</div><div class="ttdef"><b>Definition</b> Log.h:86</div></div>
-<div class="ttc" id="aclassLog_html_ae38308d7812306ea967c88e482177c71"><div class="ttname"><a href="../../d0/d77/classLog.html#ae38308d7812306ea967c88e482177c71">Log::_outCommand</a></div><div class="ttdeci">void _outCommand(std::string_view message, std::string_view param1)</div><div class="ttdef"><b>Definition</b> Log.cpp:240</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  106</span>    {</div>
+<div class="line"><span class="lineno">  107</span>        <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../d0/d77/classLog.html#ace8a93d5036f22268eea22c6de36d7d0">ShouldLog</a>(<span class="stringliteral">&quot;commands.gm&quot;</span>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4">LOG_LEVEL_INFO</a>))</div>
+<div class="line"><span class="lineno">  108</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  109</span> </div>
+<div class="line"><span class="lineno">  110</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#ae38308d7812306ea967c88e482177c71">_outCommand</a>(<a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(fmt, std::forward&lt;Args&gt;(args)...), std::to_string(account));</div>
+<div class="line"><span class="lineno">  111</span>    }</div>
+<div class="ttc" id="aclassLog_html_ace8a93d5036f22268eea22c6de36d7d0"><div class="ttname"><a href="../../d0/d77/classLog.html#ace8a93d5036f22268eea22c6de36d7d0">Log::ShouldLog</a></div><div class="ttdeci">bool ShouldLog(std::string_view type, LogLevel level) const</div><div class="ttdef"><b>Definition</b> Log.h:88</div></div>
+<div class="ttc" id="aclassLog_html_ae38308d7812306ea967c88e482177c71"><div class="ttname"><a href="../../d0/d77/classLog.html#ae38308d7812306ea967c88e482177c71">Log::_outCommand</a></div><div class="ttdeci">void _outCommand(std::string_view message, std::string_view param1)</div><div class="ttdef"><b>Definition</b> Log.cpp:250</div></div>
 <div class="ttc" id="anamespaceAcore_html_a1b97349dfcb88c6974882d7e34c55895"><div class="ttname"><a href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a></div><div class="ttdeci">std::string StringFormat(FormatStringView fmt, Args &amp;&amp;... args)</div><div class="ttdoc">Default AC string format function.</div><div class="ttdef"><b>Definition</b> StringFormat.h:44</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00030">LOG_LEVEL_INFO</a>, and <a class="el" href="../../#l00044">Acore::StringFormat()</a>.</p>
@@ -1228,10 +1304,10 @@ template&lt;typename... Args&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   98</span>    {</div>
-<div class="line"><span class="lineno">   99</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#a02bbc4a3f8602d0b52a47e203d39fde6">_outMessage</a>(filter, level, <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(fmt, std::forward&lt;Args&gt;(args)...));</div>
-<div class="line"><span class="lineno">  100</span>    }</div>
-<div class="ttc" id="aclassLog_html_a02bbc4a3f8602d0b52a47e203d39fde6"><div class="ttname"><a href="../../d0/d77/classLog.html#a02bbc4a3f8602d0b52a47e203d39fde6">Log::_outMessage</a></div><div class="ttdeci">void _outMessage(std::string_view filter, LogLevel level, std::string_view message)</div><div class="ttdef"><b>Definition</b> Log.cpp:235</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  100</span>    {</div>
+<div class="line"><span class="lineno">  101</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#a02bbc4a3f8602d0b52a47e203d39fde6">_outMessage</a>(filter, level, <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a1b97349dfcb88c6974882d7e34c55895">Acore::StringFormat</a>(fmt, std::forward&lt;Args&gt;(args)...));</div>
+<div class="line"><span class="lineno">  102</span>    }</div>
+<div class="ttc" id="aclassLog_html_a02bbc4a3f8602d0b52a47e203d39fde6"><div class="ttname"><a href="../../d0/d77/classLog.html#a02bbc4a3f8602d0b52a47e203d39fde6">Log::_outMessage</a></div><div class="ttdeci">void _outMessage(std::string_view filter, LogLevel level, std::string_view message)</div><div class="ttdef"><b>Definition</b> Log.cpp:245</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00044">Acore::StringFormat()</a>.</p>
 
@@ -1259,17 +1335,17 @@ template&lt;typename... Args&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  188</span>{</div>
-<div class="line"><span class="lineno">  189</span>    std::vector&lt;std::string&gt; keys = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Appender.&quot;</span>);</div>
-<div class="line"><span class="lineno">  190</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; appenderName : keys)</div>
-<div class="line"><span class="lineno">  191</span>    {</div>
-<div class="line"><span class="lineno">  192</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#a2aa9a587a843e3a83659e8c795e7d59e">CreateAppenderFromConfig</a>(appenderName);</div>
-<div class="line"><span class="lineno">  193</span>    }</div>
-<div class="line"><span class="lineno">  194</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  198</span>{</div>
+<div class="line"><span class="lineno">  199</span>    std::vector&lt;std::string&gt; keys = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Appender.&quot;</span>);</div>
+<div class="line"><span class="lineno">  200</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; appenderName : keys)</div>
+<div class="line"><span class="lineno">  201</span>    {</div>
+<div class="line"><span class="lineno">  202</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#a2aa9a587a843e3a83659e8c795e7d59e">CreateAppenderFromConfig</a>(appenderName);</div>
+<div class="line"><span class="lineno">  203</span>    }</div>
+<div class="line"><span class="lineno">  204</span>}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00065">CreateAppenderFromConfig()</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00388">LoadFromConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00398">LoadFromConfig()</a>.</p>
 
 </div>
 </div>
@@ -1295,46 +1371,46 @@ template&lt;typename... Args&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  197</span>{</div>
-<div class="line"><span class="lineno">  198</span>    std::vector&lt;std::string&gt; keys = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Logger.&quot;</span>);</div>
-<div class="line"><span class="lineno">  199</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; loggerName : keys)</div>
-<div class="line"><span class="lineno">  200</span>    {</div>
-<div class="line"><span class="lineno">  201</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#ad86e5e34ed5c40bf22467bd33c90c69a">CreateLoggerFromConfig</a>(loggerName);</div>
-<div class="line"><span class="lineno">  202</span>    }</div>
-<div class="line"><span class="lineno">  203</span> </div>
-<div class="line"><span class="lineno">  204</span>    <span class="comment">// Bad config configuration, creating default config</span></div>
-<div class="line"><span class="lineno">  205</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(<a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>) == <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end())</div>
-<div class="line"><span class="lineno">  206</span>    {</div>
-<div class="line"><span class="lineno">  207</span>        fmt::print(stderr, <span class="stringliteral">&quot;Wrong Loggers configuration. Review your Logger config section.\n&quot;</span></div>
-<div class="line"><span class="lineno">  208</span>                        <span class="stringliteral">&quot;Creating default loggers [root (Error), server (Info)] to console\n&quot;</span>);</div>
-<div class="line"><span class="lineno">  209</span> </div>
-<div class="line"><span class="lineno">  210</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Close</a>(); <span class="comment">// Clean any Logger or Appender created</span></div>
-<div class="line"><span class="lineno">  211</span> </div>
-<div class="line"><span class="lineno">  212</span>        <a class="code hl_class" href="../../d6/d41/classAppenderConsole.html">AppenderConsole</a>* appender = <span class="keyword">new</span> <a class="code hl_class" href="../../d6/d41/classAppenderConsole.html">AppenderConsole</a>(<a class="code hl_function" href="../../d0/d77/classLog.html#a20f1c9877dbe19a75a46d756757d3fc2">NextAppenderId</a>(), <span class="stringliteral">&quot;Console&quot;</span>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a538b2b6e011479d408ecd2be0f6d6177">LOG_LEVEL_DEBUG</a>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803a184efa87bd2e31eb7cbcb9d9d9da282b">APPENDER_FLAGS_NONE</a>, {});</div>
-<div class="line"><span class="lineno">  213</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>[appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>()].reset(appender);</div>
-<div class="line"><span class="lineno">  214</span> </div>
-<div class="line"><span class="lineno">  215</span>        <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>* rootLogger = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>(<a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a99c1e5c8e6d557f3993b9ab54a0107f4">LOG_LEVEL_WARN</a>);</div>
-<div class="line"><span class="lineno">  216</span>        rootLogger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#aabacae0a84994e5567f9c87829909fdd">addAppender</a>(appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>(), appender);</div>
-<div class="line"><span class="lineno">  217</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>[<a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>].reset(rootLogger);</div>
-<div class="line"><span class="lineno">  218</span> </div>
-<div class="line"><span class="lineno">  219</span>        <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>* serverLogger = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>(<span class="stringliteral">&quot;server&quot;</span>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4">LOG_LEVEL_INFO</a>);</div>
-<div class="line"><span class="lineno">  220</span>        serverLogger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#aabacae0a84994e5567f9c87829909fdd">addAppender</a>(appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>(), appender);</div>
-<div class="line"><span class="lineno">  221</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>[<span class="stringliteral">&quot;server&quot;</span>].reset(serverLogger);</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  223</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#af5530216bf1f1c40546e0dcda2794c1f">RecomputeHighestLogLevel</a>();</div>
-<div class="line"><span class="lineno">  224</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  225</span>    }</div>
-<div class="line"><span class="lineno">  226</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  207</span>{</div>
+<div class="line"><span class="lineno">  208</span>    std::vector&lt;std::string&gt; keys = <a class="code hl_define" href="../../dc/d25/common_2Configuration_2Config_8h.html#a7236988e98bdd405bf435a029b70a26f">sConfigMgr</a>-&gt;GetKeysByString(<span class="stringliteral">&quot;Logger.&quot;</span>);</div>
+<div class="line"><span class="lineno">  209</span>    <span class="keywordflow">for</span> (std::string <span class="keyword">const</span>&amp; loggerName : keys)</div>
+<div class="line"><span class="lineno">  210</span>    {</div>
+<div class="line"><span class="lineno">  211</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#ad86e5e34ed5c40bf22467bd33c90c69a">CreateLoggerFromConfig</a>(loggerName);</div>
+<div class="line"><span class="lineno">  212</span>    }</div>
+<div class="line"><span class="lineno">  213</span> </div>
+<div class="line"><span class="lineno">  214</span>    <span class="comment">// Bad config configuration, creating default config</span></div>
+<div class="line"><span class="lineno">  215</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(<a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>) == <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end())</div>
+<div class="line"><span class="lineno">  216</span>    {</div>
+<div class="line"><span class="lineno">  217</span>        fmt::print(stderr, <span class="stringliteral">&quot;Wrong Loggers configuration. Review your Logger config section.\n&quot;</span></div>
+<div class="line"><span class="lineno">  218</span>                        <span class="stringliteral">&quot;Creating default loggers [root (Error), server (Info)] to console\n&quot;</span>);</div>
+<div class="line"><span class="lineno">  219</span> </div>
+<div class="line"><span class="lineno">  220</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#ad836545209976c5bf2e028f7036c68a6">Close</a>(); <span class="comment">// Clean any Logger or Appender created</span></div>
+<div class="line"><span class="lineno">  221</span> </div>
+<div class="line"><span class="lineno">  222</span>        <a class="code hl_class" href="../../d6/d41/classAppenderConsole.html">AppenderConsole</a>* appender = <span class="keyword">new</span> <a class="code hl_class" href="../../d6/d41/classAppenderConsole.html">AppenderConsole</a>(<a class="code hl_function" href="../../d0/d77/classLog.html#a20f1c9877dbe19a75a46d756757d3fc2">NextAppenderId</a>(), <span class="stringliteral">&quot;Console&quot;</span>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a538b2b6e011479d408ecd2be0f6d6177">LOG_LEVEL_DEBUG</a>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#a94c1c25ceab6db205eb6a5d5a2e0e803a184efa87bd2e31eb7cbcb9d9d9da282b">APPENDER_FLAGS_NONE</a>, {});</div>
+<div class="line"><span class="lineno">  223</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>[appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>()].reset(appender);</div>
+<div class="line"><span class="lineno">  224</span> </div>
+<div class="line"><span class="lineno">  225</span>        <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>* rootLogger = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>(<a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a99c1e5c8e6d557f3993b9ab54a0107f4">LOG_LEVEL_WARN</a>);</div>
+<div class="line"><span class="lineno">  226</span>        rootLogger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#aabacae0a84994e5567f9c87829909fdd">addAppender</a>(appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>(), appender);</div>
+<div class="line"><span class="lineno">  227</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>[<a class="code hl_define" href="../../d1/d45/Log_8h.html#a6f9b401329ff7cf191e6b1801caeb441">LOGGER_ROOT</a>].reset(rootLogger);</div>
+<div class="line"><span class="lineno">  228</span> </div>
+<div class="line"><span class="lineno">  229</span>        <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>* serverLogger = <span class="keyword">new</span> <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a>(<span class="stringliteral">&quot;server&quot;</span>, <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781aedee1e3159bfe7d918b6e29873c5aee4">LOG_LEVEL_INFO</a>);</div>
+<div class="line"><span class="lineno">  230</span>        serverLogger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#aabacae0a84994e5567f9c87829909fdd">addAppender</a>(appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#a643046505390b3988572c53051d7d4c1">getId</a>(), appender);</div>
+<div class="line"><span class="lineno">  231</span>        <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>[<span class="stringliteral">&quot;server&quot;</span>].reset(serverLogger);</div>
+<div class="line"><span class="lineno">  232</span> </div>
+<div class="line"><span class="lineno">  233</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#af5530216bf1f1c40546e0dcda2794c1f">RecomputeHighestLogLevel</a>();</div>
+<div class="line"><span class="lineno">  234</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  235</span>    }</div>
+<div class="line"><span class="lineno">  236</span>}</div>
 <div class="ttc" id="aLogCommon_8h_html_ad26ed09e30f81a5d2172b4793a3f2781a538b2b6e011479d408ecd2be0f6d6177"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a538b2b6e011479d408ecd2be0f6d6177">LOG_LEVEL_DEBUG</a></div><div class="ttdeci">@ LOG_LEVEL_DEBUG</div><div class="ttdef"><b>Definition</b> LogCommon.h:31</div></div>
 <div class="ttc" id="aLogCommon_8h_html_ad26ed09e30f81a5d2172b4793a3f2781a99c1e5c8e6d557f3993b9ab54a0107f4"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a99c1e5c8e6d557f3993b9ab54a0107f4">LOG_LEVEL_WARN</a></div><div class="ttdeci">@ LOG_LEVEL_WARN</div><div class="ttdef"><b>Definition</b> LogCommon.h:29</div></div>
 <div class="ttc" id="aclassAppenderConsole_html"><div class="ttname"><a href="../../d6/d41/classAppenderConsole.html">AppenderConsole</a></div><div class="ttdef"><b>Definition</b> AppenderConsole.h:46</div></div>
-<div class="ttc" id="aclassLog_html_af5530216bf1f1c40546e0dcda2794c1f"><div class="ttname"><a href="../../d0/d77/classLog.html#af5530216bf1f1c40546e0dcda2794c1f">Log::RecomputeHighestLogLevel</a></div><div class="ttdeci">void RecomputeHighestLogLevel()</div><div class="ttdef"><b>Definition</b> Log.cpp:281</div></div>
+<div class="ttc" id="aclassLog_html_af5530216bf1f1c40546e0dcda2794c1f"><div class="ttname"><a href="../../d0/d77/classLog.html#af5530216bf1f1c40546e0dcda2794c1f">Log::RecomputeHighestLogLevel</a></div><div class="ttdeci">void RecomputeHighestLogLevel()</div><div class="ttdef"><b>Definition</b> Log.cpp:291</div></div>
 <div class="ttc" id="aclassLogger_html"><div class="ttname"><a href="../../db/d67/classLogger.html">Logger</a></div><div class="ttdef"><b>Definition</b> Logger.h:31</div></div>
 <div class="ttc" id="aclassLogger_html_aabacae0a84994e5567f9c87829909fdd"><div class="ttname"><a href="../../db/d67/classLogger.html#aabacae0a84994e5567f9c87829909fdd">Logger::addAppender</a></div><div class="ttdeci">void addAppender(uint8 type, Appender *appender)</div><div class="ttdef"><b>Definition</b> Logger.cpp:34</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">Logger::addAppender()</a>, <a class="el" href="../../#l00052">APPENDER_FLAGS_NONE</a>, <a class="el" href="../../#l00140">appenders</a>, <a class="el" href="../../#l00333">Close()</a>, <a class="el" href="../../#l00129">CreateLoggerFromConfig()</a>, <a class="el" href="../../#l00026">Appender::getId()</a>, <a class="el" href="../../#l00031">LOG_LEVEL_DEBUG</a>, <a class="el" href="../../#l00030">LOG_LEVEL_INFO</a>, <a class="el" href="../../#l00029">LOG_LEVEL_WARN</a>, <a class="el" href="../../#l00043">LOGGER_ROOT</a>, <a class="el" href="../../#l00141">loggers</a>, <a class="el" href="../../#l00049">NextAppenderId()</a>, <a class="el" href="../../#l00281">RecomputeHighestLogLevel()</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00034">Logger::addAppender()</a>, <a class="el" href="../../#l00052">APPENDER_FLAGS_NONE</a>, <a class="el" href="../../#l00142">appenders</a>, <a class="el" href="../../#l00343">Close()</a>, <a class="el" href="../../#l00134">CreateLoggerFromConfig()</a>, <a class="el" href="../../#l00026">Appender::getId()</a>, <a class="el" href="../../#l00031">LOG_LEVEL_DEBUG</a>, <a class="el" href="../../#l00030">LOG_LEVEL_INFO</a>, <a class="el" href="../../#l00029">LOG_LEVEL_WARN</a>, <a class="el" href="../../#l00043">LOGGER_ROOT</a>, <a class="el" href="../../#l00143">loggers</a>, <a class="el" href="../../#l00049">NextAppenderId()</a>, <a class="el" href="../../#l00291">RecomputeHighestLogLevel()</a>, and <a class="el" href="../../#l00093">sConfigMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00388">LoadFromConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00398">LoadFromConfig()</a>.</p>
 
 </div>
 </div>
@@ -1360,24 +1436,24 @@ template&lt;typename... Args&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  282</span>{</div>
-<div class="line"><span class="lineno">  283</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> highest = <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a>;</div>
-<div class="line"><span class="lineno">  284</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [name, logger] : <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>)</div>
-<div class="line"><span class="lineno">  285</span>    {</div>
-<div class="line"><span class="lineno">  286</span>        <span class="keywordflow">if</span> (!logger)</div>
-<div class="line"><span class="lineno">  287</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  288</span> </div>
-<div class="line"><span class="lineno">  289</span>        <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> level = logger-&gt;getLogLevel();</div>
-<div class="line"><span class="lineno">  290</span>        <span class="keywordflow">if</span> (level != <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a> &amp;&amp; level &gt; highest)</div>
-<div class="line"><span class="lineno">  291</span>            highest = level;</div>
-<div class="line"><span class="lineno">  292</span>    }</div>
-<div class="line"><span class="lineno">  293</span> </div>
-<div class="line"><span class="lineno">  294</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.store(highest, std::memory_order_release);</div>
-<div class="line"><span class="lineno">  295</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  292</span>{</div>
+<div class="line"><span class="lineno">  293</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> highest = <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a>;</div>
+<div class="line"><span class="lineno">  294</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [name, logger] : <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>)</div>
+<div class="line"><span class="lineno">  295</span>    {</div>
+<div class="line"><span class="lineno">  296</span>        <span class="keywordflow">if</span> (!logger)</div>
+<div class="line"><span class="lineno">  297</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  298</span> </div>
+<div class="line"><span class="lineno">  299</span>        <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> level = logger-&gt;getLogLevel();</div>
+<div class="line"><span class="lineno">  300</span>        <span class="keywordflow">if</span> (level != <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a> &amp;&amp; level &gt; highest)</div>
+<div class="line"><span class="lineno">  301</span>            highest = level;</div>
+<div class="line"><span class="lineno">  302</span>    }</div>
+<div class="line"><span class="lineno">  303</span> </div>
+<div class="line"><span class="lineno">  304</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.store(highest, std::memory_order_release);</div>
+<div class="line"><span class="lineno">  305</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, and <a class="el" href="../../#l00141">loggers</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00034">_highestLogLevel</a>, <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>, and <a class="el" href="../../#l00143">loggers</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00196">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00297">SetLogLevel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00206">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00307">SetLogLevel()</a>.</p>
 
 </div>
 </div>
@@ -1405,10 +1481,10 @@ template&lt;class AppenderImpl &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  115</span>    {</div>
-<div class="line"><span class="lineno">  116</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#abd592c7fc6941bd1e431c98d8788ae55">RegisterAppender</a>(AppenderImpl::type, &amp;CreateAppender&lt;AppenderImpl&gt;);</div>
-<div class="line"><span class="lineno">  117</span>    }</div>
-<div class="ttc" id="aclassLog_html_abd592c7fc6941bd1e431c98d8788ae55"><div class="ttname"><a href="../../d0/d77/classLog.html#abd592c7fc6941bd1e431c98d8788ae55">Log::RegisterAppender</a></div><div class="ttdeci">void RegisterAppender()</div><div class="ttdef"><b>Definition</b> Log.h:114</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  117</span>    {</div>
+<div class="line"><span class="lineno">  118</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#abd592c7fc6941bd1e431c98d8788ae55">RegisterAppender</a>(AppenderImpl::type, &amp;CreateAppender&lt;AppenderImpl&gt;);</div>
+<div class="line"><span class="lineno">  119</span>    }</div>
+<div class="ttc" id="aclassLog_html_abd592c7fc6941bd1e431c98d8788ae55"><div class="ttname"><a href="../../d0/d77/classLog.html#abd592c7fc6941bd1e431c98d8788ae55">Log::RegisterAppender</a></div><div class="ttdeci">void RegisterAppender()</div><div class="ttdef"><b>Definition</b> Log.h:116</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1445,14 +1521,14 @@ template&lt;class AppenderImpl &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  229</span>{</div>
-<div class="line"><span class="lineno">  230</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.find(index);</div>
-<div class="line"><span class="lineno">  231</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(itr == <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.end());</div>
-<div class="line"><span class="lineno">  232</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>[index] = appenderCreateFn;</div>
-<div class="line"><span class="lineno">  233</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  239</span>{</div>
+<div class="line"><span class="lineno">  240</span>    <span class="keyword">auto</span> itr = <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.find(index);</div>
+<div class="line"><span class="lineno">  241</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(itr == <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>.end());</div>
+<div class="line"><span class="lineno">  242</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#aea6024bb1b054aef15a7851238721d24">appenderFactory</a>[index] = appenderCreateFn;</div>
+<div class="line"><span class="lineno">  243</span>}</div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00139">appenderFactory</a>, and <a class="el" href="../../#l00068">ASSERT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00141">appenderFactory</a>, and <a class="el" href="../../#l00068">ASSERT</a>.</p>
 
 </div>
 </div>
@@ -1487,35 +1563,35 @@ template&lt;class AppenderImpl &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  298</span>{</div>
-<div class="line"><span class="lineno">  299</span>    <span class="keywordflow">if</span> (newLeveli &lt; 0 || newLeveli &gt; <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a02115b12f9d2c08405f3ea32fb8dea7d">NUM_ENABLED_LOG_LEVELS</a>)</div>
-<div class="line"><span class="lineno">  300</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  301</span> </div>
-<div class="line"><span class="lineno">  302</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> newLevel = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a>(newLeveli);</div>
-<div class="line"><span class="lineno">  303</span> </div>
-<div class="line"><span class="lineno">  304</span>    <span class="keywordflow">if</span> (isLogger)</div>
-<div class="line"><span class="lineno">  305</span>    {</div>
-<div class="line"><span class="lineno">  306</span>        <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(name);</div>
-<div class="line"><span class="lineno">  307</span>        <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end() || !it-&gt;second)</div>
-<div class="line"><span class="lineno">  308</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  309</span> </div>
-<div class="line"><span class="lineno">  310</span>        it-&gt;second-&gt;setLogLevel(newLevel);</div>
-<div class="line"><span class="lineno">  311</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#af5530216bf1f1c40546e0dcda2794c1f">RecomputeHighestLogLevel</a>();</div>
-<div class="line"><span class="lineno">  312</span>    }</div>
-<div class="line"><span class="lineno">  313</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  314</span>    {</div>
-<div class="line"><span class="lineno">  315</span>        <a class="code hl_class" href="../../d9/d13/classAppender.html">Appender</a>* appender = <a class="code hl_function" href="../../d0/d77/classLog.html#adda18599ad1bf5315c532ffa55df7562">GetAppenderByName</a>(name);</div>
-<div class="line"><span class="lineno">  316</span>        <span class="keywordflow">if</span> (!appender)</div>
-<div class="line"><span class="lineno">  317</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  318</span> </div>
-<div class="line"><span class="lineno">  319</span>        appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#ae6c4e7120a54b7069e157fe9a397d455">setLogLevel</a>(newLevel);</div>
-<div class="line"><span class="lineno">  320</span>    }</div>
-<div class="line"><span class="lineno">  321</span> </div>
-<div class="line"><span class="lineno">  322</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  323</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  308</span>{</div>
+<div class="line"><span class="lineno">  309</span>    <span class="keywordflow">if</span> (newLeveli &lt; 0 || newLeveli &gt; <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781a02115b12f9d2c08405f3ea32fb8dea7d">NUM_ENABLED_LOG_LEVELS</a>)</div>
+<div class="line"><span class="lineno">  310</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  311</span> </div>
+<div class="line"><span class="lineno">  312</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> newLevel = <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a>(newLeveli);</div>
+<div class="line"><span class="lineno">  313</span> </div>
+<div class="line"><span class="lineno">  314</span>    <span class="keywordflow">if</span> (isLogger)</div>
+<div class="line"><span class="lineno">  315</span>    {</div>
+<div class="line"><span class="lineno">  316</span>        <span class="keyword">auto</span> it = <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.find(name);</div>
+<div class="line"><span class="lineno">  317</span>        <span class="keywordflow">if</span> (it == <a class="code hl_variable" href="../../d0/d77/classLog.html#afa1605eddcb574cfc9fa694e747c4ac2">loggers</a>.end() || !it-&gt;second)</div>
+<div class="line"><span class="lineno">  318</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  319</span> </div>
+<div class="line"><span class="lineno">  320</span>        it-&gt;second-&gt;setLogLevel(newLevel);</div>
+<div class="line"><span class="lineno">  321</span>        <a class="code hl_function" href="../../d0/d77/classLog.html#af5530216bf1f1c40546e0dcda2794c1f">RecomputeHighestLogLevel</a>();</div>
+<div class="line"><span class="lineno">  322</span>    }</div>
+<div class="line"><span class="lineno">  323</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  324</span>    {</div>
+<div class="line"><span class="lineno">  325</span>        <a class="code hl_class" href="../../d9/d13/classAppender.html">Appender</a>* appender = <a class="code hl_function" href="../../d0/d77/classLog.html#adda18599ad1bf5315c532ffa55df7562">GetAppenderByName</a>(name);</div>
+<div class="line"><span class="lineno">  326</span>        <span class="keywordflow">if</span> (!appender)</div>
+<div class="line"><span class="lineno">  327</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  328</span> </div>
+<div class="line"><span class="lineno">  329</span>        appender-&gt;<a class="code hl_function" href="../../d9/d13/classAppender.html#ae6c4e7120a54b7069e157fe9a397d455">setLogLevel</a>(newLevel);</div>
+<div class="line"><span class="lineno">  330</span>    }</div>
+<div class="line"><span class="lineno">  331</span> </div>
+<div class="line"><span class="lineno">  332</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  333</span>}</div>
 <div class="ttc" id="aclassAppender_html_ae6c4e7120a54b7069e157fe9a397d455"><div class="ttname"><a href="../../d9/d13/classAppender.html#ae6c4e7120a54b7069e157fe9a397d455">Appender::setLogLevel</a></div><div class="ttdeci">void setLogLevel(LogLevel)</div><div class="ttdef"><b>Definition</b> Appender.cpp:46</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00141">loggers</a>, <a class="el" href="../../#l00034">NUM_ENABLED_LOG_LEVELS</a>, <a class="el" href="../../#l00281">RecomputeHighestLogLevel()</a>, and <a class="el" href="../../#l00046">Appender::setLogLevel()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00143">loggers</a>, <a class="el" href="../../#l00034">NUM_ENABLED_LOG_LEVELS</a>, <a class="el" href="../../#l00291">RecomputeHighestLogLevel()</a>, and <a class="el" href="../../#l00046">Appender::setLogLevel()</a>.</p>
 
 </div>
 </div>
@@ -1534,15 +1610,15 @@ template&lt;class AppenderImpl &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  326</span>{</div>
-<div class="line"><span class="lineno">  327</span>    <span class="keywordflow">for</span> (std::pair&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> <span class="keyword">const</span>, std::unique_ptr&lt;Appender&gt;&gt;&amp; appender : <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>)</div>
-<div class="line"><span class="lineno">  328</span>    {</div>
-<div class="line"><span class="lineno">  329</span>        appender.second-&gt;setRealmId(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  330</span>    }</div>
-<div class="line"><span class="lineno">  331</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  336</span>{</div>
+<div class="line"><span class="lineno">  337</span>    <span class="keywordflow">for</span> (std::pair&lt;<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a> <span class="keyword">const</span>, std::unique_ptr&lt;Appender&gt;&gt;&amp; appender : <a class="code hl_variable" href="../../d0/d77/classLog.html#a589c40e90cd9ed521b525fd42010d33d">appenders</a>)</div>
+<div class="line"><span class="lineno">  338</span>    {</div>
+<div class="line"><span class="lineno">  339</span>        appender.second-&gt;setRealmId(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  340</span>    }</div>
+<div class="line"><span class="lineno">  341</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00140">appenders</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00142">appenders</a>.</p>
 
 </div>
 </div>
@@ -1560,12 +1636,12 @@ template&lt;class AppenderImpl &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  383</span>{</div>
-<div class="line"><span class="lineno">  384</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">_strand</a>.reset();</div>
-<div class="line"><span class="lineno">  385</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a> = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  386</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  393</span>{</div>
+<div class="line"><span class="lineno">  394</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">_strand</a>.reset();</div>
+<div class="line"><span class="lineno">  395</span>    <a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  396</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_ioContext</a>, and <a class="el" href="../../#l00149">_strand</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00150">_ioContext</a>, and <a class="el" href="../../#l00151">_strand</a>.</p>
 
 </div>
 </div>
@@ -1602,13 +1678,13 @@ template&lt;class AppenderImpl &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   87</span>    {</div>
-<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">if</span> (level &gt; <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.load(std::memory_order_relaxed))</div>
-<div class="line"><span class="lineno">   89</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">   90</span> </div>
-<div class="line"><span class="lineno">   91</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/d77/classLog.html#aa47d36d66612719f19ce702530db4d45">ShouldLogImpl</a>(type, level);</div>
-<div class="line"><span class="lineno">   92</span>    }</div>
-<div class="ttc" id="aclassLog_html_aa47d36d66612719f19ce702530db4d45"><div class="ttname"><a href="../../d0/d77/classLog.html#aa47d36d66612719f19ce702530db4d45">Log::ShouldLogImpl</a></div><div class="ttdeci">bool ShouldLogImpl(std::string_view type, LogLevel level) const</div><div class="ttdef"><b>Definition</b> Log.cpp:340</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   89</span>    {</div>
+<div class="line"><span class="lineno">   90</span>        <span class="keywordflow">if</span> (level &gt; <a class="code hl_variable" href="../../d0/d77/classLog.html#a245ff4745d7d0c670706a7d251d4cf36">_highestLogLevel</a>.load(std::memory_order_relaxed))</div>
+<div class="line"><span class="lineno">   91</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   92</span> </div>
+<div class="line"><span class="lineno">   93</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="../../d0/d77/classLog.html#aa47d36d66612719f19ce702530db4d45">ShouldLogImpl</a>(type, level);</div>
+<div class="line"><span class="lineno">   94</span>    }</div>
+<div class="ttc" id="aclassLog_html_aa47d36d66612719f19ce702530db4d45"><div class="ttname"><a href="../../d0/d77/classLog.html#aa47d36d66612719f19ce702530db4d45">Log::ShouldLogImpl</a></div><div class="ttdeci">bool ShouldLogImpl(std::string_view type, LogLevel level) const</div><div class="ttdef"><b>Definition</b> Log.cpp:350</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -1645,18 +1721,18 @@ template&lt;class AppenderImpl &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  341</span>{</div>
-<div class="line"><span class="lineno">  342</span>    <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a> <span class="keyword">const</span>* logger = <a class="code hl_function" href="../../d0/d77/classLog.html#a5fd7ad7663f3709603bc61efe0723d0d">GetLoggerByType</a>(type);</div>
-<div class="line"><span class="lineno">  343</span>    <span class="keywordflow">if</span> (!logger)</div>
-<div class="line"><span class="lineno">  344</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  345</span> </div>
-<div class="line"><span class="lineno">  346</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> logLevel = logger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#aba945b0f037b7de27976d3a6e1a0fbbd">getLogLevel</a>();</div>
-<div class="line"><span class="lineno">  347</span>    <span class="keywordflow">return</span> logLevel != <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a> &amp;&amp; logLevel &gt;= level;</div>
-<div class="line"><span class="lineno">  348</span>}</div>
-<div class="ttc" id="aclassLog_html_a5fd7ad7663f3709603bc61efe0723d0d"><div class="ttname"><a href="../../d0/d77/classLog.html#a5fd7ad7663f3709603bc61efe0723d0d">Log::GetLoggerByType</a></div><div class="ttdeci">Logger const * GetLoggerByType(std::string_view type) const</div><div class="ttdef"><b>Definition</b> Log.cpp:258</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  351</span>{</div>
+<div class="line"><span class="lineno">  352</span>    <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a> <span class="keyword">const</span>* logger = <a class="code hl_function" href="../../d0/d77/classLog.html#a5fd7ad7663f3709603bc61efe0723d0d">GetLoggerByType</a>(type);</div>
+<div class="line"><span class="lineno">  353</span>    <span class="keywordflow">if</span> (!logger)</div>
+<div class="line"><span class="lineno">  354</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  355</span> </div>
+<div class="line"><span class="lineno">  356</span>    <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> logLevel = logger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#aba945b0f037b7de27976d3a6e1a0fbbd">getLogLevel</a>();</div>
+<div class="line"><span class="lineno">  357</span>    <span class="keywordflow">return</span> logLevel != <a class="code hl_enumvalue" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781ae44988e4cdc992741e4a39b3734e1f61">LOG_LEVEL_DISABLED</a> &amp;&amp; logLevel &gt;= level;</div>
+<div class="line"><span class="lineno">  358</span>}</div>
+<div class="ttc" id="aclassLog_html_a5fd7ad7663f3709603bc61efe0723d0d"><div class="ttname"><a href="../../d0/d77/classLog.html#a5fd7ad7663f3709603bc61efe0723d0d">Log::GetLoggerByType</a></div><div class="ttdeci">Logger const * GetLoggerByType(std::string_view type) const</div><div class="ttdef"><b>Definition</b> Log.cpp:268</div></div>
 <div class="ttc" id="aclassLogger_html_aba945b0f037b7de27976d3a6e1a0fbbd"><div class="ttname"><a href="../../db/d67/classLogger.html#aba945b0f037b7de27976d3a6e1a0fbbd">Logger::getLogLevel</a></div><div class="ttdeci">LogLevel getLogLevel() const</div><div class="ttdef"><b>Definition</b> Logger.cpp:29</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00258">GetLoggerByType()</a>, <a class="el" href="../../#l00029">Logger::getLogLevel()</a>, and <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00268">GetLoggerByType()</a>, <a class="el" href="../../#l00029">Logger::getLogLevel()</a>, and <a class="el" href="../../#l00026">LOG_LEVEL_DISABLED</a>.</p>
 
 </div>
 </div>
@@ -1683,23 +1759,23 @@ template&lt;class AppenderImpl &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  246</span>{</div>
-<div class="line"><span class="lineno">  247</span>    <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a> <span class="keyword">const</span>* logger = <a class="code hl_function" href="../../d0/d77/classLog.html#a5fd7ad7663f3709603bc61efe0723d0d">GetLoggerByType</a>(msg-&gt;type);</div>
-<div class="line"><span class="lineno">  248</span> </div>
-<div class="line"><span class="lineno">  249</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a>)</div>
-<div class="line"><span class="lineno">  250</span>    {</div>
-<div class="line"><span class="lineno">  251</span>        std::shared_ptr&lt;LogOperation&gt; logOperation = std::make_shared&lt;LogOperation&gt;(logger, std::move(msg));</div>
-<div class="line"><span class="lineno">  252</span>        <a class="code hl_function" href="../../d5/d2c/namespaceAcore_1_1Asio.html#ac437e3511a92ead72c7d3c1f6004daaf">Acore::Asio::post</a>(*<a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a>, Acore::Asio::bind_executor(*<a class="code hl_variable" href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">_strand</a>, [logOperation]() { logOperation-&gt;call(); }));</div>
-<div class="line"><span class="lineno">  253</span>    }</div>
-<div class="line"><span class="lineno">  254</span>    <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  255</span>        logger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#a3627f98e8676ee7b68a34a4d9439082e">write</a>(msg.get());</div>
-<div class="line"><span class="lineno">  256</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  256</span>{</div>
+<div class="line"><span class="lineno">  257</span>    <a class="code hl_class" href="../../db/d67/classLogger.html">Logger</a> <span class="keyword">const</span>* logger = <a class="code hl_function" href="../../d0/d77/classLog.html#a5fd7ad7663f3709603bc61efe0723d0d">GetLoggerByType</a>(msg-&gt;type);</div>
+<div class="line"><span class="lineno">  258</span> </div>
+<div class="line"><span class="lineno">  259</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a>)</div>
+<div class="line"><span class="lineno">  260</span>    {</div>
+<div class="line"><span class="lineno">  261</span>        std::shared_ptr&lt;LogOperation&gt; logOperation = std::make_shared&lt;LogOperation&gt;(logger, std::move(msg));</div>
+<div class="line"><span class="lineno">  262</span>        <a class="code hl_function" href="../../d5/d2c/namespaceAcore_1_1Asio.html#ac437e3511a92ead72c7d3c1f6004daaf">Acore::Asio::post</a>(*<a class="code hl_variable" href="../../d0/d77/classLog.html#adec17b0dcf06807dd40a91f0eca4b8a4">_ioContext</a>, Acore::Asio::bind_executor(*<a class="code hl_variable" href="../../d0/d77/classLog.html#ad8eddd3d71d1a145d05c2fd45316d795">_strand</a>, [logOperation]() { logOperation-&gt;call(); }));</div>
+<div class="line"><span class="lineno">  263</span>    }</div>
+<div class="line"><span class="lineno">  264</span>    <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  265</span>        logger-&gt;<a class="code hl_function" href="../../db/d67/classLogger.html#a3627f98e8676ee7b68a34a4d9439082e">write</a>(msg.get());</div>
+<div class="line"><span class="lineno">  266</span>}</div>
 <div class="ttc" id="aclassLogger_html_a3627f98e8676ee7b68a34a4d9439082e"><div class="ttname"><a href="../../db/d67/classLogger.html#a3627f98e8676ee7b68a34a4d9439082e">Logger::write</a></div><div class="ttdeci">void write(LogMessage *message) const</div><div class="ttdef"><b>Definition</b> Logger.cpp:49</div></div>
 <div class="ttc" id="anamespaceAcore_1_1Asio_html_ac437e3511a92ead72c7d3c1f6004daaf"><div class="ttname"><a href="../../d5/d2c/namespaceAcore_1_1Asio.html#ac437e3511a92ead72c7d3c1f6004daaf">Acore::Asio::post</a></div><div class="ttdeci">decltype(auto) post(IoContextBaseNamespace::IoContextBase &amp;ioContext, T &amp;&amp;t)</div><div class="ttdef"><b>Definition</b> IoContext.h:48</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00148">_ioContext</a>, <a class="el" href="../../#l00149">_strand</a>, <a class="el" href="../../#l00258">GetLoggerByType()</a>, <a class="el" href="../../#l00048">Acore::Asio::post()</a>, and <a class="el" href="../../#l00049">Logger::write()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00150">_ioContext</a>, <a class="el" href="../../#l00151">_strand</a>, <a class="el" href="../../#l00268">GetLoggerByType()</a>, <a class="el" href="../../#l00048">Acore::Asio::post()</a>, and <a class="el" href="../../#l00049">Logger::write()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00240">_outCommand()</a>, and <a class="el" href="../../#l00235">_outMessage()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00250">_outCommand()</a>, and <a class="el" href="../../#l00245">_outMessage()</a>.</p>
 
 </div>
 </div>
@@ -1724,7 +1800,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00333">Close()</a>, <a class="el" href="../../#l00129">CreateLoggerFromConfig()</a>, <a class="el" href="../../#l00036">Log()</a>, and <a class="el" href="../../#l00281">RecomputeHighestLogLevel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00343">Close()</a>, <a class="el" href="../../#l00142">CreateLoggerFromConfigLine()</a>, <a class="el" href="../../#l00036">Log()</a>, and <a class="el" href="../../#l00291">RecomputeHighestLogLevel()</a>.</p>
 
 </div>
 </div>
@@ -1748,7 +1824,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00371">Initialize()</a>, <a class="el" href="../../#l00382">SetSynchronous()</a>, and <a class="el" href="../../#l00245">write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00381">Initialize()</a>, <a class="el" href="../../#l00392">SetSynchronous()</a>, and <a class="el" href="../../#l00255">write()</a>.</p>
 
 </div>
 </div>
@@ -1772,7 +1848,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00371">Initialize()</a>, <a class="el" href="../../#l00382">SetSynchronous()</a>, and <a class="el" href="../../#l00245">write()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00381">Initialize()</a>, <a class="el" href="../../#l00392">SetSynchronous()</a>, and <a class="el" href="../../#l00255">write()</a>.</p>
 
 </div>
 </div>
@@ -1796,7 +1872,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00065">CreateAppenderFromConfig()</a>, and <a class="el" href="../../#l00228">RegisterAppender()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00073">CreateAppenderFromConfigLine()</a>, and <a class="el" href="../../#l00238">RegisterAppender()</a>.</p>
 
 </div>
 </div>
@@ -1820,7 +1896,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00388">LoadFromConfig()</a>, and <a class="el" href="../../#l00049">NextAppenderId()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00398">LoadFromConfig()</a>, and <a class="el" href="../../#l00049">NextAppenderId()</a>.</p>
 
 </div>
 </div>
@@ -1844,7 +1920,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00333">Close()</a>, <a class="el" href="../../#l00065">CreateAppenderFromConfig()</a>, <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00196">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00325">SetRealmId()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00343">Close()</a>, <a class="el" href="../../#l00073">CreateAppenderFromConfigLine()</a>, <a class="el" href="../../#l00054">GetAppenderByName()</a>, <a class="el" href="../../#l00206">ReadLoggersFromConfig()</a>, and <a class="el" href="../../#l00335">SetRealmId()</a>.</p>
 
 </div>
 </div>
@@ -1868,7 +1944,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00333">Close()</a>, <a class="el" href="../../#l00129">CreateLoggerFromConfig()</a>, <a class="el" href="../../#l00258">GetLoggerByType()</a>, <a class="el" href="../../#l00356">LoadAdditionalFromConfig()</a>, <a class="el" href="../../#l00196">ReadLoggersFromConfig()</a>, <a class="el" href="../../#l00281">RecomputeHighestLogLevel()</a>, and <a class="el" href="../../#l00297">SetLogLevel()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00343">Close()</a>, <a class="el" href="../../#l00142">CreateLoggerFromConfigLine()</a>, <a class="el" href="../../#l00268">GetLoggerByType()</a>, <a class="el" href="../../#l00366">LoadAdditionalFromConfig()</a>, <a class="el" href="../../#l00206">ReadLoggersFromConfig()</a>, <a class="el" href="../../#l00291">RecomputeHighestLogLevel()</a>, and <a class="el" href="../../#l00307">SetLogLevel()</a>.</p>
 
 </div>
 </div>
@@ -1892,7 +1968,7 @@ template&lt;class AppenderImpl &gt; </div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00388">LoadFromConfig()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00398">LoadFromConfig()</a>.</p>
 
 </div>
 </div>
@@ -1930,7 +2006,7 @@ template&lt;class AppenderImpl &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../d0/d77/classLog.html">Log</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:07 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:25 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

@@ -356,13 +356,13 @@ Functions</h2></td></tr>
 <div class="line">                <a class="code hl_define" href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a>-&gt;outMessage(filterType__, logLevel__, __VA_ARGS__);                      \</div>
 <div class="line">        } <span class="keywordflow">while</span> (0)</div>
 <div class="ttc" id="aLogCommon_8h_html_ad26ed09e30f81a5d2172b4793a3f2781"><div class="ttname"><a href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a></div><div class="ttdeci">LogLevel</div><div class="ttdef"><b>Definition</b> LogCommon.h:25</div></div>
-<div class="ttc" id="aLog_8h_html_ab5487500f5b4b12072043104b916d582"><div class="ttname"><a href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a></div><div class="ttdeci">#define sLog</div><div class="ttdef"><b>Definition</b> Log.h:152</div></div>
-<div class="ttc" id="aclassLog_html_aa1db1e592e3c4296618953e36bb50b90"><div class="ttname"><a href="../../d0/d77/classLog.html#aa1db1e592e3c4296618953e36bb50b90">Log::GetHighestLogLevel</a></div><div class="ttdeci">static LogLevel GetHighestLogLevel()</div><div class="ttdef"><b>Definition</b> Log.h:84</div></div>
-</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  159</span>        {                                                                                     \</div>
-<div class="line"><span class="lineno">  160</span>            <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> logLevel__ = level__;                                              \</div>
-<div class="line"><span class="lineno">  161</span>            if (logLevel__ &lt;= <a class="code hl_function" href="../../d0/d77/classLog.html#aa1db1e592e3c4296618953e36bb50b90">Log::GetHighestLogLevel</a>() &amp;&amp; <a class="code hl_define" href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a>-&gt;ShouldLog(filterType__, logLevel__)) \</div>
-<div class="line"><span class="lineno">  162</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a>-&gt;outMessage(filterType__, logLevel__, __VA_ARGS__);                      \</div>
-<div class="line"><span class="lineno">  163</span>        } <span class="keywordflow">while</span> (0)</div>
+<div class="ttc" id="aLog_8h_html_ab5487500f5b4b12072043104b916d582"><div class="ttname"><a href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a></div><div class="ttdeci">#define sLog</div><div class="ttdef"><b>Definition</b> Log.h:154</div></div>
+<div class="ttc" id="aclassLog_html_aa1db1e592e3c4296618953e36bb50b90"><div class="ttname"><a href="../../d0/d77/classLog.html#aa1db1e592e3c4296618953e36bb50b90">Log::GetHighestLogLevel</a></div><div class="ttdeci">static LogLevel GetHighestLogLevel()</div><div class="ttdef"><b>Definition</b> Log.h:86</div></div>
+</div><!-- fragment --><div class="fragment"><div class="line"><span class="lineno">  161</span>        {                                                                                     \</div>
+<div class="line"><span class="lineno">  162</span>            <a class="code hl_enumeration" href="../../de/deb/LogCommon_8h.html#ad26ed09e30f81a5d2172b4793a3f2781">LogLevel</a> <span class="keyword">const</span> logLevel__ = level__;                                              \</div>
+<div class="line"><span class="lineno">  163</span>            if (logLevel__ &lt;= <a class="code hl_function" href="../../d0/d77/classLog.html#aa1db1e592e3c4296618953e36bb50b90">Log::GetHighestLogLevel</a>() &amp;&amp; <a class="code hl_define" href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a>-&gt;ShouldLog(filterType__, logLevel__)) \</div>
+<div class="line"><span class="lineno">  164</span>                <a class="code hl_define" href="../../d1/d45/Log_8h.html#ab5487500f5b4b12072043104b916d582">sLog</a>-&gt;outMessage(filterType__, logLevel__, __VA_ARGS__);                      \</div>
+<div class="line"><span class="lineno">  165</span>        } <span class="keywordflow">while</span> (0)</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -523,7 +523,7 @@ template&lt;class AppenderImpl &gt; </div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1070012e9e40376f8468ff0aa5b77c71.html">common</a></li><li class="navelem"><a class="el" href="../../dir_49d9b0eb8d4d4d09ace2afc83042ece5.html">Logging</a></li><li class="navelem"><a class="el" href="../../d1/d45/Log_8h.html">Log.h</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:46 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:01 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

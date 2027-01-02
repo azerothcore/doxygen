@@ -20,12 +20,13 @@ var classLootStore =
     [ "ReportUnusedIds", "d1/de0/classLootStore.html#af0fe6608310a123d70cc8221e65e4556", null ],
     [ "ResetConditions", "d1/de0/classLootStore.html#a4f258b3698a2a0a77a28b3b8a885e579", null ],
     [ "Verify", "d1/de0/classLootStore.html#afd0762a7391f530009b44bf6b4a3a3be", null ],
+    [ "FishingBobberTest", "d1/de0/classLootStore.html#a87ab38fbb79b0a15471b6d0c3f6c5e23", null ],
     [ "LootItemStorageTest", "d1/de0/classLootStore.html#aabb4ab67356b88211bccb462ff5bbb50", null ],
     [ "LootQuestReferenceTest", "d1/de0/classLootStore.html#a12b23408b50012b4234d9ee71bec5918", null ],
     [ "LootTemplateCollectItemIdsTest", "d1/de0/classLootStore.html#aa4842b8d406d71295c5bff2aaf0ab6dd", null ],
     [ "SpellExecuteLogTest", "d1/de0/classLootStore.html#a47f9f1a42ad71c3d43abff4c56cba90d", null ],
-    [ "m_entryName", "d1/de0/classLootStore.html#a2dc4594b3aa9d4737a785a3b47c559c5", null ],
-    [ "m_LootTemplates", "d1/de0/classLootStore.html#a58cf63357ad373aaf5866f5f2dcb23a8", null ],
-    [ "m_name", "d1/de0/classLootStore.html#aaae57f6cacb66f1024fa572cd6ba8003", null ],
-    [ "m_ratesAllowed", "d1/de0/classLootStore.html#a9edc9a356084a1395ca5367db91981bd", null ]
+    [ "_entryName", "d1/de0/classLootStore.html#a942abf5f183b56fdfec9ea2e8f4cca1b", null ],
+    [ "_lootTemplates", "d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b", null ],
+    [ "_name", "d1/de0/classLootStore.html#a55a65665d1854742aa2600ce99949898", null ],
+    [ "_ratesAllowed", "d1/de0/classLootStore.html#a990b5adb9e5f0388b4f273f414b52ec1", null ]
 ];

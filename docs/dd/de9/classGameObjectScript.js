@@ -2,7 +2,7 @@ var classGameObjectScript =
 [
     [ "GameObjectScript", "dd/de9/classGameObjectScript.html#a4a0f5552320f636cc645f32d7fb7801c", null ],
     [ "GetAI", "dd/de9/classGameObjectScript.html#a05492473fa28c0f7c80770aa3445ce4e", null ],
-    [ "GetDialogStatus", "dd/de9/classGameObjectScript.html#ac526fbe66b9b1e9edca51f9fd20a40b9", null ],
+    [ "GetDialogStatus", "dd/de9/classGameObjectScript.html#a2769c890eb4690fe2acb2108c9c6776e", null ],
     [ "IsDatabaseBound", "dd/de9/classGameObjectScript.html#a020e07dfd6e99b55bf5c8e56cfdd3948", null ],
     [ "OnDamaged", "dd/de9/classGameObjectScript.html#a2fb7d0f8f01ce083643bc0cb810fc612", null ],
     [ "OnDestroyed", "dd/de9/classGameObjectScript.html#a042676e98453494ab49bb90216755052", null ],

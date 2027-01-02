@@ -46,6 +46,7 @@ var classPathGenerator =
     [ "SetUseStraightPath", "d3/d93/classPathGenerator.html#af899ff75492f319fc08a385e852c6b3e", null ],
     [ "ShortenPathUntilDist", "d3/d93/classPathGenerator.html#a276eef917f78f0d5e2ae0cd94fc34fe5", null ],
     [ "UpdateFilter", "d3/d93/classPathGenerator.html#abdae88f9777b24f05ab043f7f26b7d56", null ],
+    [ "MapTerrainTest", "d3/d93/classPathGenerator.html#a9c5705863d3abfab1f414ba44752b490", null ],
     [ "_actualEndPosition", "d3/d93/classPathGenerator.html#a34a41798c1d0771a93d41731edae49c9", null ],
     [ "_corridorReuseCount", "d3/d93/classPathGenerator.html#a7c57726ff85eae3fa792043f2ef05b02", null ],
     [ "_endGroundZ", "d3/d93/classPathGenerator.html#a93af768a764df106163591d57611df7b", null ],

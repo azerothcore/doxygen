@@ -25,7 +25,7 @@ var classMovement_1_1MoveSplineInit =
     [ "SetVehicleExitVoluntary", "d4/d99/classMovement_1_1MoveSplineInit.html#a6ce89101edcd36616fb49f5df99454bc", null ],
     [ "SetVelocity", "d4/d99/classMovement_1_1MoveSplineInit.html#a53bd1a080c7d4f88ec9cb0944250ffeb", null ],
     [ "SetWalk", "d4/d99/classMovement_1_1MoveSplineInit.html#a2c14b0575c42f91b99360f2bdbdb5547", null ],
-    [ "Stop", "d4/d99/classMovement_1_1MoveSplineInit.html#a8f91bc19f4c88c81c1480213a952f270", null ],
+    [ "Stop", "d4/d99/classMovement_1_1MoveSplineInit.html#a5b424291d811d7916335191bcbe90379", null ],
     [ "args", "d4/d99/classMovement_1_1MoveSplineInit.html#aa21efdf063a1d0007c5d469e234189ed", null ],
     [ "unit", "d4/d99/classMovement_1_1MoveSplineInit.html#af8fe59057046110c0f036101a51f0fbd", null ]
 ];

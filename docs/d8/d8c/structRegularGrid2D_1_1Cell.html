@@ -174,17 +174,18 @@ template&lt;class T , class Node , class NodeCreatorFunc  = NodeCreator&lt;Node&
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  151</span>        {</div>
-<div class="line"><span class="lineno">  152</span>            <a class="code hl_struct" href="../../df/df1/structCell.html">Cell</a> c = { int(fx * (1.f / <a class="code hl_define" href="../../d2/dd7/RegularGrid_8h.html#a7a4127f14f16563da90eb3c836bc404f">CELL_SIZE</a>) + (<a class="code hl_enumvalue" href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">CELL_NUMBER</a> / 2)), int(fy * (1.f / <a class="code hl_define" href="../../d2/dd7/RegularGrid_8h.html#a7a4127f14f16563da90eb3c836bc404f">CELL_SIZE</a>) + (<a class="code hl_enumvalue" href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">CELL_NUMBER</a> / 2)) };</div>
-<div class="line"><span class="lineno">  153</span>            <span class="keywordflow">return</span> c;</div>
-<div class="line"><span class="lineno">  154</span>        }</div>
-<div class="ttc" id="aRegularGrid_8h_html_a7a4127f14f16563da90eb3c836bc404f"><div class="ttname"><a href="../../d2/dd7/RegularGrid_8h.html#a7a4127f14f16563da90eb3c836bc404f">CELL_SIZE</a></div><div class="ttdeci">#define CELL_SIZE</div><div class="ttdef"><b>Definition</b> RegularGrid.h:52</div></div>
-<div class="ttc" id="aclassRegularGrid2D_html_a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60"><div class="ttname"><a href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">RegularGrid2D::CELL_NUMBER</a></div><div class="ttdeci">@ CELL_NUMBER</div><div class="ttdef"><b>Definition</b> RegularGrid.h:48</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  155</span>        {</div>
+<div class="line"><span class="lineno">  156</span>            <a class="code hl_struct" href="../../df/df1/structCell.html">Cell</a> c = { <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(std::floor(fx * (1.f / <a class="code hl_define" href="../../d2/dd7/RegularGrid_8h.html#a7a4127f14f16563da90eb3c836bc404f">CELL_SIZE</a>))) + (<a class="code hl_enumvalue" href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">CELL_NUMBER</a> / 2),</div>
+<div class="line"><span class="lineno">  157</span>                       <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(std::floor(fy * (1.f / <a class="code hl_define" href="../../d2/dd7/RegularGrid_8h.html#a7a4127f14f16563da90eb3c836bc404f">CELL_SIZE</a>))) + (<a class="code hl_enumvalue" href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">CELL_NUMBER</a> / 2) };</div>
+<div class="line"><span class="lineno">  158</span>            <span class="keywordflow">return</span> c;</div>
+<div class="line"><span class="lineno">  159</span>        }</div>
+<div class="ttc" id="aRegularGrid_8h_html_a7a4127f14f16563da90eb3c836bc404f"><div class="ttname"><a href="../../d2/dd7/RegularGrid_8h.html#a7a4127f14f16563da90eb3c836bc404f">CELL_SIZE</a></div><div class="ttdeci">#define CELL_SIZE</div><div class="ttdef"><b>Definition</b> RegularGrid.h:56</div></div>
+<div class="ttc" id="aclassRegularGrid2D_html_a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60"><div class="ttname"><a href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">RegularGrid2D::CELL_NUMBER</a></div><div class="ttdeci">@ CELL_NUMBER</div><div class="ttdef"><b>Definition</b> RegularGrid.h:52</div></div>
 <div class="ttc" id="astructCell_html"><div class="ttname"><a href="../../df/df1/structCell.html">Cell</a></div><div class="ttdef"><b>Definition</b> Cell.h:45</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00048">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::CELL_NUMBER</a>, and <a class="el" href="../../#l00052">CELL_SIZE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::CELL_NUMBER</a>, and <a class="el" href="../../#l00056">CELL_SIZE</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00159">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::getGridFor()</a>, <a class="el" href="../../#l00073">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>, <a class="el" href="../../#l00264">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00182">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, and <a class="el" href="../../#l00279">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00164">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::getGridFor()</a>, <a class="el" href="../../#l00077">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>, <a class="el" href="../../#l00242">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00187">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, and <a class="el" href="../../#l00257">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>.</p>
 
 </div>
 </div>
@@ -212,13 +213,13 @@ template&lt;class T , class Node , class NodeCreatorFunc  = NodeCreator&lt;Node&
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  156</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#a8435f7d7b8f529dfe397ada59e3405a1">x</a> &gt;= 0 &amp;&amp; x &lt; CELL_NUMBER &amp;&amp; y &gt;= 0 &amp;&amp; <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#af3d5ae020727d58286ef7725958063a9">y</a> &lt; <a class="code hl_enumvalue" href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">CELL_NUMBER</a>;}</div>
-<div class="ttc" id="astructRegularGrid2D_1_1Cell_html_a8435f7d7b8f529dfe397ada59e3405a1"><div class="ttname"><a href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#a8435f7d7b8f529dfe397ada59e3405a1">RegularGrid2D::Cell::x</a></div><div class="ttdeci">int x</div><div class="ttdef"><b>Definition</b> RegularGrid.h:147</div></div>
-<div class="ttc" id="astructRegularGrid2D_1_1Cell_html_af3d5ae020727d58286ef7725958063a9"><div class="ttname"><a href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#af3d5ae020727d58286ef7725958063a9">RegularGrid2D::Cell::y</a></div><div class="ttdeci">int y</div><div class="ttdef"><b>Definition</b> RegularGrid.h:147</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  161</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#a8435f7d7b8f529dfe397ada59e3405a1">x</a> &gt;= 0 &amp;&amp; x &lt; CELL_NUMBER &amp;&amp; y &gt;= 0 &amp;&amp; <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#af3d5ae020727d58286ef7725958063a9">y</a> &lt; <a class="code hl_enumvalue" href="../../db/d62/classRegularGrid2D.html#a81322b12079e0e46cd2d62a402d1feb2ac99125975cf608fa0b0ec9671758bb60">CELL_NUMBER</a>;}</div>
+<div class="ttc" id="astructRegularGrid2D_1_1Cell_html_a8435f7d7b8f529dfe397ada59e3405a1"><div class="ttname"><a href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#a8435f7d7b8f529dfe397ada59e3405a1">RegularGrid2D::Cell::x</a></div><div class="ttdeci">int x</div><div class="ttdef"><b>Definition</b> RegularGrid.h:151</div></div>
+<div class="ttc" id="astructRegularGrid2D_1_1Cell_html_af3d5ae020727d58286ef7725958063a9"><div class="ttname"><a href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#af3d5ae020727d58286ef7725958063a9">RegularGrid2D::Cell::y</a></div><div class="ttdeci">int y</div><div class="ttdef"><b>Definition</b> RegularGrid.h:151</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00048">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::CELL_NUMBER</a>, <a class="el" href="../../#l00147">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::x</a>, and <a class="el" href="../../#l00147">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::y</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00052">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::CELL_NUMBER</a>, <a class="el" href="../../#l00151">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::x</a>, and <a class="el" href="../../#l00151">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::y</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00073">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>, <a class="el" href="../../#l00264">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00182">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, and <a class="el" href="../../#l00279">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00077">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::insert()</a>, <a class="el" href="../../#l00242">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00187">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, and <a class="el" href="../../#l00257">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>.</p>
 
 </div>
 </div>
@@ -247,9 +248,9 @@ template&lt;class T , class Node , class NodeCreatorFunc  = NodeCreator&lt;Node&
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  148</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#a8435f7d7b8f529dfe397ada59e3405a1">x</a> == c2.x &amp;&amp; <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#af3d5ae020727d58286ef7725958063a9">y</a> == c2.y;}</div>
+<div class="fragment"><div class="line"><span class="lineno">  152</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#a8435f7d7b8f529dfe397ada59e3405a1">x</a> == c2.x &amp;&amp; <a class="code hl_variable" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html#af3d5ae020727d58286ef7725958063a9">y</a> == c2.y;}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00147">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::x</a>, and <a class="el" href="../../#l00147">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::y</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00151">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::x</a>, and <a class="el" href="../../#l00151">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::y</a>.</p>
 
 </div>
 </div>
@@ -268,7 +269,7 @@ template&lt;class T , class Node , class NodeCreatorFunc  = NodeCreator&lt;Node&
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00159">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::getGridFor()</a>, <a class="el" href="../../#l00264">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00182">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, <a class="el" href="../../#l00279">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>, <a class="el" href="../../#l00156">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::isValid()</a>, and <a class="el" href="../../#l00148">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::operator==()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00164">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::getGridFor()</a>, <a class="el" href="../../#l00242">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00187">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, <a class="el" href="../../#l00257">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>, <a class="el" href="../../#l00161">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::isValid()</a>, and <a class="el" href="../../#l00152">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::operator==()</a>.</p>
 
 </div>
 </div>
@@ -286,7 +287,7 @@ template&lt;class T , class Node , class NodeCreatorFunc  = NodeCreator&lt;Node&
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00159">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::getGridFor()</a>, <a class="el" href="../../#l00264">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00182">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, <a class="el" href="../../#l00279">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>, <a class="el" href="../../#l00156">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::isValid()</a>, and <a class="el" href="../../#l00148">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::operator==()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00164">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::getGridFor()</a>, <a class="el" href="../../#l00242">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectPoint()</a>, <a class="el" href="../../#l00187">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectRay()</a>, <a class="el" href="../../#l00257">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::intersectZAllignedRay()</a>, <a class="el" href="../../#l00161">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::isValid()</a>, and <a class="el" href="../../#l00152">RegularGrid2D&lt; T, Node, NodeCreatorFunc, PositionFunc &gt;::Cell::operator==()</a>.</p>
 
 </div>
 </div>
@@ -299,7 +300,7 @@ template&lt;class T , class Node , class NodeCreatorFunc  = NodeCreator&lt;Node&
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d62/classRegularGrid2D.html">RegularGrid2D</a></li><li class="navelem"><a class="el" href="../../d8/d8c/structRegularGrid2D_1_1Cell.html">Cell</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:23 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:42 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

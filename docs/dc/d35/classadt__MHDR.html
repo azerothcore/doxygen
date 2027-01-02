@@ -200,17 +200,17 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  378</span>    {</div>
-<div class="line"><span class="lineno">  379</span>        <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../d8/d83/classadt__MCIN.html">adt_MCIN</a>*<span class="keyword">&gt;</span>(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*<span class="keyword">&gt;</span>(&amp;<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a>) + <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#aa89f72d475714b226ed737b43eb8f6fc">offsMCIN</a>);</div>
-<div class="line"><span class="lineno">  380</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  406</span>    {</div>
+<div class="line"><span class="lineno">  407</span>        <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../d8/d83/classadt__MCIN.html">adt_MCIN</a>*<span class="keyword">&gt;</span>(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*<span class="keyword">&gt;</span>(&amp;<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a>) + <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#aa89f72d475714b226ed737b43eb8f6fc">offsMCIN</a>);</div>
+<div class="line"><span class="lineno">  408</span>    }</div>
 <div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
-<div class="ttc" id="aclassadt__MCIN_html"><div class="ttname"><a href="../../d8/d83/classadt__MCIN.html">adt_MCIN</a></div><div class="ttdef"><b>Definition</b> adt.h:154</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_a04fe5874241fd7b868f1d3f5caf7d257"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">adt_MHDR::flags</a></div><div class="ttdeci">uint32 flags</div><div class="ttdef"><b>Definition</b> adt.h:359</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_aa89f72d475714b226ed737b43eb8f6fc"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#aa89f72d475714b226ed737b43eb8f6fc">adt_MHDR::offsMCIN</a></div><div class="ttdeci">uint32 offsMCIN</div><div class="ttdef"><b>Definition</b> adt.h:360</div></div>
+<div class="ttc" id="aclassadt__MCIN_html"><div class="ttname"><a href="../../d8/d83/classadt__MCIN.html">adt_MCIN</a></div><div class="ttdef"><b>Definition</b> adt.h:165</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_a04fe5874241fd7b868f1d3f5caf7d257"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">adt_MHDR::flags</a></div><div class="ttdeci">uint32 flags</div><div class="ttdef"><b>Definition</b> adt.h:387</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_aa89f72d475714b226ed737b43eb8f6fc"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#aa89f72d475714b226ed737b43eb8f6fc">adt_MHDR::offsMCIN</a></div><div class="ttdeci">uint32 offsMCIN</div><div class="ttdef"><b>Definition</b> adt.h:388</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00359">flags</a>, and <a class="el" href="../../#l00360">offsMCIN</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00387">flags</a>, and <a class="el" href="../../#l00388">offsMCIN</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00414">ConvertADT()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00443">ConvertADT()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
 
 </div>
 </div>
@@ -236,17 +236,17 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  388</span>    {</div>
-<div class="line"><span class="lineno">  389</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a> &amp; 1 &amp;&amp; <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#adc0706b41b60a36a26fea083d0eec379">offsMFBO</a>)</div>
-<div class="line"><span class="lineno">  390</span>            <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../de/d37/classadt__MFBO.html">adt_MFBO</a>*<span class="keyword">&gt;</span>(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*<span class="keyword">&gt;</span>(&amp;<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a>) + <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#adc0706b41b60a36a26fea083d0eec379">offsMFBO</a>);</div>
-<div class="line"><span class="lineno">  391</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  392</span>    }</div>
-<div class="ttc" id="aclassadt__MFBO_html"><div class="ttname"><a href="../../de/d37/classadt__MFBO.html">adt_MFBO</a></div><div class="ttdef"><b>Definition</b> adt.h:328</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_adc0706b41b60a36a26fea083d0eec379"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#adc0706b41b60a36a26fea083d0eec379">adt_MHDR::offsMFBO</a></div><div class="ttdeci">uint32 offsMFBO</div><div class="ttdef"><b>Definition</b> adt.h:368</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  416</span>    {</div>
+<div class="line"><span class="lineno">  417</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a> &amp; 1 &amp;&amp; <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#adc0706b41b60a36a26fea083d0eec379">offsMFBO</a>)</div>
+<div class="line"><span class="lineno">  418</span>            <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../de/d37/classadt__MFBO.html">adt_MFBO</a>*<span class="keyword">&gt;</span>(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*<span class="keyword">&gt;</span>(&amp;<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a>) + <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#adc0706b41b60a36a26fea083d0eec379">offsMFBO</a>);</div>
+<div class="line"><span class="lineno">  419</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  420</span>    }</div>
+<div class="ttc" id="aclassadt__MFBO_html"><div class="ttname"><a href="../../de/d37/classadt__MFBO.html">adt_MFBO</a></div><div class="ttdef"><b>Definition</b> adt.h:356</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_adc0706b41b60a36a26fea083d0eec379"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#adc0706b41b60a36a26fea083d0eec379">adt_MHDR::offsMFBO</a></div><div class="ttdeci">uint32 offsMFBO</div><div class="ttdef"><b>Definition</b> adt.h:396</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00359">flags</a>, and <a class="el" href="../../#l00368">offsMFBO</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00387">flags</a>, and <a class="el" href="../../#l00396">offsMFBO</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00414">ConvertADT()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00443">ConvertADT()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
 
 </div>
 </div>
@@ -272,17 +272,17 @@ Private Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  382</span>    {</div>
-<div class="line"><span class="lineno">  383</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a677d2fc59ea16c6be991d2f1a9365de6">offsMH2O</a>)</div>
-<div class="line"><span class="lineno">  384</span>            <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../d3/dcc/classadt__MH2O.html">adt_MH2O</a>*<span class="keyword">&gt;</span>(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*<span class="keyword">&gt;</span>(&amp;<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a>) + <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a677d2fc59ea16c6be991d2f1a9365de6">offsMH2O</a>);</div>
-<div class="line"><span class="lineno">  385</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  386</span>    }</div>
-<div class="ttc" id="aclassadt__MH2O_html"><div class="ttname"><a href="../../d3/dcc/classadt__MH2O.html">adt_MH2O</a></div><div class="ttdef"><b>Definition</b> adt.h:216</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_a677d2fc59ea16c6be991d2f1a9365de6"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a677d2fc59ea16c6be991d2f1a9365de6">adt_MHDR::offsMH2O</a></div><div class="ttdeci">uint32 offsMH2O</div><div class="ttdef"><b>Definition</b> adt.h:369</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  410</span>    {</div>
+<div class="line"><span class="lineno">  411</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a677d2fc59ea16c6be991d2f1a9365de6">offsMH2O</a>)</div>
+<div class="line"><span class="lineno">  412</span>            <span class="keywordflow">return</span> <span class="keyword">reinterpret_cast&lt;</span><a class="code hl_class" href="../../d3/dcc/classadt__MH2O.html">adt_MH2O</a>*<span class="keyword">&gt;</span>(<span class="keyword">reinterpret_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>*<span class="keyword">&gt;</span>(&amp;<a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a04fe5874241fd7b868f1d3f5caf7d257">flags</a>) + <a class="code hl_variable" href="../../dc/d35/classadt__MHDR.html#a677d2fc59ea16c6be991d2f1a9365de6">offsMH2O</a>);</div>
+<div class="line"><span class="lineno">  413</span>        <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  414</span>    }</div>
+<div class="ttc" id="aclassadt__MH2O_html"><div class="ttname"><a href="../../d3/dcc/classadt__MH2O.html">adt_MH2O</a></div><div class="ttdef"><b>Definition</b> adt.h:227</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_a677d2fc59ea16c6be991d2f1a9365de6"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a677d2fc59ea16c6be991d2f1a9365de6">adt_MHDR::offsMH2O</a></div><div class="ttdeci">uint32 offsMH2O</div><div class="ttdef"><b>Definition</b> adt.h:397</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00359">flags</a>, and <a class="el" href="../../#l00369">offsMH2O</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00387">flags</a>, and <a class="el" href="../../#l00397">offsMH2O</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00414">ConvertADT()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00443">ConvertADT()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
 
 </div>
 </div>
@@ -321,16 +321,16 @@ Private Attributes</h2></td></tr>
 <div class="line"><span class="lineno">   98</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><span class="lineno">   99</span>}</div>
 <div class="ttc" id="aadt_8cpp_html_ac97bd684dd5bacba0e790f355a3bdddf"><div class="ttname"><a href="../../d5/d36/adt_8cpp.html#ac97bd684dd5bacba0e790f355a3bdddf">MHDRMagic</a></div><div class="ttdeci">u_map_fcc MHDRMagic</div><div class="ttdef"><b>Definition</b> adt.cpp:26</div></div>
-<div class="ttc" id="aclassadt__MHDR_html"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html">adt_MHDR</a></div><div class="ttdef"><b>Definition</b> adt.h:350</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_a23b9fac4ccbdcae862135fa3cbe3061d"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a23b9fac4ccbdcae862135fa3cbe3061d">adt_MHDR::size</a></div><div class="ttdeci">uint32 size</div><div class="ttdef"><b>Definition</b> adt.h:357</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_a28a247f0addfd93d3eeed190516e515a"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a28a247f0addfd93d3eeed190516e515a">adt_MHDR::getMFBO</a></div><div class="ttdeci">adt_MFBO * getMFBO()</div><div class="ttdef"><b>Definition</b> adt.h:387</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_a5014297529c070757b1a3672f679b83f"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a5014297529c070757b1a3672f679b83f">adt_MHDR::getMCIN</a></div><div class="ttdeci">adt_MCIN * getMCIN()</div><div class="ttdef"><b>Definition</b> adt.h:377</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_a5d1b23b9a55361516d4dedbef5886d52"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a5d1b23b9a55361516d4dedbef5886d52">adt_MHDR::fcc</a></div><div class="ttdeci">uint32 fcc</div><div class="ttdef"><b>Definition</b> adt.h:353</div></div>
-<div class="ttc" id="aclassadt__MHDR_html_a6672516f9b82b4dc33e28a5b9fda7000"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a6672516f9b82b4dc33e28a5b9fda7000">adt_MHDR::getMH2O</a></div><div class="ttdeci">adt_MH2O * getMH2O()</div><div class="ttdef"><b>Definition</b> adt.h:381</div></div>
+<div class="ttc" id="aclassadt__MHDR_html"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html">adt_MHDR</a></div><div class="ttdef"><b>Definition</b> adt.h:378</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_a23b9fac4ccbdcae862135fa3cbe3061d"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a23b9fac4ccbdcae862135fa3cbe3061d">adt_MHDR::size</a></div><div class="ttdeci">uint32 size</div><div class="ttdef"><b>Definition</b> adt.h:385</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_a28a247f0addfd93d3eeed190516e515a"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a28a247f0addfd93d3eeed190516e515a">adt_MHDR::getMFBO</a></div><div class="ttdeci">adt_MFBO * getMFBO()</div><div class="ttdef"><b>Definition</b> adt.h:415</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_a5014297529c070757b1a3672f679b83f"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a5014297529c070757b1a3672f679b83f">adt_MHDR::getMCIN</a></div><div class="ttdeci">adt_MCIN * getMCIN()</div><div class="ttdef"><b>Definition</b> adt.h:405</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_a5d1b23b9a55361516d4dedbef5886d52"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a5d1b23b9a55361516d4dedbef5886d52">adt_MHDR::fcc</a></div><div class="ttdeci">uint32 fcc</div><div class="ttdef"><b>Definition</b> adt.h:381</div></div>
+<div class="ttc" id="aclassadt__MHDR_html_a6672516f9b82b4dc33e28a5b9fda7000"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#a6672516f9b82b4dc33e28a5b9fda7000">adt_MHDR::getMH2O</a></div><div class="ttdeci">adt_MH2O * getMH2O()</div><div class="ttdef"><b>Definition</b> adt.h:409</div></div>
 <div class="ttc" id="aclassadt__MHDR_html_aeae95bb7dbb0d46e68db52fb2e212a80"><div class="ttname"><a href="../../dc/d35/classadt__MHDR.html#aeae95bb7dbb0d46e68db52fb2e212a80">adt_MHDR::prepareLoadedData</a></div><div class="ttdeci">bool prepareLoadedData()</div><div class="ttdef"><b>Definition</b> adt.cpp:79</div></div>
 <div class="ttc" id="aunionu__map__fcc_html_a828a2845e666d6eb47d6d4705a663a3d"><div class="ttname"><a href="../../dd/d66/unionu__map__fcc.html#a828a2845e666d6eb47d6d4705a663a3d">u_map_fcc::fcc</a></div><div class="ttdeci">uint32 fcc</div><div class="ttdef"><b>Definition</b> loadlib.h:29</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00353">fcc</a>, <a class="el" href="../../#l00029">u_map_fcc::fcc</a>, <a class="el" href="../../#l00359">flags</a>, <a class="el" href="../../#l00377">getMCIN()</a>, <a class="el" href="../../#l00387">getMFBO()</a>, <a class="el" href="../../#l00381">getMH2O()</a>, <a class="el" href="../../#l00026">MHDRMagic</a>, <a class="el" href="../../#l00360">offsMCIN</a>, <a class="el" href="../../#l00368">offsMFBO</a>, <a class="el" href="../../#l00369">offsMH2O</a>, <a class="el" href="../../#l00079">prepareLoadedData()</a>, and <a class="el" href="../../#l00357">size</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00381">fcc</a>, <a class="el" href="../../#l00029">u_map_fcc::fcc</a>, <a class="el" href="../../#l00387">flags</a>, <a class="el" href="../../#l00405">getMCIN()</a>, <a class="el" href="../../#l00415">getMFBO()</a>, <a class="el" href="../../#l00409">getMH2O()</a>, <a class="el" href="../../#l00026">MHDRMagic</a>, <a class="el" href="../../#l00388">offsMCIN</a>, <a class="el" href="../../#l00396">offsMFBO</a>, <a class="el" href="../../#l00397">offsMH2O</a>, <a class="el" href="../../#l00079">prepareLoadedData()</a>, and <a class="el" href="../../#l00385">size</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00079">prepareLoadedData()</a>, and <a class="el" href="../../#l00065">ADT_file::prepareLoadedData()</a>.</p>
 
@@ -463,7 +463,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00377">getMCIN()</a>, <a class="el" href="../../#l00387">getMFBO()</a>, <a class="el" href="../../#l00381">getMH2O()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00405">getMCIN()</a>, <a class="el" href="../../#l00415">getMFBO()</a>, <a class="el" href="../../#l00409">getMH2O()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
 
 </div>
 </div>
@@ -521,7 +521,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00377">getMCIN()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00405">getMCIN()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
 
 </div>
 </div>
@@ -537,7 +537,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00387">getMFBO()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00415">getMFBO()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
 
 </div>
 </div>
@@ -553,7 +553,7 @@ Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00381">getMH2O()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00409">getMH2O()</a>, and <a class="el" href="../../#l00079">prepareLoadedData()</a>.</p>
 
 </div>
 </div>
@@ -639,7 +639,7 @@ Private Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/d35/classadt__MHDR.html">adt_MHDR</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

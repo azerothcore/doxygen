@@ -250,6 +250,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_ApplyAmmoBonuses()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a24a9f320f533537e0185c5d8f2bdb384">Player</a></li>
 <li>_ApplyAura()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#aaa891df5d0b4961f49c9dcf3eb6b6cfe">Unit</a></li>
 <li>_ApplyAuraEffect()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#aeb10b9540f152295da7f31b23b59b8f3">Unit</a></li>
+<li>_ApplyDurabilityRepair()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a5088d783de28f2a492631b1e23e1bfdf">Player</a></li>
 <li>_ApplyEffectForTargets()&#160;:&#160;<a class="el" href="db/dce/classAura.html#aaf49ca3ee98e09b072985755bcfb2d34">Aura</a></li>
 <li>_applyFile&#160;:&#160;<a class="el" href="d6/d7f/classUpdateFetcher.html#a94a1b6879c9277f6c03be9ab0334901b">UpdateFetcher</a></li>
 <li>_ApplyForTarget()&#160;:&#160;<a class="el" href="db/dce/classAura.html#ad1c2269615a73318dc9438801d1ee087">Aura</a>, <a class="el" href="d8/d9f/classUnitAura.html#a920549cf55c8def37149b00ae971127d">UnitAura</a></li>
@@ -402,6 +403,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_bn&#160;:&#160;<a class="el" href="d4/d8a/classBigNumber.html#a97db62040b8cb3cdefeeee9e697b0cd2">BigNumber</a></li>
 <li>_boardableByPlayers&#160;:&#160;<a class="el" href="dc/d23/classVehicle.html#a967ee009c54376bbae6d0aee156ce397">Vehicle</a></li>
 <li>_boards&#160;:&#160;<a class="el" href="d5/d59/structnpc__echo__of__medivh.html#a1822e85399368edeac079c4778efc66b">npc_echo_of_medivh</a></li>
+<li>_bobbers&#160;:&#160;<a class="el" href="d1/dc5/classFishingBobberTest.html#a76ab4e6a02341c859d12a4402cca94bc">FishingBobberTest</a></li>
 <li>_bolvarFordragon&#160;:&#160;<a class="el" href="d0/dec/structnpc__highlord__tirion__fordring__lh.html#a797e78907d7d5eb6277b80cf6b95f72d">npc_highlord_tirion_fordring_lh</a></li>
 <li>_bombCount&#160;:&#160;<a class="el" href="da/da4/structboss__sindragosa_1_1boss__sindragosaAI.html#a8ef89884c8d1b272d28dd7a6d2048964">boss_sindragosa::boss_sindragosaAI</a></li>
 <li>_boneSlice&#160;:&#160;<a class="el" href="d1/dac/structboss__lord__marrowgar.html#a50478639cd1f13732646fcc2349c5474">boss_lord_marrowgar</a></li>
@@ -633,7 +635,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_CreateRank()&#160;:&#160;<a class="el" href="de/d79/classGuild.html#acf63d1bddc21e1ceea668c163ac2a61e">Guild</a></li>
 <li>_createTime&#160;:&#160;<a class="el" href="d9/df5/classGmTicket.html#ad6d6cebe3c50b8016e5e86db487b6b1f">GmTicket</a>, <a class="el" href="d5/dd1/structnpc__ulduar__flames__initial.html#aa73a9fa2110bd5abdff9b509e13ce333">npc_ulduar_flames_initial</a>, <a class="el" href="d8/d74/classWorldSession.html#a5577c73616d5c823c2cb028fc31383e9">WorldSession</a></li>
 <li>_creatorGUID&#160;:&#160;<a class="el" href="d8/dff/structCalendarEvent.html#a013a8dbbc2059c35ac7482c59802c334">CalendarEvent</a></li>
-<li>_creature&#160;:&#160;<a class="el" href="d0/dfe/classBattleExperienceEvent.html#a0155536d5c2be329a1f3b57c4d852098">BattleExperienceEvent</a>, <a class="el" href="d6/dc6/classValithriaDespawner.html#a64bf6181ad867efd987edec141ca3bf0">ValithriaDespawner</a></li>
+<li>_creature&#160;:&#160;<a class="el" href="d0/dfe/classBattleExperienceEvent.html#a0155536d5c2be329a1f3b57c4d852098">BattleExperienceEvent</a>, <a class="el" href="d0/d17/classImpassableChunkTest.html#a6c7fc0a96579027044e08673ddee9917">ImpassableChunkTest</a>, <a class="el" href="d6/dc6/classValithriaDespawner.html#a64bf6181ad867efd987edec141ca3bf0">ValithriaDespawner</a></li>
 <li>_creatureAddonStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a8234404fee6a4d39c4dd9ee3beb9e3a4">ObjectMgr</a></li>
 <li>_creatureBaseStatsStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a2d7c8bc907d909dd4e009882148749e3">ObjectMgr</a></li>
 <li>_creatureBySpawnIdStore&#160;:&#160;<a class="el" href="d7/db0/classMap.html#ae9f3e5261fbe241735938523f70adf10">Map</a></li>
@@ -727,8 +729,8 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_darnavanGUID&#160;:&#160;<a class="el" href="d2/dd1/structboss__lady__deathwhisper_1_1boss__lady__deathwhisperAI.html#af4f251406b3a4ae3db32e83005993dfa">boss_lady_deathwhisper::boss_lady_deathwhisperAI</a></li>
 <li>_data&#160;:&#160;<a class="el" href="d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#aff0a8c833c04f98abf46aaba4fbf9374">Acore::ChatCommands::ChatCommandBuilder</a>, <a class="el" href="d2/d27/structBossBoundaryData.html#af60e90664c434a8d36115ca5dec889b5">BossBoundaryData</a>, <a class="el" href="d0/d40/structnpc__pet__gen__imp__in__a__bottle.html#a982ec923536c2c33353a3673aa425b6a">npc_pet_gen_imp_in_a_bottle</a>, <a class="el" href="da/db9/classSpellEffectInfo.html#a096eb9c06eaf76dc6044f9cc791b420d">SpellEffectInfo</a>, <a class="el" href="d1/dd4/classSpellImmuneStorage.html#ad344af68bb1b21b98c6438000ca7923a">SpellImmuneStorage</a>, <a class="el" href="d0/da4/classSpellImplicitTargetInfo.html#a1a05bbd8400ec4451ca34b2754e056e9">SpellImplicitTargetInfo</a></li>
 <li>_databaseName&#160;:&#160;<a class="el" href="da/df1/classMetric.html#a3c96e42f0a86453dc634367e701f5d1a">Metric</a></li>
-<li>_dataDir&#160;:&#160;<a class="el" href="d8/da7/classMMAP_1_1Config.html#a33a4ab30ac8424499f7b11cffcd4740b">MMAP::Config</a></li>
-<li>_dataPath&#160;:&#160;<a class="el" href="db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">MapGridIntegrationTest</a>, <a class="el" href="d6/d39/classWorld.html#a9f99f294263e869d98f66ac6b76cd187">World</a></li>
+<li>_dataDir&#160;:&#160;<a class="el" href="d5/d6b/classAllowedPositionZTest.html#a014abc61b2c8f26c122635b426ddb412">AllowedPositionZTest</a>, <a class="el" href="d8/da7/classMMAP_1_1Config.html#a33a4ab30ac8424499f7b11cffcd4740b">MMAP::Config</a></li>
+<li>_dataPath&#160;:&#160;<a class="el" href="d5/d6b/classAllowedPositionZTest.html#ac4698c4895bc7a836491237cedb7140e">AllowedPositionZTest</a>, <a class="el" href="db/d55/classMapGridIntegrationTest.html#a0c660a32b3097307ef7ae6587fc12464">MapGridIntegrationTest</a>, <a class="el" href="d6/d39/classWorld.html#a9f99f294263e869d98f66ac6b76cd187">World</a></li>
 <li>_dataSent&#160;:&#160;<a class="el" href="db/d5c/classWarden.html#ab67c63af0423210e927a7ce349de762a">Warden</a></li>
 <li>_dataStream&#160;:&#160;<a class="el" href="da/df1/classMetric.html#a1063712aaca72d92ec956faca429367e">Metric</a></li>
 <li>_dataTable&#160;:&#160;<a class="el" href="d3/d06/classDBCStorageBase.html#ab13a1018e69345a3665f50d696bc7236">DBCStorageBase</a></li>
@@ -782,6 +784,8 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_destination&#160;:&#160;<a class="el" href="d4/d09/structboss__volkhan.html#a4148c0bb0f8890e5d23b96caf1333dd3">boss_volkhan</a></li>
 <li>_destinationPoints&#160;:&#160;<a class="el" href="d1/dd5/classRandomMovementGenerator.html#a10a0a69bc08109087de88171900f3f84">RandomMovementGenerator&lt; T &gt;</a></li>
 <li>_destPoint&#160;:&#160;<a class="el" href="db/d30/structnpc__valkyr__shadowguard_1_1npc__valkyr__shadowguardAI.html#a2b8c47299a68e7d69008083d49aa1c33">npc_valkyr_shadowguard::npc_valkyr_shadowguardAI</a></li>
+<li>_destY&#160;:&#160;<a class="el" href="d0/d17/classImpassableChunkTest.html#afc59f9ed4cae1cea697726276c8bfdf5">ImpassableChunkTest</a></li>
+<li>_destZ&#160;:&#160;<a class="el" href="d0/d17/classImpassableChunkTest.html#a7d3a0ccdb453071e107a88e2370f73d4">ImpassableChunkTest</a></li>
 <li>_detachedAccessories&#160;:&#160;<a class="el" href="dc/d23/classVehicle.html#aa2218fcc20352c219a395ef033497f5a">Vehicle</a></li>
 <li>_dialogueArray&#160;:&#160;<a class="el" href="d9/dc8/classDialogueHelper.html#a489b8cd1c75ced0ec8e34b8051899dd7">DialogueHelper</a></li>
 <li>_didHit&#160;:&#160;<a class="el" href="d7/dff/structDynamicTreeIntersectionCallback.html#a1805d508be79660d90f991e4453c2c9a">DynamicTreeIntersectionCallback</a></li>
@@ -837,7 +841,8 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_dungeonCooldownCleanupTimer&#160;:&#160;<a class="el" href="d2/dbc/classlfg_1_1LFGMgr.html#a285bc67cb4ffa7b93e921d837c6bb22b">lfg::LFGMgr</a></li>
 <li>_dungeonEncounterStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#ab512806aaf026c2149fc523a0023e6c6">ObjectMgr</a></li>
 <li>_dungeonId&#160;:&#160;<a class="el" href="d8/dff/structCalendarEvent.html#a53e35070a245c78af909d2c463792823">CalendarEvent</a></li>
-<li>_DurabilityRepair()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#ad78f46cde5cd7d881c442543a343ade5">Player</a></li>
+<li>_DurabilityRepair()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#ab364eb73fb38f8b53fd333fe3734aabe">Player</a></li>
+<li>_DurabilityRepairAllGuild()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a3cdd10c06ed91826ed391a765cfd37d8">Player</a></li>
 <li>_duration&#160;:&#160;<a class="el" href="d8/d45/classAuraStub.html#aeafa9a7b62f711ca9e76ec7b31012be3">AuraStub</a>, <a class="el" href="dc/d8e/classDynamicObject.html#a2a8626ce02e7f1bd6a8c8f84d38b5625">DynamicObject</a>, <a class="el" href="d6/dbf/classTaskScheduler_1_1Task.html#add2dd72f389df2168012eb70160f6eb3">TaskScheduler::Task</a>, <a class="el" href="dd/d6c/classVehicleDespawnEvent.html#a9ac4ab83b785691285fb20364925b7ca">VehicleDespawnEvent</a></li>
 <li>_dying&#160;:&#160;<a class="el" href="da/d8f/structboss__bug__trio.html#a4ad80d1c623a86396d180bc6a6f14bb5">boss_bug_trio</a>, <a class="el" href="d3/d22/structboss__illidan__stormrage.html#af312452020938736624496d9f6a76d28">boss_illidan_stormrage</a>, <a class="el" href="d2/da6/structboss__yoggsaron__guardian__of__ys.html#a74fa69604fb26fa8663b970ebbec6869">boss_yoggsaron_guardian_of_ys</a></li>
 <li>_dynamicFlags&#160;:&#160;<a class="el" href="d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a502bfa737cf97ae909144278a3e39bd0">boss_renataki::boss_renatakiAI</a></li>
@@ -903,12 +908,13 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_enraged&#160;:&#160;<a class="el" href="d3/d4b/structboss__archimonde.html#a1e295ff6ae857c7a022acf967afd0de0">boss_archimonde</a>, <a class="el" href="db/d1d/structboss__ouro.html#a14a147b2cb47bbc5bd7cdeb49fd22328">boss_ouro</a>, <a class="el" href="d1/d15/structboss__renataki_1_1boss__renatakiAI.html#a71e717a2ea732729762aff7970439f74">boss_renataki::boss_renatakiAI</a>, <a class="el" href="d4/dbc/structboss__thekal.html#aba5ac2c4cdac1d4a0e37e9d6cd3b1422">boss_thekal</a>, <a class="el" href="d6/db1/structnpc__anubisath__defender.html#a4adef63a5093e3c0ecb8b57283e94ff8">npc_anubisath_defender</a>, <a class="el" href="de/d0f/structnpc__anubisath__guardian.html#a69b3b2cee4c84cd6dccd3465b555ad12">npc_anubisath_guardian</a>, <a class="el" href="d9/d16/structnpc__anubisath__sentinel_1_1aqsentinelAI.html#ad5a0e6fefabf2a996a952310faaa5e41">npc_anubisath_sentinel::aqsentinelAI</a></li>
 <li>_EnterEvadeMode()&#160;:&#160;<a class="el" href="d3/d24/classBossAI.html#aa3133830d3ea0203b71628a549f38b59">BossAI</a>, <a class="el" href="d5/d79/classCreatureAI.html#a7cd0b6bf7ee616d4d4e98045f7b808c0">CreatureAI</a></li>
 <li>_EnterVehicle()&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#ac6fc712b61598c0a93e40a5fb33e7157">Unit</a></li>
-<li>_entries&#160;:&#160;<a class="el" href="d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">Acore::VisibilityUpdateBatch</a></li>
+<li>_entries&#160;:&#160;<a class="el" href="d9/d22/classAcore_1_1VisibilityUpdateBatch.html#ab01421daa4fe563c33b172cdc3b5d5d6">Acore::VisibilityUpdateBatch</a>, <a class="el" href="db/d14/classLootTemplate.html#afafb586b3d8661155dd564a73bbdef00">LootTemplate</a></li>
 <li>_entry&#160;:&#160;<a class="el" href="d9/da7/classBurningPitchFilterCheck.html#a7bd20aed2db0e24ad34cbcc94d9a89d6">BurningPitchFilterCheck</a>, <a class="el" href="d9/dea/classEntryCheckPredicate.html#aa83f4537369e740de2d689252409d269">EntryCheckPredicate</a>, <a class="el" href="d0/dac/classIgbArtilleryCheck.html#a98a6a0836414da82c288e372e982f69f">IgbArtilleryCheck</a>, <a class="el" href="d5/d69/classSpellProcEntryBuilder.html#a42632c6cb19221bbca3441f46e1f1b3c">SpellProcEntryBuilder</a>, <a class="el" href="da/d6b/classSpellProcFullCoverageTest.html#a36067d0031cbdbc00b1c6dcfbfe2358c">SpellProcFullCoverageTest</a>, <a class="el" href="db/d01/classTestSpellEntryHelper.html#a37bfa11482f013bdc5014dc11bd955df">TestSpellEntryHelper</a></li>
 <li>_entry1&#160;:&#160;<a class="el" href="d2/dd4/classachievement__flame__leviathan__garage.html#af482d6c1b2681b9fec572281620a86b7">achievement_flame_leviathan_garage</a></li>
 <li>_entry2&#160;:&#160;<a class="el" href="d2/dd4/classachievement__flame__leviathan__garage.html#a41e83b47c411dc6a6aff310ae7059f4e">achievement_flame_leviathan_garage</a></li>
 <li>_entryHelper&#160;:&#160;<a class="el" href="d0/d14/classSpellInfoBuilder.html#a764a57f15f5383d3555b7763c0dc718b">SpellInfoBuilder</a></li>
 <li>_entryList&#160;:&#160;<a class="el" href="de/d4a/structboss__fathomguard__tidalvess.html#a9eaeaf02dbe143d38ca857e5ae478aca">boss_fathomguard_tidalvess</a></li>
+<li>_entryName&#160;:&#160;<a class="el" href="d1/de0/classLootStore.html#a942abf5f183b56fdfec9ea2e8f4cca1b">LootStore</a></li>
 <li>_entryPointDirtyGen&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#aaa9a280cff0df3dda41c124a42a854b2">Player</a></li>
 <li>_entryPointSavedGen&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a45c74aefb453e9b8fdfdadd09f3c5281">Player</a></li>
 <li>_equals&#160;:&#160;<a class="el" href="da/d3b/classAcore_1_1AllWorldObjectsInExactRange.html#aebb4cb9e84cf91cca235fe663dba8d60">Acore::AllWorldObjectsInExactRange</a>, <a class="el" href="d2/d0d/classAcore_1_1ObjectGUIDCheck.html#a413d991eeee0294a54f3c803e296c3ac">Acore::ObjectGUIDCheck</a>, <a class="el" href="d5/d34/classAcore_1_1ObjectTypeIdCheck.html#ab08a6e18731ccb822a71a1530f6966c3">Acore::ObjectTypeIdCheck</a>, <a class="el" href="d3/df0/classAcore_1_1PowerCheck.html#ae7758da7775ff778bc5cd96e9a15649b">Acore::PowerCheck</a>, <a class="el" href="d8/d58/classAcore_1_1RaidCheck.html#a7d253c94403bd50012722a9a9b113c3a">Acore::RaidCheck</a></li>
@@ -998,6 +1004,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_fireballsCast&#160;:&#160;<a class="el" href="d1/d88/structboss__onyxia.html#af940fda277e3ec00c963e5eb3090822d">boss_onyxia</a></li>
 <li>_fired&#160;:&#160;<a class="el" href="d7/db4/classspell__shield__of__bones__aura.html#ad73f5372a6c431dd56079a9c8440d2a6">spell_shield_of_bones_aura</a></li>
 <li>_firesState&#160;:&#160;<a class="el" href="d9/df5/structinstance__razorfen__downs_1_1instance__razorfen__downs__InstanceMapScript.html#a74809429d3d2b1db5374dacf34d8a1b7">instance_razorfen_downs::instance_razorfen_downs_InstanceMapScript</a></li>
+<li>_firstAppearance&#160;:&#160;<a class="el" href="db/dd5/classCreature.html#a86bdbd1d9115166bd5e4a1580484a877">Creature</a></li>
 <li>_firstBulletBurst&#160;:&#160;<a class="el" href="dd/ded/structboss__twin__valkyrAI.html#acb7e5cfd0e9ba5014b1e37da715bcca3">boss_twin_valkyrAI</a></li>
 <li>_firstCall&#160;:&#160;<a class="el" href="d7/d3c/structboss__krik__thir_1_1boss__krik__thirAI.html#a069ed0a0de9d467bb0a9aa0839d510f4">boss_krik_thir::boss_krik_thirAI</a></li>
 <li>_firstCrystalGUID&#160;:&#160;<a class="el" href="d3/d0a/structboss__ossirian.html#a498d562d4ceeaecc6a01047bc4559235">boss_ossirian</a></li>
@@ -1010,6 +1017,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_firstWaveSummoned&#160;:&#160;<a class="el" href="d7/dc7/structboss__skadi_1_1boss__skadiAI.html#a1af2048d0d48e8670cdb4957e191f172">boss_skadi::boss_skadiAI</a></li>
 <li>_firstZealots&#160;:&#160;<a class="el" href="d5/d42/structnpc__shattered__hand__scout.html#a2b5fd63b01e4ecb96b006e3870b37609">npc_shattered_hand_scout</a></li>
 <li>_fishingBaseForAreaStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a792f28ab3dbbf99f71d9c65dd6663b30">ObjectMgr</a></li>
+<li>_fishTemplate&#160;:&#160;<a class="el" href="d1/dc5/classFishingBobberTest.html#a95fc9f6869a66399296402cf349b35a7">FishingBobberTest</a></li>
 <li>_fixateRef&#160;:&#160;<a class="el" href="d5/d1b/classThreatManager.html#abde50dbbb5d4079a10ab95a221bcd92f">ThreatManager</a></li>
 <li>_flag&#160;:&#160;<a class="el" href="d2/dcf/structboss__skeram.html#a0abcf1e8721aa972be70774d5be7b53b">boss_skeram</a></li>
 <li>_flagCapturedObject&#160;:&#160;<a class="el" href="dd/dd4/classBattlegroundEY.html#a88dbc7809571281359a62490b33c2aba">BattlegroundEY</a></li>
@@ -1023,7 +1031,9 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_fleedForAssistance&#160;:&#160;<a class="el" href="d0/d07/structnpc__blackhand__incarcerator.html#abb52cd563252e5d00e256faf6e3cd3d3">npc_blackhand_incarcerator</a>, <a class="el" href="d0/dcc/structnpc__sentinel__infiltrator.html#a948c9d2081b33e18aa927fb18598c8ad">npc_sentinel_infiltrator</a></li>
 <li>_fleeTargetGUID&#160;:&#160;<a class="el" href="da/d71/classFleeingMovementGenerator.html#ade625570dc07a778a2089c986fac38f7">FleeingMovementGenerator&lt; T &gt;</a></li>
 <li>_fleshTentaclesKilled&#160;:&#160;<a class="el" href="d7/d53/structboss__cthun.html#a139de83ae488c40d40a4587509cd197d">boss_cthun</a></li>
+<li>_flightBounds&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#aad04bcc56848c136e58d6ef778253c0c">GridTerrainData</a></li>
 <li>_flightSplineSyncDue&#160;:&#160;<a class="el" href="df/dd9/classUnit.html#a30530f8832e0030accb030584dfd4342">Unit</a></li>
+<li>_floor&#160;:&#160;<a class="el" href="d5/d6b/classAllowedPositionZTest.html#ab3f44e13f4f2050e18c0c20a79b7d4e5">AllowedPositionZTest</a></li>
 <li>_floorZ&#160;:&#160;<a class="el" href="d4/dd0/classWorldObject.html#a5aeb0abbef432e4ce881455627d872d9">WorldObject</a></li>
 <li>_flyCount&#160;:&#160;<a class="el" href="d2/d5b/structboss__razorscale.html#a2c65bb16401d956cbdf56923ad345015">boss_razorscale</a></li>
 <li>_flyingToSide&#160;:&#160;<a class="el" href="d0/d7e/structboss__skadi__grauf_1_1boss__skadi__graufAI.html#a92b1963484d7d88f6b4904039db10c9e">boss_skadi_grauf::boss_skadi_graufAI</a></li>
@@ -1129,6 +1139,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_go&#160;:&#160;<a class="el" href="d1/d39/classAcore_1_1AnyPlayerExactPositionInGameObjectRangeCheck.html#a70e0b15948cf34a7c759885949560dcd">Acore::AnyPlayerExactPositionInGameObjectRangeCheck</a></li>
 <li>_goGongOfBethekkGUID&#160;:&#160;<a class="el" href="de/d5c/structinstance__zulgurub_1_1instance__zulgurub__InstanceMapScript.html#a1f33ff891c8289a49dd2b979a064c323">instance_zulgurub::instance_zulgurub_InstanceMapScript</a></li>
 <li>_goGUID&#160;:&#160;<a class="el" href="d7/d10/structboss__freya__nature__bomb.html#a18e66d31a4bd243ec3f7d438beacad77">boss_freya_nature_bomb</a></li>
+<li>_goInfo&#160;:&#160;<a class="el" href="d1/dc5/classFishingBobberTest.html#a0105443bd7256d2cc5ea7c1401964c0c">FishingBobberTest</a></li>
 <li>_golemaggGUID&#160;:&#160;<a class="el" href="d3/d24/structinstance__molten__core.html#a014fad86d14cc0ff6d1312e3258fe2dc">instance_molten_core</a></li>
 <li>_golemaggMinionsGUIDS&#160;:&#160;<a class="el" href="d3/d24/structinstance__molten__core.html#a318b8eed216bfd1354a43356bb7b8548">instance_molten_core</a></li>
 <li>_gongPhase&#160;:&#160;<a class="el" href="d9/df5/structinstance__razorfen__downs_1_1instance__razorfen__downs__InstanceMapScript.html#a23485a35f0aa2f2ffad53398882d163a">instance_razorfen_downs::instance_razorfen_downs_InstanceMapScript</a></li>
@@ -1165,7 +1176,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_groupIds&#160;:&#160;<a class="el" href="d4/df8/classGroupMgr.html#af260c73ba61242f741103bdfe6d6fb9e">GroupMgr</a></li>
 <li>_groupMask&#160;:&#160;<a class="el" href="da/d37/structEventMap_1_1Event.html#a7f752259eafab986537db2d70c56d211">EventMap::Event</a></li>
 <li>_groupRate&#160;:&#160;<a class="el" href="d4/d50/classKillRewarder.html#a67d38f9bbf5ceffc4f1a5d3015d5894f">KillRewarder</a></li>
-<li>_groups&#160;:&#160;<a class="el" href="d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">LFGProposalAndRewardTest</a>, <a class="el" href="d0/d80/classLFGRaidBrowserAndLevelsTest.html#ab5e9352cc2529c4dd1f55d1ba92e7593">LFGRaidBrowserAndLevelsTest</a></li>
+<li>_groups&#160;:&#160;<a class="el" href="d1/def/classLFGProposalAndRewardTest.html#ac604625ab498a3b27b1fd8c7caa480cf">LFGProposalAndRewardTest</a>, <a class="el" href="d0/d80/classLFGRaidBrowserAndLevelsTest.html#ab5e9352cc2529c4dd1f55d1ba92e7593">LFGRaidBrowserAndLevelsTest</a>, <a class="el" href="db/d14/classLootTemplate.html#a4fdcb75cf6da66b6fdea7e39e6740469">LootTemplate</a></li>
 <li>_guardEluneGUID&#160;:&#160;<a class="el" href="df/dd6/structnpc__ranshalla_1_1npc__ranshallaAI.html#a575afe78a40c8d49a928772fbec64dd9">npc_ranshalla::npc_ranshallaAI</a></li>
 <li>_guardFirstGUID&#160;:&#160;<a class="el" href="dd/d76/structinstance__forge__of__souls_1_1instance__forge__of__souls__InstanceScript.html#a0c305bbb2f44d544054eeef92caa994c">instance_forge_of_souls::instance_forge_of_souls_InstanceScript</a>, <a class="el" href="d2/d22/structinstance__pit__of__saron_1_1instance__pit__of__saron__InstanceScript.html#af8a943b4d12ab0243797d51468ee7b62">instance_pit_of_saron::instance_pit_of_saron_InstanceScript</a></li>
 <li>_guardGuid&#160;:&#160;<a class="el" href="d9/dc7/structinstance__violet__hold_1_1instance__violet__hold__InstanceMapScript.html#ab47e7162695bb88a9fdcc6bc28d5833f">instance_violet_hold::instance_violet_hold_InstanceMapScript</a></li>
@@ -1220,8 +1231,6 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_hasFlag&#160;:&#160;<a class="el" href="db/d03/classspell__gen__model__visible.html#adb5058ba54ea53db9fdc9251a44619aa">spell_gen_model_visible</a></li>
 <li>_hasGemCondition&#160;:&#160;<a class="el" href="d9/df7/classConditionMgr.html#aaecc438a1fd2f044dea0dc38fd3531c0">ConditionMgr</a></li>
 <li>_hasItems&#160;:&#160;<a class="el" href="d2/d8b/classLockedQueue.html#a315121b07de0eec5250777b2d95a5782">LockedQueue&lt; T, StorageType &gt;</a></li>
-<li>_hasLiquidData&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#aa5c686c1b13d9e715ba89e29cc855993">GridTerrainData</a></li>
-<li>_hasLiquidMap&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#ac7455309e1fc8439a9c0641b16e73033">GridTerrainData</a></li>
 <li>_hasNewSockets&#160;:&#160;<a class="el" href="d5/d87/classNetworkThread.html#a3f7c74200804ed6e49cffca48f14d0a7">NetworkThread&lt; SocketType &gt;</a></li>
 <li>_hasOocTimedEvents&#160;:&#160;<a class="el" href="d0/d1f/classSmartScript.html#af459326933787f311fc9f0b9882e1f9b">SmartScript</a></li>
 <li>_hasParty&#160;:&#160;<a class="el" href="d0/d40/structnpc__pet__gen__imp__in__a__bottle.html#a192d9e2ba340040cb6ba5c0f324ffb2d">npc_pet_gen_imp_in_a_bottle</a></li>
@@ -1300,6 +1309,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_idx&#160;:&#160;<a class="el" href="de/dfe/structnpc__expedition__defender.html#ae50289231fcaac124f78246774dda01e">npc_expedition_defender</a>, <a class="el" href="d3/d78/structnpc__expedition__trapper.html#ae24ec016a0f29f7bcb41935e1991f9fa">npc_expedition_trapper</a></li>
 <li>_ignoreFlags&#160;:&#160;<a class="el" href="d7/dff/structDynamicTreeIntersectionCallback.html#a6559c66c8451c32078187a1c43b3a85e">DynamicTreeIntersectionCallback</a></li>
 <li>_immunityInfo&#160;:&#160;<a class="el" href="d2/de9/classSpellInfo.html#a8c4a6ad9ddd063a03c252b79ab767361">SpellInfo</a></li>
+<li>_impassableBottoms&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a78786dcb102a562b8d64d1fd7c3d77fe">GridTerrainData</a></li>
 <li>_impl&#160;:&#160;<a class="el" href="dd/d5b/classAcore_1_1Asio_1_1IoContext.html#a22cdb3c45a6dbacb13f90f654bc0c65d">Acore::Asio::IoContext</a>, <a class="el" href="d9/dac/classAcore_1_1Asio_1_1Resolver.html#a08ed9183a6338606524c44f0fd5695a0">Acore::Asio::Resolver</a></li>
 <li>_inBerserk&#160;:&#160;<a class="el" href="d1/da8/structboss__doomlord__kazzak_1_1boss__doomlordkazzakAI.html#a996d17128aca96c00c8416957ebc24d0">boss_doomlord_kazzak::boss_doomlordkazzakAI</a></li>
 <li>_InBGFreeSlotQueue&#160;:&#160;<a class="el" href="df/da7/classBattleground.html#a3a50c0a76041fe9443af190dcfcfcd6b">Battleground</a></li>
@@ -1597,16 +1607,8 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_lifetimeMaxPlayerCount&#160;:&#160;<a class="el" href="d6/d39/classWorld.html#aaa68dead25b047e6d2ac03f5e57c553a">World</a></li>
 <li>_limit&#160;:&#160;<a class="el" href="d7/de0/classspell__gen__absorb0__hitlimit1.html#a5985a97749e318e3ccba4c96724d8704">spell_gen_absorb0_hitlimit1</a>, <a class="el" href="df/dd9/classWorldPackets_1_1Array.html#ad54cf12a2a831141edc38754443c0f2b">WorldPackets::Array&lt; T, N &gt;</a></li>
 <li>_linkedRespawnStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#acbb58b0bcbfa04941f30b61102b268cd">ObjectMgr</a></li>
-<li>_liquidCellTypes&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a3dcfd3949a27d35a0940b876ad1dbc7c">GridTerrainData</a></li>
+<li>_liquidChunks&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a36f6ab6a498567a2ac18b67b7430aa5e">GridTerrainData</a></li>
 <li>_liquidData&#160;:&#160;<a class="el" href="d4/dd0/classWorldObject.html#a9f7733b0ef4500895551403c6b4071d7">WorldObject</a></li>
-<li>_liquidGlobalEntry&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#aa3c92ea057e52af6e0bcc37bd172c4cb">GridTerrainData</a></li>
-<li>_liquidGlobalFlags&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a3b8e66a3d4df99eaf187209f2b109f0b">GridTerrainData</a></li>
-<li>_liquidHeight&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#ab80e877b3f446ac2ae90b9cfec024802">GridTerrainData</a></li>
-<li>_liquidLevel&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#ac702c404141388454f758ec4c063cc2a">GridTerrainData</a></li>
-<li>_liquidMap&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#afb5230e1ba958100d24a5d84a8cb76b8">GridTerrainData</a></li>
-<li>_liquidOffX&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a0cf09853739a0af1730d5b1aff61c732">GridTerrainData</a></li>
-<li>_liquidOffY&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a24841aac45b8853cfa9c947645281bd6">GridTerrainData</a></li>
-<li>_liquidWidth&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a7fa8061a425f8a907107b618e314da7a">GridTerrainData</a></li>
 <li>_listOfMobs&#160;:&#160;<a class="el" href="d9/d6d/structnpc__vh__teleportation__portal.html#a8856350d299bfb25a4e77bb8753afa14">npc_vh_teleportation_portal</a></li>
 <li>_livingEmberCount&#160;:&#160;<a class="el" href="d2/db3/structboss__halion_1_1boss__halionAI.html#af6af6482467f3a08fbe1c65f3b2b1552">boss_halion::boss_halionAI</a></li>
 <li>_Load()&#160;:&#160;<a class="el" href="d5/d0f/classAuraScript.html#ab8d29f3b759d2a05f502518feaed6398">AuraScript</a>, <a class="el" href="df/d92/classSpellScript.html#a3bb425c3716feeaf21e50102d5ff7202">SpellScript</a></li>
@@ -1670,6 +1672,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_lootStateUnitGUID&#160;:&#160;<a class="el" href="de/d1c/classGameObject.html#a85e979ddfe09af1a23cdcc5b4ba3a0ce">GameObject</a></li>
 <li>_lootTemplateA&#160;:&#160;<a class="el" href="d5/d18/classLootItemStorageTest.html#abb5ffe98875f282b141f66df06e591a3">LootItemStorageTest</a></li>
 <li>_lootTemplateB&#160;:&#160;<a class="el" href="d5/d18/classLootItemStorageTest.html#aade2571d5c13319991d6aea37458e623">LootItemStorageTest</a></li>
+<li>_lootTemplates&#160;:&#160;<a class="el" href="d1/de0/classLootStore.html#abc7b12f985696b6fd9633f8dd1e6427b">LootStore</a></li>
 <li>_lorkhanDied&#160;:&#160;<a class="el" href="d4/dbc/structboss__thekal.html#a0f84ad2f224fe29fc4ddde3258200e10">boss_thekal</a></li>
 <li>_lovePotionComplete&#160;:&#160;<a class="el" href="d3/d1a/structnpc__mistress__nagmara.html#a465a813899f54ffd56e1279c361f893e">npc_mistress_nagmara</a>, <a class="el" href="dd/d4c/structnpc__rocknot.html#a7d416069c92b45f4198fa3e3b2f3aaf7">npc_rocknot</a></li>
 <li>_lovePotionEvent&#160;:&#160;<a class="el" href="d3/d1a/structnpc__mistress__nagmara.html#a3efd2dd9fc3be6ed68bab1f37ed5f37f">npc_mistress_nagmara</a>, <a class="el" href="dd/d4c/structnpc__rocknot.html#a0f1eaf469b39dd898d1c4447b5a4519a">npc_rocknot</a></li>
@@ -1696,7 +1699,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_manager&#160;:&#160;<a class="el" href="d7/d4c/classlfg_1_1LFGQueueJoinTest.html#aa51cc763acc5150ebadb44bfda11e6a2">lfg::LFGQueueJoinTest</a>, <a class="el" href="dd/d09/classLFGDungeonCooldownTest.html#aa0ff96df29c13a393f60d6dfb6c60419">LFGDungeonCooldownTest</a></li>
 <li>_manyWhelpsAvailable&#160;:&#160;<a class="el" href="d1/d88/structboss__onyxia.html#aef1cdea4637777c08766bf77d70ad39a">boss_onyxia</a></li>
 <li>_manyWhelpsCounter&#160;:&#160;<a class="el" href="d8/dd1/structinstance__onyxias__lair_1_1instance__onyxias__lair__InstanceMapScript.html#a12ae296ca9228ff62e1f564540cb2d59">instance_onyxias_lair::instance_onyxias_lair_InstanceMapScript</a></li>
-<li>_map&#160;:&#160;<a class="el" href="d4/d58/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__enum__v_3_01T_01_4_01_4_01_4.html#a97e69e0044967ebb5369bfa0f46bd7bf">Acore::Impl::ChatCommands::ArgInfo&lt; T, std::enable_if_t&lt; std::is_enum_v&lt; T &gt; &gt; &gt;</a>, <a class="el" href="d2/dea/classGameEventAIHookWorker.html#a18f86ccb1f2e2e7b5b8e31637a2656b4">GameEventAIHookWorker</a>, <a class="el" href="d0/d69/classGridObjectLoader.html#a1d3ca2b103b23a95fb208ee64fe4037b">GridObjectLoader</a>, <a class="el" href="d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">GridTerrainLoader</a>, <a class="el" href="d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">MapCollisionData</a>, <a class="el" href="d9/d8b/classMapGridManager.html#a16a35fb94355d6542a2ef634f5411243">MapGridManager</a>, <a class="el" href="d8/d86/classModAuraStorage.html#adab59b7205c818b649185f4feebead8c">ModAuraStorage</a>, <a class="el" href="d2/dd6/classOutdoorPvP.html#a73862168f52d9bc8881e18e6a8f9ba3f">OutdoorPvP</a></li>
+<li>_map&#160;:&#160;<a class="el" href="d4/d58/structAcore_1_1Impl_1_1ChatCommands_1_1ArgInfo_3_01T_00_01std_1_1enable__if__t_3_01std_1_1is__enum__v_3_01T_01_4_01_4_01_4.html#a97e69e0044967ebb5369bfa0f46bd7bf">Acore::Impl::ChatCommands::ArgInfo&lt; T, std::enable_if_t&lt; std::is_enum_v&lt; T &gt; &gt; &gt;</a>, <a class="el" href="d2/dea/classGameEventAIHookWorker.html#a18f86ccb1f2e2e7b5b8e31637a2656b4">GameEventAIHookWorker</a>, <a class="el" href="d0/d69/classGridObjectLoader.html#a1d3ca2b103b23a95fb208ee64fe4037b">GridObjectLoader</a>, <a class="el" href="d5/d61/classGridTerrainLoader.html#a2547ac0b9ee6ae7b760227d5051dea85">GridTerrainLoader</a>, <a class="el" href="d0/d17/classImpassableChunkTest.html#a8e508f243332a32b86e5951c7545a750">ImpassableChunkTest</a>, <a class="el" href="d6/db7/classMapCollisionData.html#af6e685ca98230858dd13b08eb5d6175c">MapCollisionData</a>, <a class="el" href="d9/d8b/classMapGridManager.html#a16a35fb94355d6542a2ef634f5411243">MapGridManager</a>, <a class="el" href="d8/d86/classModAuraStorage.html#adab59b7205c818b649185f4feebead8c">ModAuraStorage</a>, <a class="el" href="d2/dd6/classOutdoorPvP.html#a73862168f52d9bc8881e18e6a8f9ba3f">OutdoorPvP</a></li>
 <li>_mapChangeOrderCounter&#160;:&#160;<a class="el" href="db/de1/classPlayerMovementMgr.html#a2c51eb1e90381c73360598ab114fffab">PlayerMovementMgr</a></li>
 <li>_mapCollisionData&#160;:&#160;<a class="el" href="d7/db0/classMap.html#a7e805afbdbd090bb7e755969eb532cdc">Map</a></li>
 <li>_mapEntry&#160;:&#160;<a class="el" href="db/dca/classMapScript.html#a280ca8d9bfa672c10d34a99db53d2959">MapScript&lt; TMap &gt;</a></li>
@@ -1760,7 +1763,6 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_mightyBlowTimer&#160;:&#160;<a class="el" href="d0/d39/structboss__general__angerforge.html#a7bd4ccf9648804c972dec5d7a35eaaa4">boss_general_angerforge</a></li>
 <li>_mimironTramUsed&#160;:&#160;<a class="el" href="d7/dc5/structinstance__ulduar_1_1instance__ulduar__InstanceMapScript.html#a5cde0ab5d71242b2f84915f873f46ce2">instance_ulduar::instance_ulduar_InstanceMapScript</a></li>
 <li>_minDist&#160;:&#160;<a class="el" href="d3/d03/classCatsTargetSelector.html#a28f5ca413d51073294888cfc97c21b04">CatsTargetSelector</a>, <a class="el" href="dc/d48/structRangeSelector.html#ac1ce7a7a7ad6d033972b449867a1c5bf">RangeSelector</a></li>
-<li>_minHeightPlanes&#160;:&#160;<a class="el" href="de/d5e/classGridTerrainData.html#a35cad0d666ee7dd001d7c98f81ed0508">GridTerrainData</a></li>
 <li>_miniBosses&#160;:&#160;<a class="el" href="d5/df4/structinstance__scholomance_1_1instance__scholomance__InstanceMapScript.html#ae28f9a4784448ad00206e88f135c04ab">instance_scholomance::instance_scholomance_InstanceMapScript</a></li>
 <li>_minionGuids&#160;:&#160;<a class="el" href="d6/d9d/structnpc__icc__orb__controller.html#a75c655bb0bb9af2cded799caa5d437fa">npc_icc_orb_controller</a></li>
 <li>_minionInCombat&#160;:&#160;<a class="el" href="d7/d3c/structboss__krik__thir_1_1boss__krik__thirAI.html#ac07e8e45693b3239bc061e5500880833">boss_krik_thir::boss_krik_thirAI</a></li>
@@ -1837,7 +1839,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_mysticBuffetStack&#160;:&#160;<a class="el" href="da/da4/structboss__sindragosa_1_1boss__sindragosaAI.html#a9cfaa3b61da9a7aad88c2d2a537f0821">boss_sindragosa::boss_sindragosaAI</a></li>
 <li>_N&#160;:&#160;<a class="el" href="dd/d8b/classAcore_1_1Crypto_1_1SRP6.html#a6467d93d9b2c57d6676c2351eb5a4e0a">Acore::Crypto::SRP6</a></li>
 <li>_nagmaraGuid&#160;:&#160;<a class="el" href="dd/d4c/structnpc__rocknot.html#a243dbf155c31e3cf291f70052c764032">npc_rocknot</a></li>
-<li>_name&#160;:&#160;<a class="el" href="d7/d91/structAcore_1_1ChatCommands_1_1AccountIdentifier.html#a63bb52a0619ceef7b1af1b97d52a7373">Acore::ChatCommands::AccountIdentifier</a>, <a class="el" href="d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a4315363c5d25bb157481cbbd3fa0286f">Acore::ChatCommands::ChatCommandBuilder</a>, <a class="el" href="dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#ad0f2f7c96817c6e0c1c77c21a299cb70">Acore::ChatCommands::PlayerIdentifier</a>, <a class="el" href="db/da6/classAcore_1_1Impl_1_1ChatCommands_1_1ChatCommandNode.html#a1f03e3c4c3582ac4668fe1387b23d9fa">Acore::Impl::ChatCommands::ChatCommandNode</a>, <a class="el" href="d2/d48/classChannel.html#afb194413e32dd195d4a09b6f6d025328">Channel</a>, <a class="el" href="de/d28/classrbac_1_1RBACData.html#a66b5d5d6316092782ac43701dae83f25">rbac::RBACData</a>, <a class="el" href="d6/db3/classrbac_1_1RBACPermission.html#ae02a379ae6f8bee804942a4ca6d98aba">rbac::RBACPermission</a>, <a class="el" href="d8/d9a/classScriptObject.html#a90b63e382cac17922ae57fe22b84718c">ScriptObject</a></li>
+<li>_name&#160;:&#160;<a class="el" href="d7/d91/structAcore_1_1ChatCommands_1_1AccountIdentifier.html#a63bb52a0619ceef7b1af1b97d52a7373">Acore::ChatCommands::AccountIdentifier</a>, <a class="el" href="d1/d40/structAcore_1_1ChatCommands_1_1ChatCommandBuilder.html#a4315363c5d25bb157481cbbd3fa0286f">Acore::ChatCommands::ChatCommandBuilder</a>, <a class="el" href="dd/d32/structAcore_1_1ChatCommands_1_1PlayerIdentifier.html#ad0f2f7c96817c6e0c1c77c21a299cb70">Acore::ChatCommands::PlayerIdentifier</a>, <a class="el" href="db/da6/classAcore_1_1Impl_1_1ChatCommands_1_1ChatCommandNode.html#a1f03e3c4c3582ac4668fe1387b23d9fa">Acore::Impl::ChatCommands::ChatCommandNode</a>, <a class="el" href="d2/d48/classChannel.html#afb194413e32dd195d4a09b6f6d025328">Channel</a>, <a class="el" href="d1/de0/classLootStore.html#a55a65665d1854742aa2600ce99949898">LootStore</a>, <a class="el" href="de/d28/classrbac_1_1RBACData.html#a66b5d5d6316092782ac43701dae83f25">rbac::RBACData</a>, <a class="el" href="d6/db3/classrbac_1_1RBACPermission.html#ae02a379ae6f8bee804942a4ca6d98aba">rbac::RBACPermission</a>, <a class="el" href="d8/d9a/classScriptObject.html#a90b63e382cac17922ae57fe22b84718c">ScriptObject</a></li>
 <li>_nativeObjectScale&#160;:&#160;<a class="el" href="db/dd5/classCreature.html#ac09dd9408397f2050fe6b79028c9292e">Creature</a></li>
 <li>_navMesh&#160;:&#160;<a class="el" href="d6/d09/classMMapData.html#ae41a024489dbe5d11ba6dceed6b7442f">MMapData</a>, <a class="el" href="d3/d93/classPathGenerator.html#acdf006feac507461208204f99f08edd3">PathGenerator</a></li>
 <li>_navMeshQuery&#160;:&#160;<a class="el" href="d6/d09/classMMapData.html#a237375e56702f7e83c9e13e1f959cfdb">MMapData</a>, <a class="el" href="d3/d93/classPathGenerator.html#a56b096ed07d3b7640a88d2b7a675cd3e">PathGenerator</a></li>
@@ -1931,7 +1933,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_oldReactState&#160;:&#160;<a class="el" href="dd/d80/structCharmInfo.html#ac6b8b44a93d7dd08be91fd480e649c00">CharmInfo</a></li>
 <li>_oldState&#160;:&#160;<a class="el" href="d6/d79/classOPvPCapturePoint.html#a44bf910f32248541761a26e2e071f823">OPvPCapturePoint</a></li>
 <li>_oldTemplate&#160;:&#160;<a class="el" href="d4/db4/classWandCombatTestFixture.html#ad1c9374e95926ad7b5db5a6e7081bea9">WandCombatTestFixture</a></li>
-<li>_oldTemplateSize&#160;:&#160;<a class="el" href="d5/d18/classLootItemStorageTest.html#a237215afa2b5e4841558b1e9fa8caae2">LootItemStorageTest</a>, <a class="el" href="db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">SpellExecuteLogTest</a>, <a class="el" href="d4/db4/classWandCombatTestFixture.html#ae2ae5df503f3939884825ff3dc1ea51d">WandCombatTestFixture</a></li>
+<li>_oldTemplateSize&#160;:&#160;<a class="el" href="d1/dc5/classFishingBobberTest.html#a8dc3ae78c44febb434a262ab1351c3ae">FishingBobberTest</a>, <a class="el" href="d5/d18/classLootItemStorageTest.html#a237215afa2b5e4841558b1e9fa8caae2">LootItemStorageTest</a>, <a class="el" href="db/dcc/classSpellExecuteLogTest.html#aa0da74516bad0dd52a76e3129e7ca406">SpellExecuteLogTest</a>, <a class="el" href="d4/db4/classWandCombatTestFixture.html#ae2ae5df503f3939884825ff3dc1ea51d">WandCombatTestFixture</a></li>
 <li>_online&#160;:&#160;<a class="el" href="d5/d65/structlfg_1_1RBInternalInfo.html#a2384f094759df9206881d4c3935c6d59">lfg::RBInternalInfo</a>, <a class="el" href="df/d30/classThreatReference.html#aad1e98407ab158ff4bac75b2bacfd5b5">ThreatReference</a></li>
 <li>_OnTrigger()&#160;:&#160;<a class="el" href="de/d2f/classat__anubrekhan__entrance.html#a001fbe40f371a520e68cd7e57e8ae16d">at_anubrekhan_entrance</a>, <a class="el" href="d4/dcb/classat__faerlina__entrance.html#a06b50e6a689e0064a497c670de46a678">at_faerlina_entrance</a>, <a class="el" href="d9/d2c/classat__hol__hall__of__watchers.html#adc0ed221142741010c5607f9473ed2f1">at_hol_hall_of_watchers</a>, <a class="el" href="d4/df1/classat__icc__spire__frostwyrm.html#a67e320fb8ada7cb2c87f5944395fa174">at_icc_spire_frostwyrm</a>, <a class="el" href="dd/ded/classat__karazhan__side__entrance.html#a80d0018a9442ef7f0834dc329047e135">at_karazhan_side_entrance</a>, <a class="el" href="d7/d09/classat__rp__nethekurse.html#a93001d6dda7b2711f1efe100ffab5879">at_rp_nethekurse</a>, <a class="el" href="d2/d59/classat__sunwell__eredar__twins.html#aa862756c9905e2cb10d60c70b47919aa">at_sunwell_eredar_twins</a>, <a class="el" href="d6/d8b/classat__sunwell__madrigosa.html#a137c231ea66d3781080a5617a2ffcc9e">at_sunwell_madrigosa</a>, <a class="el" href="d9/df6/classat__thaddius__entrance.html#a5e8954c265ead9ab5347b8921e5bd1bb">at_thaddius_entrance</a>, <a class="el" href="d0/d83/classat__twin__emperors.html#a466ba3bbf21b33f064a056eef63291ce">at_twin_emperors</a>, <a class="el" href="df/d54/classat__underbog__ghazan.html#a82d82a14a3d5c5125c331df126b9006a">at_underbog_ghazan</a>, <a class="el" href="d3/dc8/classat__zulgurub__bloodfire__pit__speech.html#aeb9d0e2da05a7a11ce54dbe91ca75d69">at_zulgurub_bloodfire_pit_speech</a>, <a class="el" href="d7/dba/classat__zulgurub__bridge__speech.html#a1a3dbb3cbfbeb50c653134b8bae773f0">at_zulgurub_bridge_speech</a>, <a class="el" href="db/d18/classat__zulgurub__edge__of__madness__speech.html#ab04b77d7521296cd271f763274d09841">at_zulgurub_edge_of_madness_speech</a>, <a class="el" href="df/de0/classat__zulgurub__entrance__speech.html#a7f719eab3ca9fa7d5e7a26f721dc9f50">at_zulgurub_entrance_speech</a>, <a class="el" href="d2/d62/classat__zulgurub__temple__speech.html#a6176a8a2391baf320186868a2e8671ac">at_zulgurub_temple_speech</a>, <a class="el" href="d7/d4b/classOnlyOnceAreaTriggerScript.html#a6da93a21c84345bd77e467377810e756">OnlyOnceAreaTriggerScript</a></li>
 <li>_oozeFloodDummyGUIDs&#160;:&#160;<a class="el" href="df/d7a/structboss__rotface_1_1boss__rotfaceAI.html#a28e859c796fc210cba9a1ac7bfd0124a">boss_rotface::boss_rotfaceAI</a></li>
@@ -2025,6 +2027,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_pendingCanFlyResync&#160;:&#160;<a class="el" href="db/de1/classPlayerMovementMgr.html#a960898b25943a6cbb2fe4b5051a07825">PlayerMovementMgr</a></li>
 <li>_pendingChargeDrops&#160;:&#160;<a class="el" href="db/dce/classAura.html#ace7cb3511122dc2604f818502e061948">Aura</a></li>
 <li>_PendingChecks&#160;:&#160;<a class="el" href="dd/d0d/classWardenWin.html#a463e1f12600b12ddf54f762093ae57f0">WardenWin</a></li>
+<li>_pendingControlledRoot&#160;:&#160;<a class="el" href="db/de1/classPlayerMovementMgr.html#a24768c52259cc230c82eecacbba78945">PlayerMovementMgr</a></li>
 <li>_pendingDistancing&#160;:&#160;<a class="el" href="da/ddc/classSmartAI.html#a2bc7803b75339425cbcb4d7c79621171">SmartAI</a></li>
 <li>_pendingDropTime&#160;:&#160;<a class="el" href="db/dce/classAura.html#a5c935797aeca2f8de1e0472afa12f410">Aura</a></li>
 <li>_pendingDynamicDifficultyChange&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a7756e803744cc93ccdbca53f664afcb0">Player</a></li>
@@ -2046,6 +2049,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_permissions&#160;:&#160;<a class="el" href="df/d72/classAccountMgr.html#a1f4ecbdae8c367e74eed00e297e8b35d">AccountMgr</a>, <a class="el" href="de/da7/structAcore_1_1ChatCommands_1_1ChatCommandBuilder_1_1InvokerEntry.html#a9567278ccb4896bcb2e8293df0ab909f">Acore::ChatCommands::ChatCommandBuilder::InvokerEntry</a></li>
 <li>_perms&#160;:&#160;<a class="el" href="d6/db3/classrbac_1_1RBACPermission.html#a2c9bd034968018bb631f4d5145c16fff">rbac::RBACPermission</a></li>
 <li>_petAutocastPreferences&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a9cc5509d1df0257b711666427a7d0f53">Player</a></li>
+<li>_petCastFailedSent&#160;:&#160;<a class="el" href="d1/d16/classSpell.html#afdfc8f5d12da36642c05e87ac5ae52ea">Spell</a></li>
 <li>_petHalfLocaleName0&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a2fd2d681edea8e6bb6a022db18101244">ObjectMgr</a></li>
 <li>_petHalfLocaleName1&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#ab44f9f98f00f074c0d5a4c874951b986">ObjectMgr</a></li>
 <li>_petHalfName0&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a8f3fb21627d61d40955973d5594db196">ObjectMgr</a></li>
@@ -2187,6 +2191,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_questOfferRewardLocaleStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a03fd5eacb1fa27afbb6be547ccf65c8d">ObjectMgr</a></li>
 <li>_questPOIStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#af389c6368715c90b7d28c1c99a25017b">ObjectMgr</a></li>
 <li>_questRequestItemsLocaleStore&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a44226e0b27946b21ce286539e4b709ac">ObjectMgr</a></li>
+<li>_quests&#160;:&#160;<a class="el" href="db/d76/classQuestDialogStatusTest.html#a85aa104b79b4a2665d1d2ee2342185a2">QuestDialogStatusTest</a></li>
 <li>_questTemplates&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#a9f3d91a651ac29b8624b7f8bc380d167">ObjectMgr</a></li>
 <li>_questTemplatesFast&#160;:&#160;<a class="el" href="d5/dfb/classObjectMgr.html#adba5c77cb5652ea617599ea9970448fc">ObjectMgr</a></li>
 <li>_questToEventConditions&#160;:&#160;<a class="el" href="d3/d92/classGameEventMgr.html#accbec52c8ba6532ef237a4f7d043bc5d">GameEventMgr</a></li>
@@ -2209,6 +2214,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_rank&#160;:&#160;<a class="el" href="d8/de1/structCalendarInvite.html#a2048bc229d49660b03b0a6454a8d04cd">CalendarInvite</a></li>
 <li>_raptorCount&#160;:&#160;<a class="el" href="d1/d0a/structboss__dred_1_1boss__dredAI.html#a95aa63c18d7e1f2dec2491ac4649a378">boss_dred::boss_dredAI</a></li>
 <li>_rasHuman&#160;:&#160;<a class="el" href="d5/df4/structinstance__scholomance_1_1instance__scholomance__InstanceMapScript.html#ab0ad333c9e6b819060f2dcb09e4086e8">instance_scholomance::instance_scholomance_InstanceMapScript</a></li>
+<li>_ratesAllowed&#160;:&#160;<a class="el" href="d1/de0/classLootStore.html#a990b5adb9e5f0388b4f273f414b52ec1">LootStore</a></li>
 <li>_RavenousworgGUID&#160;:&#160;<a class="el" href="d0/d3e/structnpc__emily_1_1npc__emilyAI.html#aa2a5e45366be9f89221453e00179e1a3">npc_emily::npc_emilyAI</a></li>
 <li>_RBACData&#160;:&#160;<a class="el" href="d8/d74/classWorldSession.html#a63bf0d0ae8ad5baf5e94787c7ac4592c">WorldSession</a></li>
 <li>_rbBufferDeleted&#160;:&#160;<a class="el" href="d2/dbc/classlfg_1_1LFGMgr.html#a49bb71f7f78a45906a1ba9cd64dda0f0">lfg::LFGMgr</a></li>
@@ -2217,6 +2223,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_rbCopy&#160;:&#160;<a class="el" href="d2/dbc/classlfg_1_1LFGMgr.html#ae19d7967dbab47320a78de713247e16e">lfg::LFGMgr</a></li>
 <li>_rbDroppedGroups&#160;:&#160;<a class="el" href="d2/dbc/classlfg_1_1LFGMgr.html#ac6c6bee01dc03b67e677ab0d61cee82b">lfg::LFGMgr</a></li>
 <li>_rbPrevGroups&#160;:&#160;<a class="el" href="d2/dbc/classlfg_1_1LFGMgr.html#a23cb2f7b7b77051c245fd86948dd8b4b">lfg::LFGMgr</a></li>
+<li>_rcContext&#160;:&#160;<a class="el" href="dd/d2d/classMMAP_1_1TileBuilder.html#ad127c0024ea329061d79aeeba6e8ebdd">MMAP::TileBuilder</a></li>
 <li>_reachedPlatform&#160;:&#160;<a class="el" href="d1/dde/structboss__ghazan.html#af3476318b4721bd52facaf735eabb1f9">boss_ghazan</a></li>
 <li>_readBuffer&#160;:&#160;<a class="el" href="d7/dc0/classRASession.html#a899e34097702112e05e942a33ebcb1d2">RASession</a>, <a class="el" href="d4/d33/classSocket.html#ad06cbfa1d83dd5c1d4c2a087c3078d70">Socket&lt; T &gt;</a></li>
 <li>_realenGUID&#160;:&#160;<a class="el" href="dc/d56/structnpc__eastvale__peasent.html#aad06364be8698b5ba69cd229e2a5085b">npc_eastvale_peasent</a></li>
@@ -2389,6 +2396,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <li>_SaveDailyQuestStatus()&#160;:&#160;<a class="el" href="d2/d4b/classPlayer.html#a42d11f3a36bf8318942f370b9b50a830">Player</a></li>
 <li>_savedCount&#160;:&#160;<a class="el" href="d1/d09/structnpc__eris__hevenfire_1_1npc__eris__hevenfireAI.html#aef83dfb3c6c737af77b63b650fdf5749">npc_eris_hevenfire::npc_eris_hevenfireAI</a></li>
 <li>_savedFacialHairs&#160;:&#160;<a class="el" href="d1/d56/classCharCreateRulesTest.html#a87d542836a9584f1ead2600749c6c248">CharCreateRulesTest</a></li>
+<li>_savedFishTemplate&#160;:&#160;<a class="el" href="d1/dc5/classFishingBobberTest.html#aaa4a0baea1f1134c0cf00686fe6bcf50">FishingBobberTest</a></li>
 <li>_savedOptions&#160;:&#160;<a class="el" href="d1/def/classLFGProposalAndRewardTest.html#a2e9aef760ffa76f98d28ca4b8a0f27db">LFGProposalAndRewardTest</a>, <a class="el" href="d0/d80/classLFGRaidBrowserAndLevelsTest.html#ab666b93973e4fb38b675b20adca617ab">LFGRaidBrowserAndLevelsTest</a></li>
 <li>_savedSections&#160;:&#160;<a class="el" href="d1/d56/classCharCreateRulesTest.html#a4945dca91671043b4c2fdb0980e77248">CharCreateRulesTest</a></li>
 <li>_savedTemplates&#160;:&#160;<a class="el" href="db/dcc/classSpellExecuteLogTest.html#a6133d68ded8037bda9a62fcf36cd3cde">SpellExecuteLogTest</a></li>
@@ -3042,7 +3050,7 @@ $(document).ready(function(){initNavTree('functions__.html',''); initResizable()
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:09:08 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

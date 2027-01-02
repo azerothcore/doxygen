@@ -668,6 +668,7 @@ var group__u2w =
       [ "SendAuctionCommandResult", "d8/d74/classWorldSession.html#a6486b126ca1f3752c48590b06a68f684", null ],
       [ "SendAuctionHello", "d8/d74/classWorldSession.html#a02825225ab804d5f3bbcdd9ce5da981b", null ],
       [ "SendAuctionOwnerNotification", "d8/d74/classWorldSession.html#abbe176186a47910e0a6acad5adab4c49", null ],
+      [ "SendAuctionRemovedNotification", "d8/d74/classWorldSession.html#a499647015a79a364f3e2d6947e67e02c", null ],
       [ "SendAuthResponse", "d8/d74/classWorldSession.html#af453aa80f317cf0f46485ee5ff22549b", null ],
       [ "SendAuthWaitQueue", "d8/d74/classWorldSession.html#a674949c1e0c8d83d72658712820b2f12", null ],
       [ "SendBattleGroundList", "d8/d74/classWorldSession.html#af71c30216ee03e9a298661e9df5e1f5d", null ],

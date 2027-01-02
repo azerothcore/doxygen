@@ -252,13 +252,13 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  138</span>    {</div>
-<div class="line"><span class="lineno">  139</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>)</div>
-<div class="line"><span class="lineno">  140</span>            delete itr.second;</div>
-<div class="line"><span class="lineno">  141</span>    }</div>
-<div class="ttc" id="aclassAuctionHouseObject_html_a92e8694ba6d22e26bedb19b2d0619a9f"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">AuctionHouseObject::_auctionsMap</a></div><div class="ttdeci">AuctionEntryMap _auctionsMap</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:185</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  141</span>    {</div>
+<div class="line"><span class="lineno">  142</span>        <span class="keywordflow">for</span> (<span class="keyword">auto</span>&amp; itr : <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>)</div>
+<div class="line"><span class="lineno">  143</span>            delete itr.second;</div>
+<div class="line"><span class="lineno">  144</span>    }</div>
+<div class="ttc" id="aclassAuctionHouseObject_html_a92e8694ba6d22e26bedb19b2d0619a9f"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">AuctionHouseObject::_auctionsMap</a></div><div class="ttdeci">AuctionEntryMap _auctionsMap</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:188</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>.</p>
 
 </div>
 </div>
@@ -278,24 +278,24 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  518</span>{</div>
-<div class="line"><span class="lineno">  519</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(auction);</div>
-<div class="line"><span class="lineno">  520</span> </div>
-<div class="line"><span class="lineno">  521</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>[auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">Id</a>] = auction;</div>
-<div class="line"><span class="lineno">  522</span>    <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">PushExpiry</a>(auction);</div>
-<div class="line"><span class="lineno">  523</span>    <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;GetAuctionHouseSearcher()-&gt;AddAuction(auction);</div>
+<div class="fragment"><div class="line"><span class="lineno">  522</span>{</div>
+<div class="line"><span class="lineno">  523</span>    <a class="code hl_define" href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a>(auction);</div>
 <div class="line"><span class="lineno">  524</span> </div>
-<div class="line"><span class="lineno">  525</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionAdd(<span class="keyword">this</span>, auction);</div>
-<div class="line"><span class="lineno">  526</span>}</div>
-<div class="ttc" id="aAuctionHouseMgr_8h_html_ac3e168154709326e99ab24a7d1395906"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a></div><div class="ttdeci">#define sAuctionMgr</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:251</div></div>
+<div class="line"><span class="lineno">  525</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>[auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">Id</a>] = auction;</div>
+<div class="line"><span class="lineno">  526</span>    <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">PushExpiry</a>(auction);</div>
+<div class="line"><span class="lineno">  527</span>    <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;GetAuctionHouseSearcher()-&gt;AddAuction(auction);</div>
+<div class="line"><span class="lineno">  528</span> </div>
+<div class="line"><span class="lineno">  529</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionAdd(<span class="keyword">this</span>, auction);</div>
+<div class="line"><span class="lineno">  530</span>}</div>
+<div class="ttc" id="aAuctionHouseMgr_8h_html_ac3e168154709326e99ab24a7d1395906"><div class="ttname"><a href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a></div><div class="ttdeci">#define sAuctionMgr</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:254</div></div>
 <div class="ttc" id="aErrors_8h_html_af343b20373ba49a92fce523e948f2ab3"><div class="ttname"><a href="../../d2/d0e/Errors_8h.html#af343b20373ba49a92fce523e948f2ab3">ASSERT</a></div><div class="ttdeci">#define ASSERT</div><div class="ttdef"><b>Definition</b> Errors.h:68</div></div>
-<div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:778</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_ab4c4a4db5bb3e970b97edaff34df00a4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">AuctionHouseObject::PushExpiry</a></div><div class="ttdeci">void PushExpiry(AuctionEntry const *auction)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:547</div></div>
-<div class="ttc" id="astructAuctionEntry_html_aa65a8b6b8be81f705378e2f510196c48"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">AuctionEntry::Id</a></div><div class="ttdeci">uint32 Id</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:100</div></div>
+<div class="ttc" id="aScriptMgr_8h_html_ae8161e629869974bc49b1cbfc73c1087"><div class="ttname"><a href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a></div><div class="ttdeci">#define sScriptMgr</div><div class="ttdef"><b>Definition</b> ScriptMgr.h:789</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_ab4c4a4db5bb3e970b97edaff34df00a4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">AuctionHouseObject::PushExpiry</a></div><div class="ttdeci">void PushExpiry(AuctionEntry const *auction)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:551</div></div>
+<div class="ttc" id="astructAuctionEntry_html_aa65a8b6b8be81f705378e2f510196c48"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">AuctionEntry::Id</a></div><div class="ttdeci">uint32 Id</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:103</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, <a class="el" href="../../#l00547">PushExpiry()</a>, <a class="el" href="../../#l00251">sAuctionMgr</a>, and <a class="el" href="../../#l00778">sScriptMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>, <a class="el" href="../../#l00068">ASSERT</a>, <a class="el" href="../../#l00103">AuctionEntry::Id</a>, <a class="el" href="../../#l00551">PushExpiry()</a>, <a class="el" href="../../#l00254">sAuctionMgr</a>, and <a class="el" href="../../#l00789">sScriptMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00158">WorldSession::HandleAuctionSellItem()</a>, and <a class="el" href="../../#l00388">AuctionHouseMgr::LoadAuctions()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00177">WorldSession::HandleAuctionSellItem()</a>, and <a class="el" href="../../#l00392">AuctionHouseMgr::LoadAuctions()</a>.</p>
 
 </div>
 </div>
@@ -321,22 +321,22 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  567</span>{</div>
-<div class="line"><span class="lineno">  568</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
-<div class="line"><span class="lineno">  569</span>    {</div>
-<div class="line"><span class="lineno">  570</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
-<div class="line"><span class="lineno">  571</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  572</span>    }</div>
-<div class="line"><span class="lineno">  573</span> </div>
-<div class="line"><span class="lineno">  574</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.size() &gt; <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.size() * 2 + 1024)</div>
-<div class="line"><span class="lineno">  575</span>        <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a14623e85cb8dbe351fafbffd29726ed9">RebuildExpiryHeap</a>();</div>
-<div class="line"><span class="lineno">  576</span>}</div>
-<div class="ttc" id="aclassAuctionHouseObject_html_a14623e85cb8dbe351fafbffd29726ed9"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a14623e85cb8dbe351fafbffd29726ed9">AuctionHouseObject::RebuildExpiryHeap</a></div><div class="ttdeci">void RebuildExpiryHeap()</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:553</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_af4cf5bb62650afbc70a053031c60c1c4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">AuctionHouseObject::_expiryHeap</a></div><div class="ttdeci">std::vector&lt; AuctionExpiryEntry &gt; _expiryHeap</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:186</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  571</span>{</div>
+<div class="line"><span class="lineno">  572</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
+<div class="line"><span class="lineno">  573</span>    {</div>
+<div class="line"><span class="lineno">  574</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
+<div class="line"><span class="lineno">  575</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  576</span>    }</div>
+<div class="line"><span class="lineno">  577</span> </div>
+<div class="line"><span class="lineno">  578</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.size() &gt; <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.size() * 2 + 1024)</div>
+<div class="line"><span class="lineno">  579</span>        <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a14623e85cb8dbe351fafbffd29726ed9">RebuildExpiryHeap</a>();</div>
+<div class="line"><span class="lineno">  580</span>}</div>
+<div class="ttc" id="aclassAuctionHouseObject_html_a14623e85cb8dbe351fafbffd29726ed9"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a14623e85cb8dbe351fafbffd29726ed9">AuctionHouseObject::RebuildExpiryHeap</a></div><div class="ttdeci">void RebuildExpiryHeap()</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:557</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_af4cf5bb62650afbc70a053031c60c1c4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">AuctionHouseObject::_expiryHeap</a></div><div class="ttdeci">std::vector&lt; AuctionExpiryEntry &gt; _expiryHeap</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:189</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>, <a class="el" href="../../#l00186">_expiryHeap</a>, and <a class="el" href="../../#l00553">RebuildExpiryHeap()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>, <a class="el" href="../../#l00189">_expiryHeap</a>, and <a class="el" href="../../#l00557">RebuildExpiryHeap()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00203">AuctionHousePerfTest::CompactHeap()</a>, <a class="el" href="../../#l00187">AuctionHousePerfTest::EraseDirect()</a>, <a class="el" href="../../#l00528">RemoveAuction()</a>, and <a class="el" href="../../#l00612">UpdateExpired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00203">AuctionHousePerfTest::CompactHeap()</a>, <a class="el" href="../../#l00187">AuctionHousePerfTest::EraseDirect()</a>, <a class="el" href="../../#l00532">RemoveAuction()</a>, and <a class="el" href="../../#l00616">UpdateExpired()</a>.</p>
 
 </div>
 </div>
@@ -363,14 +363,14 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  152</span>    {</div>
-<div class="line"><span class="lineno">  153</span>        AuctionEntryMap::const_iterator itr = <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.find(<span class="keywordtype">id</span>);</div>
-<div class="line"><span class="lineno">  154</span>        <span class="keywordflow">return</span> itr != <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.end() ? itr-&gt;second : <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  155</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  155</span>    {</div>
+<div class="line"><span class="lineno">  156</span>        AuctionEntryMap::const_iterator itr = <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.find(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  157</span>        <span class="keywordflow">return</span> itr != <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.end() ? itr-&gt;second : <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  158</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00480">WorldSession::HandleAuctionPlaceBid()</a>, <a class="el" href="../../#l00662">WorldSession::HandleAuctionRemoveItem()</a>, <a class="el" href="../../#l00578">PopNextExpiredAuction()</a>, <a class="el" href="../../#l00207">TEST_F()</a>, and <a class="el" href="../../#l00281">TEST_F()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00499">WorldSession::HandleAuctionPlaceBid()</a>, <a class="el" href="../../#l00681">WorldSession::HandleAuctionRemoveItem()</a>, <a class="el" href="../../#l00582">PopNextExpiredAuction()</a>, <a class="el" href="../../#l00207">TEST_F()</a>, and <a class="el" href="../../#l00281">TEST_F()</a>.</p>
 
 </div>
 </div>
@@ -396,11 +396,11 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  149</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>; }</div>
+<div class="fragment"><div class="line"><span class="lineno">  152</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>; }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l02440">WorldSession::HandleCharFactionOrRaceChangeCallback()</a>, and <a class="el" href="../../#l01897">debug_commandscript::HandleDebugFactionChangeCommand()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l02443">WorldSession::HandleCharFactionOrRaceChangeCallback()</a>, and <a class="el" href="../../#l01900">debug_commandscript::HandleDebugFactionChangeCommand()</a>.</p>
 
 </div>
 </div>
@@ -426,9 +426,9 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  147</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.begin(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  150</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.begin(); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>.</p>
 
 </div>
 </div>
@@ -454,9 +454,9 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  148</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.end(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  151</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.end(); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>.</p>
 
 </div>
 </div>
@@ -482,9 +482,9 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  145</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.size(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  148</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.size(); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="../../#l00207">TEST_F()</a>, and <a class="el" href="../../#l00281">TEST_F()</a>.</p>
 
@@ -505,13 +505,13 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  603</span>{</div>
-<div class="line"><span class="lineno">  604</span>    <span class="keywordflow">return</span> !<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.front().expireTime &lt;= checkTime;</div>
-<div class="line"><span class="lineno">  605</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  607</span>{</div>
+<div class="line"><span class="lineno">  608</span>    <span class="keywordflow">return</span> !<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.front().expireTime &lt;= checkTime;</div>
+<div class="line"><span class="lineno">  609</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00186">_expiryHeap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00189">_expiryHeap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00207">TEST_F()</a>, <a class="el" href="../../#l00281">TEST_F()</a>, <a class="el" href="../../#l00451">AuctionHouseMgr::Update()</a>, and <a class="el" href="../../#l00612">UpdateExpired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00207">TEST_F()</a>, <a class="el" href="../../#l00281">TEST_F()</a>, <a class="el" href="../../#l00455">AuctionHouseMgr::Update()</a>, and <a class="el" href="../../#l00616">UpdateExpired()</a>.</p>
 
 </div>
 </div>
@@ -538,35 +538,35 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  579</span>{</div>
-<div class="line"><span class="lineno">  580</span>    <span class="keywordflow">while</span> (!<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.front().expireTime &lt;= checkTime)</div>
-<div class="line"><span class="lineno">  581</span>    {</div>
-<div class="line"><span class="lineno">  582</span>        std::pop_heap(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.begin(), <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.end(), std::greater&lt;AuctionExpiryEntry&gt;());</div>
-<div class="line"><span class="lineno">  583</span>        AuctionExpiryEntry <span class="keyword">const</span> entry = <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.back();</div>
-<div class="line"><span class="lineno">  584</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.pop_back();</div>
-<div class="line"><span class="lineno">  585</span> </div>
-<div class="line"><span class="lineno">  586</span>        <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a>* auction = <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a8f549a3623e3f1c3b0b3a21dfdc24d85">GetAuction</a>(entry.auctionId);</div>
-<div class="line"><span class="lineno">  587</span>        <span class="keywordflow">if</span> (!auction)</div>
-<div class="line"><span class="lineno">  588</span>            <span class="keywordflow">continue</span>;</div>
+<div class="fragment"><div class="line"><span class="lineno">  583</span>{</div>
+<div class="line"><span class="lineno">  584</span>    <span class="keywordflow">while</span> (!<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.empty() &amp;&amp; <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.front().expireTime &lt;= checkTime)</div>
+<div class="line"><span class="lineno">  585</span>    {</div>
+<div class="line"><span class="lineno">  586</span>        std::pop_heap(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.begin(), <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.end(), std::greater&lt;AuctionExpiryEntry&gt;());</div>
+<div class="line"><span class="lineno">  587</span>        AuctionExpiryEntry <span class="keyword">const</span> entry = <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.back();</div>
+<div class="line"><span class="lineno">  588</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.pop_back();</div>
 <div class="line"><span class="lineno">  589</span> </div>
-<div class="line"><span class="lineno">  590</span>        <span class="keywordflow">if</span> (auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a8520c9664918d452d8e6b643df8486b5">expire_time</a> != entry.expireTime &amp;&amp; auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a8520c9664918d452d8e6b643df8486b5">expire_time</a> &gt; checkTime)</div>
-<div class="line"><span class="lineno">  591</span>        {</div>
-<div class="line"><span class="lineno">  592</span>            <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">PushExpiry</a>(auction);</div>
-<div class="line"><span class="lineno">  593</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><span class="lineno">  594</span>        }</div>
-<div class="line"><span class="lineno">  595</span> </div>
-<div class="line"><span class="lineno">  596</span>        <span class="keywordflow">return</span> auction;</div>
-<div class="line"><span class="lineno">  597</span>    }</div>
-<div class="line"><span class="lineno">  598</span> </div>
-<div class="line"><span class="lineno">  599</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  600</span>}</div>
-<div class="ttc" id="aclassAuctionHouseObject_html_a8f549a3623e3f1c3b0b3a21dfdc24d85"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a8f549a3623e3f1c3b0b3a21dfdc24d85">AuctionHouseObject::GetAuction</a></div><div class="ttdeci">AuctionEntry * GetAuction(uint32 id) const</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:151</div></div>
-<div class="ttc" id="astructAuctionEntry_html"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a></div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:99</div></div>
-<div class="ttc" id="astructAuctionEntry_html_a8520c9664918d452d8e6b643df8486b5"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a8520c9664918d452d8e6b643df8486b5">AuctionEntry::expire_time</a></div><div class="ttdeci">time_t expire_time</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:109</div></div>
+<div class="line"><span class="lineno">  590</span>        <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a>* auction = <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a8f549a3623e3f1c3b0b3a21dfdc24d85">GetAuction</a>(entry.auctionId);</div>
+<div class="line"><span class="lineno">  591</span>        <span class="keywordflow">if</span> (!auction)</div>
+<div class="line"><span class="lineno">  592</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  593</span> </div>
+<div class="line"><span class="lineno">  594</span>        <span class="keywordflow">if</span> (auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a8520c9664918d452d8e6b643df8486b5">expire_time</a> != entry.expireTime &amp;&amp; auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a8520c9664918d452d8e6b643df8486b5">expire_time</a> &gt; checkTime)</div>
+<div class="line"><span class="lineno">  595</span>        {</div>
+<div class="line"><span class="lineno">  596</span>            <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ab4c4a4db5bb3e970b97edaff34df00a4">PushExpiry</a>(auction);</div>
+<div class="line"><span class="lineno">  597</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><span class="lineno">  598</span>        }</div>
+<div class="line"><span class="lineno">  599</span> </div>
+<div class="line"><span class="lineno">  600</span>        <span class="keywordflow">return</span> auction;</div>
+<div class="line"><span class="lineno">  601</span>    }</div>
+<div class="line"><span class="lineno">  602</span> </div>
+<div class="line"><span class="lineno">  603</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  604</span>}</div>
+<div class="ttc" id="aclassAuctionHouseObject_html_a8f549a3623e3f1c3b0b3a21dfdc24d85"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a8f549a3623e3f1c3b0b3a21dfdc24d85">AuctionHouseObject::GetAuction</a></div><div class="ttdeci">AuctionEntry * GetAuction(uint32 id) const</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:154</div></div>
+<div class="ttc" id="astructAuctionEntry_html"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a></div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:102</div></div>
+<div class="ttc" id="astructAuctionEntry_html_a8520c9664918d452d8e6b643df8486b5"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a8520c9664918d452d8e6b643df8486b5">AuctionEntry::expire_time</a></div><div class="ttdeci">time_t expire_time</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:112</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00186">_expiryHeap</a>, <a class="el" href="../../#l00170">AuctionHouseObject::AuctionExpiryEntry::auctionId</a>, <a class="el" href="../../#l00109">AuctionEntry::expire_time</a>, <a class="el" href="../../#l00169">AuctionHouseObject::AuctionExpiryEntry::expireTime</a>, <a class="el" href="../../#l00151">GetAuction()</a>, and <a class="el" href="../../#l00547">PushExpiry()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00189">_expiryHeap</a>, <a class="el" href="../../#l00173">AuctionHouseObject::AuctionExpiryEntry::auctionId</a>, <a class="el" href="../../#l00112">AuctionEntry::expire_time</a>, <a class="el" href="../../#l00172">AuctionHouseObject::AuctionExpiryEntry::expireTime</a>, <a class="el" href="../../#l00154">GetAuction()</a>, and <a class="el" href="../../#l00551">PushExpiry()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00198">AuctionHousePerfTest::PopNextExpired()</a>, and <a class="el" href="../../#l00612">UpdateExpired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00198">AuctionHousePerfTest::PopNextExpired()</a>, and <a class="el" href="../../#l00616">UpdateExpired()</a>.</p>
 
 </div>
 </div>
@@ -593,14 +593,14 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  548</span>{</div>
-<div class="line"><span class="lineno">  549</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.push_back({ auction-&gt;expire_time, auction-&gt;Id });</div>
-<div class="line"><span class="lineno">  550</span>    std::push_heap(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.begin(), <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.end(), std::greater&lt;AuctionExpiryEntry&gt;());</div>
-<div class="line"><span class="lineno">  551</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  552</span>{</div>
+<div class="line"><span class="lineno">  553</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.push_back({ auction-&gt;expire_time, auction-&gt;Id });</div>
+<div class="line"><span class="lineno">  554</span>    std::push_heap(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.begin(), <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.end(), std::greater&lt;AuctionExpiryEntry&gt;());</div>
+<div class="line"><span class="lineno">  555</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00186">_expiryHeap</a>, <a class="el" href="../../#l00109">AuctionEntry::expire_time</a>, and <a class="el" href="../../#l00100">AuctionEntry::Id</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00189">_expiryHeap</a>, <a class="el" href="../../#l00112">AuctionEntry::expire_time</a>, and <a class="el" href="../../#l00103">AuctionEntry::Id</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00517">AddAuction()</a>, <a class="el" href="../../#l00178">AuctionHousePerfTest::AddDirect()</a>, and <a class="el" href="../../#l00578">PopNextExpiredAuction()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00521">AddAuction()</a>, <a class="el" href="../../#l00178">AuctionHousePerfTest::AddDirect()</a>, and <a class="el" href="../../#l00582">PopNextExpiredAuction()</a>.</p>
 
 </div>
 </div>
@@ -618,21 +618,21 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  554</span>{</div>
-<div class="line"><span class="lineno">  555</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
-<div class="line"><span class="lineno">  556</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
-<div class="line"><span class="lineno">  557</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><span class="lineno">  558</span> </div>
-<div class="line"><span class="lineno">  559</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.reserve(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.size());</div>
-<div class="line"><span class="lineno">  560</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [<span class="keywordtype">id</span>, auction] : <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>)</div>
-<div class="line"><span class="lineno">  561</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.push_back({ auction-&gt;expire_time, <span class="keywordtype">id</span> });</div>
+<div class="fragment"><div class="line"><span class="lineno">  558</span>{</div>
+<div class="line"><span class="lineno">  559</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
+<div class="line"><span class="lineno">  560</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
+<div class="line"><span class="lineno">  561</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><span class="lineno">  562</span> </div>
-<div class="line"><span class="lineno">  563</span>    std::make_heap(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.begin(), <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.end(), std::greater&lt;AuctionExpiryEntry&gt;());</div>
-<div class="line"><span class="lineno">  564</span>}</div>
+<div class="line"><span class="lineno">  563</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.reserve(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.size());</div>
+<div class="line"><span class="lineno">  564</span>    <span class="keywordflow">for</span> (<span class="keyword">auto</span> <span class="keyword">const</span>&amp; [<span class="keywordtype">id</span>, auction] : <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>)</div>
+<div class="line"><span class="lineno">  565</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.push_back({ auction-&gt;expire_time, <span class="keywordtype">id</span> });</div>
+<div class="line"><span class="lineno">  566</span> </div>
+<div class="line"><span class="lineno">  567</span>    std::make_heap(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.begin(), <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.end(), std::greater&lt;AuctionExpiryEntry&gt;());</div>
+<div class="line"><span class="lineno">  568</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>, and <a class="el" href="../../#l00186">_expiryHeap</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>, and <a class="el" href="../../#l00189">_expiryHeap</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00566">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00281">TEST_F()</a>, and <a class="el" href="../../#l00451">AuctionHouseMgr::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00570">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00281">TEST_F()</a>, and <a class="el" href="../../#l00455">AuctionHouseMgr::Update()</a>.</p>
 
 </div>
 </div>
@@ -651,29 +651,29 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  529</span>{</div>
-<div class="line"><span class="lineno">  530</span>    <span class="keywordtype">bool</span> wasInMap = <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.erase(auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">Id</a>);</div>
-<div class="line"><span class="lineno">  531</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">_updating</a>)</div>
-<div class="line"><span class="lineno">  532</span>        <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>();</div>
-<div class="line"><span class="lineno">  533</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
-<div class="line"><span class="lineno">  534</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
-<div class="line"><span class="lineno">  535</span> </div>
-<div class="line"><span class="lineno">  536</span>    <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;GetAuctionHouseSearcher()-&gt;RemoveAuction(auction);</div>
-<div class="line"><span class="lineno">  537</span> </div>
-<div class="line"><span class="lineno">  538</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionRemove(<span class="keyword">this</span>, auction);</div>
+<div class="fragment"><div class="line"><span class="lineno">  533</span>{</div>
+<div class="line"><span class="lineno">  534</span>    <span class="keywordtype">bool</span> wasInMap = <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.erase(auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#aa65a8b6b8be81f705378e2f510196c48">Id</a>);</div>
+<div class="line"><span class="lineno">  535</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">_updating</a>)</div>
+<div class="line"><span class="lineno">  536</span>        <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>();</div>
+<div class="line"><span class="lineno">  537</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
+<div class="line"><span class="lineno">  538</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
 <div class="line"><span class="lineno">  539</span> </div>
-<div class="line"><span class="lineno">  540</span>    <span class="comment">// we need to delete the entry, it is not referenced any more</span></div>
-<div class="line"><span class="lineno">  541</span>    <span class="keyword">delete</span> auction;</div>
-<div class="line"><span class="lineno">  542</span>    auction = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  540</span>    <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;GetAuctionHouseSearcher()-&gt;RemoveAuction(auction);</div>
+<div class="line"><span class="lineno">  541</span> </div>
+<div class="line"><span class="lineno">  542</span>    <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionRemove(<span class="keyword">this</span>, auction);</div>
 <div class="line"><span class="lineno">  543</span> </div>
-<div class="line"><span class="lineno">  544</span>    <span class="keywordflow">return</span> wasInMap;</div>
-<div class="line"><span class="lineno">  545</span>}</div>
-<div class="ttc" id="aclassAuctionHouseObject_html_aa35b71de8b3fdb3deeee1ddd1ae3e000"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">AuctionHouseObject::CompactExpiryHeapIfNeeded</a></div><div class="ttdeci">void CompactExpiryHeapIfNeeded()</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:566</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_adeb80ba51bafbdcc5461ca822348c407"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">AuctionHouseObject::_updating</a></div><div class="ttdeci">bool _updating</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:187</div></div>
+<div class="line"><span class="lineno">  544</span>    <span class="comment">// we need to delete the entry, it is not referenced any more</span></div>
+<div class="line"><span class="lineno">  545</span>    <span class="keyword">delete</span> auction;</div>
+<div class="line"><span class="lineno">  546</span>    auction = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  547</span> </div>
+<div class="line"><span class="lineno">  548</span>    <span class="keywordflow">return</span> wasInMap;</div>
+<div class="line"><span class="lineno">  549</span>}</div>
+<div class="ttc" id="aclassAuctionHouseObject_html_aa35b71de8b3fdb3deeee1ddd1ae3e000"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">AuctionHouseObject::CompactExpiryHeapIfNeeded</a></div><div class="ttdeci">void CompactExpiryHeapIfNeeded()</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:570</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_adeb80ba51bafbdcc5461ca822348c407"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">AuctionHouseObject::_updating</a></div><div class="ttdeci">bool _updating</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:190</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>, <a class="el" href="../../#l00186">_expiryHeap</a>, <a class="el" href="../../#l00187">_updating</a>, <a class="el" href="../../#l00566">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00100">AuctionEntry::Id</a>, <a class="el" href="../../#l00251">sAuctionMgr</a>, and <a class="el" href="../../#l00778">sScriptMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>, <a class="el" href="../../#l00189">_expiryHeap</a>, <a class="el" href="../../#l00190">_updating</a>, <a class="el" href="../../#l00570">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00103">AuctionEntry::Id</a>, <a class="el" href="../../#l00254">sAuctionMgr</a>, and <a class="el" href="../../#l00789">sScriptMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00480">WorldSession::HandleAuctionPlaceBid()</a>, <a class="el" href="../../#l00662">WorldSession::HandleAuctionRemoveItem()</a>, and <a class="el" href="../../#l00612">UpdateExpired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00499">WorldSession::HandleAuctionPlaceBid()</a>, <a class="el" href="../../#l00681">WorldSession::HandleAuctionRemoveItem()</a>, and <a class="el" href="../../#l00616">UpdateExpired()</a>.</p>
 
 </div>
 </div>
@@ -691,15 +691,15 @@ Friends</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  608</span>{</div>
-<div class="line"><span class="lineno">  609</span>    <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#afbaa2d0c79a55e559a9e5923697fe0a6">UpdateExpired</a>(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a36661f0b808ac14edfb9f74f45250ae4">MAX_EXPIRED_AUCTIONS_PER_UPDATE</a>);</div>
-<div class="line"><span class="lineno">  610</span>}</div>
-<div class="ttc" id="aclassAuctionHouseObject_html_a36661f0b808ac14edfb9f74f45250ae4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a36661f0b808ac14edfb9f74f45250ae4">AuctionHouseObject::MAX_EXPIRED_AUCTIONS_PER_UPDATE</a></div><div class="ttdeci">static constexpr uint32 MAX_EXPIRED_AUCTIONS_PER_UPDATE</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:133</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_afbaa2d0c79a55e559a9e5923697fe0a6"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#afbaa2d0c79a55e559a9e5923697fe0a6">AuctionHouseObject::UpdateExpired</a></div><div class="ttdeci">uint32 UpdateExpired(uint32 maxExpired)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:612</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  612</span>{</div>
+<div class="line"><span class="lineno">  613</span>    <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#afbaa2d0c79a55e559a9e5923697fe0a6">UpdateExpired</a>(<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a36661f0b808ac14edfb9f74f45250ae4">MAX_EXPIRED_AUCTIONS_PER_UPDATE</a>);</div>
+<div class="line"><span class="lineno">  614</span>}</div>
+<div class="ttc" id="aclassAuctionHouseObject_html_a36661f0b808ac14edfb9f74f45250ae4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a36661f0b808ac14edfb9f74f45250ae4">AuctionHouseObject::MAX_EXPIRED_AUCTIONS_PER_UPDATE</a></div><div class="ttdeci">static constexpr uint32 MAX_EXPIRED_AUCTIONS_PER_UPDATE</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:136</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_afbaa2d0c79a55e559a9e5923697fe0a6"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#afbaa2d0c79a55e559a9e5923697fe0a6">AuctionHouseObject::UpdateExpired</a></div><div class="ttdeci">uint32 UpdateExpired(uint32 maxExpired)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:616</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00133">MAX_EXPIRED_AUCTIONS_PER_UPDATE</a>, and <a class="el" href="../../#l00612">UpdateExpired()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00136">MAX_EXPIRED_AUCTIONS_PER_UPDATE</a>, and <a class="el" href="../../#l00616">UpdateExpired()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00451">AuctionHouseMgr::Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00455">AuctionHouseMgr::Update()</a>.</p>
 
 </div>
 </div>
@@ -730,76 +730,76 @@ Friends</h2></td></tr>
 <ul>
 <li>In any case clear the auction</li>
 </ul>
-<div class="fragment"><div class="line"><span class="lineno">  613</span>{</div>
-<div class="line"><span class="lineno">  614</span>    time_t <span class="keyword">const</span> checkTime = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count() + 60;</div>
-<div class="line"><span class="lineno">  616</span> </div>
-<div class="line"><span class="lineno">  617</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
-<div class="line"><span class="lineno">  618</span>    {</div>
-<div class="line"><span class="lineno">  619</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
-<div class="line"><span class="lineno">  620</span>        <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  621</span>    }</div>
-<div class="line"><span class="lineno">  622</span> </div>
-<div class="line"><span class="lineno">  623</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ae2576b8581b8b4e58ee21bda3654eaac">HasPendingExpirations</a>(checkTime))</div>
+<div class="fragment"><div class="line"><span class="lineno">  617</span>{</div>
+<div class="line"><span class="lineno">  618</span>    time_t <span class="keyword">const</span> checkTime = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a>().count() + 60;</div>
+<div class="line"><span class="lineno">  620</span> </div>
+<div class="line"><span class="lineno">  621</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#a92e8694ba6d22e26bedb19b2d0619a9f">_auctionsMap</a>.empty())</div>
+<div class="line"><span class="lineno">  622</span>    {</div>
+<div class="line"><span class="lineno">  623</span>        <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#af4cf5bb62650afbc70a053031c60c1c4">_expiryHeap</a>.clear();</div>
 <div class="line"><span class="lineno">  624</span>        <span class="keywordflow">return</span> 0;</div>
-<div class="line"><span class="lineno">  625</span> </div>
-<div class="line"><span class="lineno">  626</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  627</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> expiredCount = 0;</div>
-<div class="line"><span class="lineno">  628</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">_updating</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  625</span>    }</div>
+<div class="line"><span class="lineno">  626</span> </div>
+<div class="line"><span class="lineno">  627</span>    <span class="keywordflow">if</span> (!<a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#ae2576b8581b8b4e58ee21bda3654eaac">HasPendingExpirations</a>(checkTime))</div>
+<div class="line"><span class="lineno">  628</span>        <span class="keywordflow">return</span> 0;</div>
 <div class="line"><span class="lineno">  629</span> </div>
-<div class="line"><span class="lineno">  630</span>    <span class="keywordflow">while</span> (expiredCount &lt; maxExpired)</div>
-<div class="line"><span class="lineno">  631</span>    {</div>
-<div class="line"><span class="lineno">  632</span>        <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a>* auction = <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">PopNextExpiredAuction</a>(checkTime);</div>
-<div class="line"><span class="lineno">  633</span>        <span class="keywordflow">if</span> (!auction)</div>
-<div class="line"><span class="lineno">  634</span>            <span class="keywordflow">break</span>;</div>
-<div class="line"><span class="lineno">  635</span> </div>
-<div class="line"><span class="lineno">  636</span>        <span class="keywordflow">if</span> (!trans)</div>
-<div class="line"><span class="lineno">  637</span>            trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  638</span> </div>
-<div class="line"><span class="lineno">  640</span>        <span class="keywordflow">if</span> (!auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a3d4e0baffa36cf643b0c645efe4bf3f4">bidder</a>)</div>
-<div class="line"><span class="lineno">  641</span>        {</div>
-<div class="line"><span class="lineno">  642</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionExpiredMail(auction, trans);</div>
-<div class="line"><span class="lineno">  643</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionExpire(<span class="keyword">this</span>, auction);</div>
-<div class="line"><span class="lineno">  644</span>        }</div>
-<div class="line"><span class="lineno">  646</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  647</span>        {</div>
-<div class="line"><span class="lineno">  648</span>            <span class="comment">//we should send an &quot;item sold&quot; message if the seller is online</span></div>
-<div class="line"><span class="lineno">  649</span>            <span class="comment">//we send the item to the winner</span></div>
-<div class="line"><span class="lineno">  650</span>            <span class="comment">//we send the money to the seller</span></div>
-<div class="line"><span class="lineno">  651</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionSalePendingMail(auction, trans);</div>
-<div class="line"><span class="lineno">  652</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionSuccessfulMail(auction, trans);</div>
-<div class="line"><span class="lineno">  653</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionWonMail(auction, trans);</div>
-<div class="line"><span class="lineno">  654</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionSuccessful(<span class="keyword">this</span>, auction);</div>
-<div class="line"><span class="lineno">  655</span>        }</div>
-<div class="line"><span class="lineno">  656</span> </div>
-<div class="line"><span class="lineno">  658</span>        auction-&gt;<a class="code hl_function" href="../../d7/d83/structAuctionEntry.html#a13750d00897a07a57a881c3dcb1f6737">DeleteFromDB</a>(trans);</div>
-<div class="line"><span class="lineno">  659</span> </div>
-<div class="line"><span class="lineno">  660</span>        <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;RemoveAItem(auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a9b1f40baa8c949995acdab008944f403">item_guid</a>);</div>
-<div class="line"><span class="lineno">  661</span>        <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#af760e3c74242ab2bbc0cfb03a9224aff">RemoveAuction</a>(auction);</div>
-<div class="line"><span class="lineno">  662</span>        ++expiredCount;</div>
-<div class="line"><span class="lineno">  663</span>    }</div>
-<div class="line"><span class="lineno">  664</span> </div>
-<div class="line"><span class="lineno">  665</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">_updating</a> = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  666</span>    <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>();</div>
-<div class="line"><span class="lineno">  667</span> </div>
-<div class="line"><span class="lineno">  668</span>    <span class="keywordflow">if</span> (trans)</div>
-<div class="line"><span class="lineno">  669</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.CommitTransaction(trans);</div>
-<div class="line"><span class="lineno">  670</span> </div>
-<div class="line"><span class="lineno">  671</span>    <span class="keywordflow">return</span> expiredCount;</div>
-<div class="line"><span class="lineno">  672</span>}</div>
-<div class="ttc" id="aDatabaseEnvFwd_8h_html_a96bac9a371212c6bab7a9448214666c0"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a></div><div class="ttdeci">SQLTransaction&lt; CharacterDatabaseConnection &gt; CharacterDatabaseTransaction</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:69</div></div>
+<div class="line"><span class="lineno">  630</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  631</span>    <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> expiredCount = 0;</div>
+<div class="line"><span class="lineno">  632</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">_updating</a> = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  633</span> </div>
+<div class="line"><span class="lineno">  634</span>    <span class="keywordflow">while</span> (expiredCount &lt; maxExpired)</div>
+<div class="line"><span class="lineno">  635</span>    {</div>
+<div class="line"><span class="lineno">  636</span>        <a class="code hl_struct" href="../../d7/d83/structAuctionEntry.html">AuctionEntry</a>* auction = <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">PopNextExpiredAuction</a>(checkTime);</div>
+<div class="line"><span class="lineno">  637</span>        <span class="keywordflow">if</span> (!auction)</div>
+<div class="line"><span class="lineno">  638</span>            <span class="keywordflow">break</span>;</div>
+<div class="line"><span class="lineno">  639</span> </div>
+<div class="line"><span class="lineno">  640</span>        <span class="keywordflow">if</span> (!trans)</div>
+<div class="line"><span class="lineno">  641</span>            trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  642</span> </div>
+<div class="line"><span class="lineno">  644</span>        <span class="keywordflow">if</span> (!auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a3d4e0baffa36cf643b0c645efe4bf3f4">bidder</a>)</div>
+<div class="line"><span class="lineno">  645</span>        {</div>
+<div class="line"><span class="lineno">  646</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionExpiredMail(auction, trans);</div>
+<div class="line"><span class="lineno">  647</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionExpire(<span class="keyword">this</span>, auction);</div>
+<div class="line"><span class="lineno">  648</span>        }</div>
+<div class="line"><span class="lineno">  650</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  651</span>        {</div>
+<div class="line"><span class="lineno">  652</span>            <span class="comment">//we should send an &quot;item sold&quot; message if the seller is online</span></div>
+<div class="line"><span class="lineno">  653</span>            <span class="comment">//we send the item to the winner</span></div>
+<div class="line"><span class="lineno">  654</span>            <span class="comment">//we send the money to the seller</span></div>
+<div class="line"><span class="lineno">  655</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionSalePendingMail(auction, trans);</div>
+<div class="line"><span class="lineno">  656</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionSuccessfulMail(auction, trans);</div>
+<div class="line"><span class="lineno">  657</span>            <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;SendAuctionWonMail(auction, trans);</div>
+<div class="line"><span class="lineno">  658</span>            <a class="code hl_define" href="../../d0/d8a/ScriptMgr_8h.html#ae8161e629869974bc49b1cbfc73c1087">sScriptMgr</a>-&gt;OnAuctionSuccessful(<span class="keyword">this</span>, auction);</div>
+<div class="line"><span class="lineno">  659</span>        }</div>
+<div class="line"><span class="lineno">  660</span> </div>
+<div class="line"><span class="lineno">  662</span>        auction-&gt;<a class="code hl_function" href="../../d7/d83/structAuctionEntry.html#a13750d00897a07a57a881c3dcb1f6737">DeleteFromDB</a>(trans);</div>
+<div class="line"><span class="lineno">  663</span> </div>
+<div class="line"><span class="lineno">  664</span>        <a class="code hl_define" href="../../d0/d38/AuctionHouseMgr_8h.html#ac3e168154709326e99ab24a7d1395906">sAuctionMgr</a>-&gt;RemoveAItem(auction-&gt;<a class="code hl_variable" href="../../d7/d83/structAuctionEntry.html#a9b1f40baa8c949995acdab008944f403">item_guid</a>);</div>
+<div class="line"><span class="lineno">  665</span>        <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#af760e3c74242ab2bbc0cfb03a9224aff">RemoveAuction</a>(auction);</div>
+<div class="line"><span class="lineno">  666</span>        ++expiredCount;</div>
+<div class="line"><span class="lineno">  667</span>    }</div>
+<div class="line"><span class="lineno">  668</span> </div>
+<div class="line"><span class="lineno">  669</span>    <a class="code hl_variable" href="../../db/d5a/classAuctionHouseObject.html#adeb80ba51bafbdcc5461ca822348c407">_updating</a> = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  670</span>    <a class="code hl_function" href="../../db/d5a/classAuctionHouseObject.html#aa35b71de8b3fdb3deeee1ddd1ae3e000">CompactExpiryHeapIfNeeded</a>();</div>
+<div class="line"><span class="lineno">  671</span> </div>
+<div class="line"><span class="lineno">  672</span>    <span class="keywordflow">if</span> (trans)</div>
+<div class="line"><span class="lineno">  673</span>        <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.CommitTransaction(trans);</div>
+<div class="line"><span class="lineno">  674</span> </div>
+<div class="line"><span class="lineno">  675</span>    <span class="keywordflow">return</span> expiredCount;</div>
+<div class="line"><span class="lineno">  676</span>}</div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_a96bac9a371212c6bab7a9448214666c0"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a></div><div class="ttdeci">SQLTransaction&lt; CharacterDatabaseConnection &gt; CharacterDatabaseTransaction</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:70</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_a1c857b7890ab83f2a979ed2c89ac16b4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">AuctionHouseObject::PopNextExpiredAuction</a></div><div class="ttdeci">AuctionEntry * PopNextExpiredAuction(time_t checkTime)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:578</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_ae2576b8581b8b4e58ee21bda3654eaac"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#ae2576b8581b8b4e58ee21bda3654eaac">AuctionHouseObject::HasPendingExpirations</a></div><div class="ttdeci">bool HasPendingExpirations(time_t checkTime) const</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:602</div></div>
-<div class="ttc" id="aclassAuctionHouseObject_html_af760e3c74242ab2bbc0cfb03a9224aff"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#af760e3c74242ab2bbc0cfb03a9224aff">AuctionHouseObject::RemoveAuction</a></div><div class="ttdeci">bool RemoveAuction(AuctionEntry *auction)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:528</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_a1c857b7890ab83f2a979ed2c89ac16b4"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#a1c857b7890ab83f2a979ed2c89ac16b4">AuctionHouseObject::PopNextExpiredAuction</a></div><div class="ttdeci">AuctionEntry * PopNextExpiredAuction(time_t checkTime)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:582</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_ae2576b8581b8b4e58ee21bda3654eaac"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#ae2576b8581b8b4e58ee21bda3654eaac">AuctionHouseObject::HasPendingExpirations</a></div><div class="ttdeci">bool HasPendingExpirations(time_t checkTime) const</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:606</div></div>
+<div class="ttc" id="aclassAuctionHouseObject_html_af760e3c74242ab2bbc0cfb03a9224aff"><div class="ttname"><a href="../../db/d5a/classAuctionHouseObject.html#af760e3c74242ab2bbc0cfb03a9224aff">AuctionHouseObject::RemoveAuction</a></div><div class="ttdeci">bool RemoveAuction(AuctionEntry *auction)</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:532</div></div>
 <div class="ttc" id="anamespaceGameTime_html_adbe1785d1327dedf2ac403b7cc8e99c2"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#adbe1785d1327dedf2ac403b7cc8e99c2">GameTime::GetGameTime</a></div><div class="ttdeci">Seconds GetGameTime()</div><div class="ttdef"><b>Definition</b> GameTime.cpp:39</div></div>
-<div class="ttc" id="astructAuctionEntry_html_a13750d00897a07a57a881c3dcb1f6737"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a13750d00897a07a57a881c3dcb1f6737">AuctionEntry::DeleteFromDB</a></div><div class="ttdeci">void DeleteFromDB(CharacterDatabaseTransaction trans) const</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:697</div></div>
-<div class="ttc" id="astructAuctionEntry_html_a3d4e0baffa36cf643b0c645efe4bf3f4"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a3d4e0baffa36cf643b0c645efe4bf3f4">AuctionEntry::bidder</a></div><div class="ttdeci">ObjectGuid bidder</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:110</div></div>
-<div class="ttc" id="astructAuctionEntry_html_a9b1f40baa8c949995acdab008944f403"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a9b1f40baa8c949995acdab008944f403">AuctionEntry::item_guid</a></div><div class="ttdeci">ObjectGuid item_guid</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:102</div></div>
+<div class="ttc" id="astructAuctionEntry_html_a13750d00897a07a57a881c3dcb1f6737"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a13750d00897a07a57a881c3dcb1f6737">AuctionEntry::DeleteFromDB</a></div><div class="ttdeci">void DeleteFromDB(CharacterDatabaseTransaction trans) const</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.cpp:701</div></div>
+<div class="ttc" id="astructAuctionEntry_html_a3d4e0baffa36cf643b0c645efe4bf3f4"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a3d4e0baffa36cf643b0c645efe4bf3f4">AuctionEntry::bidder</a></div><div class="ttdeci">ObjectGuid bidder</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:113</div></div>
+<div class="ttc" id="astructAuctionEntry_html_a9b1f40baa8c949995acdab008944f403"><div class="ttname"><a href="../../d7/d83/structAuctionEntry.html#a9b1f40baa8c949995acdab008944f403">AuctionEntry::item_guid</a></div><div class="ttdeci">ObjectGuid item_guid</div><div class="ttdef"><b>Definition</b> AuctionHouseMgr.h:105</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">_auctionsMap</a>, <a class="el" href="../../#l00186">_expiryHeap</a>, <a class="el" href="../../#l00187">_updating</a>, <a class="el" href="../../#l00110">AuctionEntry::bidder</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00566">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00697">AuctionEntry::DeleteFromDB()</a>, <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00602">HasPendingExpirations()</a>, <a class="el" href="../../#l00102">AuctionEntry::item_guid</a>, <a class="el" href="../../#l00578">PopNextExpiredAuction()</a>, <a class="el" href="../../#l00528">RemoveAuction()</a>, <a class="el" href="../../#l00251">sAuctionMgr</a>, and <a class="el" href="../../#l00778">sScriptMgr</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00188">_auctionsMap</a>, <a class="el" href="../../#l00189">_expiryHeap</a>, <a class="el" href="../../#l00190">_updating</a>, <a class="el" href="../../#l00113">AuctionEntry::bidder</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00570">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00701">AuctionEntry::DeleteFromDB()</a>, <a class="el" href="../../#l00039">GameTime::GetGameTime()</a>, <a class="el" href="../../#l00606">HasPendingExpirations()</a>, <a class="el" href="../../#l00105">AuctionEntry::item_guid</a>, <a class="el" href="../../#l00582">PopNextExpiredAuction()</a>, <a class="el" href="../../#l00532">RemoveAuction()</a>, <a class="el" href="../../#l00254">sAuctionMgr</a>, and <a class="el" href="../../#l00789">sScriptMgr</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l00607">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00611">Update()</a>.</p>
 
 </div>
 </div>
@@ -847,7 +847,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00517">AddAuction()</a>, <a class="el" href="../../#l00178">AuctionHousePerfTest::AddDirect()</a>, <a class="el" href="../../#l00566">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00187">AuctionHousePerfTest::EraseDirect()</a>, <a class="el" href="../../#l00151">GetAuction()</a>, <a class="el" href="../../#l00149">GetAuctions()</a>, <a class="el" href="../../#l00147">GetAuctionsBegin()</a>, <a class="el" href="../../#l00148">GetAuctionsEnd()</a>, <a class="el" href="../../#l00145">Getcount()</a>, <a class="el" href="../../#l00553">RebuildExpiryHeap()</a>, <a class="el" href="../../#l00528">RemoveAuction()</a>, <a class="el" href="../../#l00612">UpdateExpired()</a>, and <a class="el" href="../../#l00137">~AuctionHouseObject()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00521">AddAuction()</a>, <a class="el" href="../../#l00178">AuctionHousePerfTest::AddDirect()</a>, <a class="el" href="../../#l00570">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00187">AuctionHousePerfTest::EraseDirect()</a>, <a class="el" href="../../#l00154">GetAuction()</a>, <a class="el" href="../../#l00152">GetAuctions()</a>, <a class="el" href="../../#l00150">GetAuctionsBegin()</a>, <a class="el" href="../../#l00151">GetAuctionsEnd()</a>, <a class="el" href="../../#l00148">Getcount()</a>, <a class="el" href="../../#l00557">RebuildExpiryHeap()</a>, <a class="el" href="../../#l00532">RemoveAuction()</a>, <a class="el" href="../../#l00616">UpdateExpired()</a>, and <a class="el" href="../../#l00140">~AuctionHouseObject()</a>.</p>
 
 </div>
 </div>
@@ -871,7 +871,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00566">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00602">HasPendingExpirations()</a>, <a class="el" href="../../#l00204">AuctionHousePerfTest::HeapSize()</a>, <a class="el" href="../../#l00578">PopNextExpiredAuction()</a>, <a class="el" href="../../#l00547">PushExpiry()</a>, <a class="el" href="../../#l00553">RebuildExpiryHeap()</a>, <a class="el" href="../../#l00528">RemoveAuction()</a>, and <a class="el" href="../../#l00612">UpdateExpired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00570">CompactExpiryHeapIfNeeded()</a>, <a class="el" href="../../#l00606">HasPendingExpirations()</a>, <a class="el" href="../../#l00204">AuctionHousePerfTest::HeapSize()</a>, <a class="el" href="../../#l00582">PopNextExpiredAuction()</a>, <a class="el" href="../../#l00551">PushExpiry()</a>, <a class="el" href="../../#l00557">RebuildExpiryHeap()</a>, <a class="el" href="../../#l00532">RemoveAuction()</a>, and <a class="el" href="../../#l00616">UpdateExpired()</a>.</p>
 
 </div>
 </div>
@@ -894,9 +894,9 @@ Friends</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  187</span>{<span class="keyword">false</span>};</div>
+<div class="fragment"><div class="line"><span class="lineno">  190</span>{<span class="keyword">false</span>};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00528">RemoveAuction()</a>, and <a class="el" href="../../#l00612">UpdateExpired()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00532">RemoveAuction()</a>, and <a class="el" href="../../#l00616">UpdateExpired()</a>.</p>
 
 </div>
 </div>
@@ -920,7 +920,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00281">TEST_F()</a>, and <a class="el" href="../../#l00607">Update()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00281">TEST_F()</a>, and <a class="el" href="../../#l00611">Update()</a>.</p>
 
 </div>
 </div>
@@ -934,7 +934,7 @@ Friends</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../db/d5a/classAuctionHouseObject.html">AuctionHouseObject</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:52 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:09 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

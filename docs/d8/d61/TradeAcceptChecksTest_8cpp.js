@@ -16,7 +16,11 @@ var TradeAcceptChecksTest_8cpp =
     [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#aee6d89d2e7ffdc8f687a5f703b71d252", null ],
     [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#a725c533f984b225a53e3341678463258", null ],
     [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#a17f48fe9dda8195fc42f17b1f19987fd", null ],
+    [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#ae99d9ecf643cb96b3ad7ec243ca3692e", null ],
+    [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#a54647c0166b3bb5d4beab55a766163f9", null ],
     [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#ad1270b3683caf5c8d7c1f29c64f4a9d7", null ],
     [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#aa83f6e938814d0bc49e20a7fd6119736", null ],
-    [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#aaa4ad9ba77e19df64cd08a01db696821", null ]
+    [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#aaa4ad9ba77e19df64cd08a01db696821", null ],
+    [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#a2c7c1a5484bf2e8cf66bfae19287c1a6", null ],
+    [ "TEST_F", "d8/d61/TradeAcceptChecksTest_8cpp.html#a3560681a8e7b9f07d0a198a88889c4d7", null ]
 ];

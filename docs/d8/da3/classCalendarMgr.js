@@ -40,6 +40,7 @@ var classCalendarMgr =
     [ "SendCalendarEventInviteAlert", "d8/da3/classCalendarMgr.html#a1afc4f343a575e7ffa10e1b375a4cc36", null ],
     [ "SendCalendarEventInviteRemove", "d8/da3/classCalendarMgr.html#a8eb9b660744dea8de63bc805c130bfea", null ],
     [ "SendCalendarEventInviteRemoveAlert", "d8/da3/classCalendarMgr.html#a92daefdca86b7a3924835c1dad163700", null ],
+    [ "SendCalendarEventInviteStatusAlert", "d8/da3/classCalendarMgr.html#ac0f4c0fc8295a70edc9f7b3c9a48bdde", null ],
     [ "SendCalendarEventModeratorStatusAlert", "d8/da3/classCalendarMgr.html#adf4f7e50b71197ee679bb16defecd119", null ],
     [ "SendCalendarEventRemovedAlert", "d8/da3/classCalendarMgr.html#a8fb423f7b3b32b11b9100d332a4cfeed", null ],
     [ "SendCalendarEventStatus", "d8/da3/classCalendarMgr.html#aa1aa26499b95ec87d2d1fa5c74f87db8", null ],

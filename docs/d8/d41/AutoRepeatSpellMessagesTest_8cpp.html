@@ -117,6 +117,7 @@ $(document).ready(function(){initNavTree('d8/d41/AutoRepeatSpellMessagesTest_8cp
 <code>#include &quot;<a class="el" href="../../">GameTime.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectAccessor.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ObjectGuid.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">ObjectVisibilityContainer.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Opcodes.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptDefines/ServerScript.h</a>&quot;</code><br />
@@ -126,6 +127,7 @@ $(document).ready(function(){initNavTree('d8/d41/AutoRepeatSpellMessagesTest_8cp
 <code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Unit.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">UnitDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldPacket.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
@@ -144,12 +146,197 @@ Functions</h2></td></tr>
 <tr class="separator:a28c0df463c35721771b9a1f8a10755af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71df4a29a17a630f5295e90217aaee7c" id="r_a71df4a29a17a630f5295e90217aaee7c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d41/AutoRepeatSpellMessagesTest_8cpp.html#a71df4a29a17a630f5295e90217aaee7c">TEST_F</a> (AutoRepeatSpellMessagesTest, RecastingActiveAutoRepeatSpellSendsDontReport)</td></tr>
 <tr class="separator:a71df4a29a17a630f5295e90217aaee7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a15d8e81b466585d0d1cd38516172a272" id="r_a15d8e81b466585d0d1cd38516172a272"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d41/AutoRepeatSpellMessagesTest_8cpp.html#a15d8e81b466585d0d1cd38516172a272">TEST_F</a> (AutoRepeatSpellMessagesTest, AutoShotEndsAfterSelectingAnUnattackableEnemy)</td></tr>
+<tr class="separator:a15d8e81b466585d0d1cd38516172a272"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fbb831a55ec1662589bf87162622ba2" id="r_a2fbb831a55ec1662589bf87162622ba2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d41/AutoRepeatSpellMessagesTest_8cpp.html#a2fbb831a55ec1662589bf87162622ba2">TEST_F</a> (AutoRepeatSpellMessagesTest, AutoRepeatEndsAfterSelectingAFriendOrNobody)</td></tr>
+<tr class="separator:a2fbb831a55ec1662589bf87162622ba2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1342e01ae0849e9effc82d4ef04d7e3f" id="r_a1342e01ae0849e9effc82d4ef04d7e3f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d41/AutoRepeatSpellMessagesTest_8cpp.html#a1342e01ae0849e9effc82d4ef04d7e3f">TEST_F</a> (AutoRepeatSpellMessagesTest, FeignDeathCancelsAutoRepeatOnceWithoutFailure)</td></tr>
 <tr class="separator:a1342e01ae0849e9effc82d4ef04d7e3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a102c41016e8d7d56d46c3d336dd3985b" id="r_a102c41016e8d7d56d46c3d336dd3985b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d41/AutoRepeatSpellMessagesTest_8cpp.html#a102c41016e8d7d56d46c3d336dd3985b">TEST_F</a> (AutoRepeatSpellMessagesTest, CancelAutoRepeatSpellEndsTheCastForOtherPlayers)</td></tr>
+<tr class="separator:a102c41016e8d7d56d46c3d336dd3985b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="a2fbb831a55ec1662589bf87162622ba2" name="a2fbb831a55ec1662589bf87162622ba2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fbb831a55ec1662589bf87162622ba2">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AutoRepeatSpellMessagesTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AutoRepeatEndsAfterSelectingAFriendOrNobody&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  421</span>{</div>
+<div class="line"><span class="lineno">  422</span>    <a class="code hl_enumvalue" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>-&gt;SetFaction(Caster-&gt;GetFaction());</div>
+<div class="line"><span class="lineno">  423</span>    ASSERT_TRUE(Caster-&gt;IsFriendlyTo(<a class="code hl_enumvalue" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>));</div>
+<div class="line"><span class="lineno">  424</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> <span class="keywordtype">id</span> : { TEST_AUTOREPEAT_SPELL_ID, AUTO_SHOT_SPELL_ID })</div>
+<div class="line"><span class="lineno">  425</span>        <span class="keywordflow">for</span> (<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* selected : { <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>*<span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>), <span class="keyword">static_cast&lt;</span><a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>*<span class="keyword">&gt;</span>(<span class="keyword">nullptr</span>) })</div>
+<div class="line"><span class="lineno">  426</span>        {</div>
+<div class="line"><span class="lineno">  427</span>            StartPlayerAutoRepeat(<span class="keywordtype">id</span>);</div>
+<div class="line"><span class="lineno">  428</span>            AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  429</span> </div>
+<div class="line"><span class="lineno">  430</span>            Select(selected);</div>
+<div class="line"><span class="lineno">  431</span>            NextShot();</div>
+<div class="line"><span class="lineno">  432</span> </div>
+<div class="line"><span class="lineno">  433</span>            EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  434</span>            EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids, std::vector&lt;ObjectGuid&gt;{ Caster-&gt;GetGUID() });</div>
+<div class="line"><span class="lineno">  435</span>            Caster-&gt;InterruptNonMeleeSpells(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  436</span>        }</div>
+<div class="line"><span class="lineno">  437</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
+<div class="ttc" id="aSpellBatching_8h_html_a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387"><div class="ttname"><a href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">SpellBatchCaster::Other</a></div><div class="ttdeci">@ Other</div></div>
+<div class="ttc" id="aUnit_8h_html_ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a></div><div class="ttdeci">@ CURRENT_AUTOREPEAT_SPELL</div><div class="ttdef"><b>Definition</b> Unit.h:596</div></div>
+<div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:700</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00596">CURRENT_AUTOREPEAT_SPELL</a>, and <a class="el" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>.</p>
+
+</div>
+</div>
+<a id="a15d8e81b466585d0d1cd38516172a272" name="a15d8e81b466585d0d1cd38516172a272"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15d8e81b466585d0d1cd38516172a272">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AutoRepeatSpellMessagesTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AutoShotEndsAfterSelectingAnUnattackableEnemy&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  401</span>{</div>
+<div class="line"><span class="lineno">  402</span>    <a class="code hl_enumvalue" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ab09e74a0f81436c6512becde08fd3d43">UNIT_FLAG_NOT_ATTACKABLE_1</a>);</div>
+<div class="line"><span class="lineno">  403</span>    StartPlayerAutoRepeat(AUTO_SHOT_SPELL_ID);</div>
+<div class="line"><span class="lineno">  404</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  405</span> </div>
+<div class="line"><span class="lineno">  406</span>    <span class="comment">// Back on the enemy before the next shot: nothing ends</span></div>
+<div class="line"><span class="lineno">  407</span>    Select(<a class="code hl_enumvalue" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>);</div>
+<div class="line"><span class="lineno">  408</span>    Select(Enemy);</div>
+<div class="line"><span class="lineno">  409</span>    ASSERT_NE(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  410</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>)-&gt;m_targets.GetUnitTargetGUID(), Enemy-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  411</span> </div>
+<div class="line"><span class="lineno">  412</span>    Select(<a class="code hl_enumvalue" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>);</div>
+<div class="line"><span class="lineno">  413</span>    NextShot();</div>
+<div class="line"><span class="lineno">  414</span> </div>
+<div class="line"><span class="lineno">  415</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  416</span>    EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids, std::vector&lt;ObjectGuid&gt;{ Caster-&gt;GetGUID() });</div>
+<div class="line"><span class="lineno">  417</span>}</div>
+<div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934ab09e74a0f81436c6512becde08fd3d43"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ab09e74a0f81436c6512becde08fd3d43">UNIT_FLAG_NOT_ATTACKABLE_1</a></div><div class="ttdeci">@ UNIT_FLAG_NOT_ATTACKABLE_1</div><div class="ttdef"><b>Definition</b> UnitDefines.h:266</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l00596">CURRENT_AUTOREPEAT_SPELL</a>, <a class="el" href="../../de/d84/SpellBatching_8h.html#a7d9c298719bef9209facc463ebb1a353a6311ae17c1ee52b36e68aaf4ad066387">Other</a>, and <a class="el" href="../../#l00266">UNIT_FLAG_NOT_ATTACKABLE_1</a>.</p>
+
+</div>
+</div>
+<a id="a102c41016e8d7d56d46c3d336dd3985b" name="a102c41016e8d7d56d46c3d336dd3985b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a102c41016e8d7d56d46c3d336dd3985b">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TEST_F </td>
+          <td>(</td>
+          <td class="paramtype">AutoRepeatSpellMessagesTest&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">CancelAutoRepeatSpellEndsTheCastForOtherPlayers&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  457</span>{</div>
+<div class="line"><span class="lineno">  458</span>    <a class="code hl_class" href="../../d6/d8b/classTestPlayer.html">TestPlayer</a>* observer = CreateTestPlayer(9883, <span class="stringliteral">&quot;Observer&quot;</span>);</div>
+<div class="line"><span class="lineno">  459</span>    observer-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#aa3f511c51aa1082be9d4777c770a3485">SetPhaseMask</a>(1, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  460</span>    observer-&gt;<a class="code hl_function" href="../../df/dd9/classUnit.html#a6bf7e5f4ddae81b02bae97d126fc459f">SetNativeDisplayId</a>(TEST_MODEL_ID);</div>
+<div class="line"><span class="lineno">  461</span>    observer-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#ab744b89b7d10ab3fe55acb5f35a2c9c3">LinkWorldObjectVisibility</a>(Caster);</div>
+<div class="line"><span class="lineno">  462</span> </div>
+<div class="line"><span class="lineno">  463</span>    StartPlayerAutoRepeat();</div>
+<div class="line"><span class="lineno">  464</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  465</span>    AutoRepeatPacketCapture::ObserverSession = observer-&gt;<a class="code hl_function" href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">GetSession</a>();</div>
+<div class="line"><span class="lineno">  466</span> </div>
+<div class="line"><span class="lineno">  467</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> cancelAutoRepeat(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac5f2c84ea32ab573eb3bcc337f1d782d">CMSG_CANCEL_AUTO_REPEAT_SPELL</a>, 0);</div>
+<div class="line"><span class="lineno">  468</span>    Caster-&gt;GetSession()-&gt;HandleCancelAutoRepeatSpellOpcode(cancelAutoRepeat);</div>
+<div class="line"><span class="lineno">  469</span> </div>
+<div class="line"><span class="lineno">  470</span>    ASSERT_EQ(AutoRepeatPacketCapture::ObserverFailedOther.size(), 1u);</div>
+<div class="line"><span class="lineno">  471</span>    EXPECT_EQ(AutoRepeatPacketCapture::ObserverFailedOther[0].Caster, Caster-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  472</span>    EXPECT_EQ(AutoRepeatPacketCapture::ObserverFailedOther[0].CastCount, INITIAL_CAST_COUNT);</div>
+<div class="line"><span class="lineno">  473</span>    EXPECT_EQ(AutoRepeatPacketCapture::ObserverFailedOther[0].SpellId, TEST_AUTOREPEAT_SPELL_ID);</div>
+<div class="line"><span class="lineno">  474</span>    EXPECT_EQ(AutoRepeatPacketCapture::ObserverFailedOther[0].Reason, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa768883072914aec215a9b37c0f8d7565">SPELL_FAILED_DONT_REPORT</a>));</div>
+<div class="line"><span class="lineno">  475</span>    EXPECT_EQ(AutoRepeatPacketCapture::ObserverSpellFailureCount, 0u);</div>
+<div class="line"><span class="lineno">  476</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 0u);</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    <span class="comment">// A shot is a cast of its own and has no wind-up</span></div>
+<div class="line"><span class="lineno">  479</span>    <span class="keywordflow">for</span> (<a class="code hl_enumeration" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0a">SpellState</a> state : { <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a>, <a class="code hl_enumvalue" href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa301d2895947dd39262654eb77e794452">SPELL_STATE_DELAYED</a> })</div>
+<div class="line"><span class="lineno">  480</span>    {</div>
+<div class="line"><span class="lineno">  481</span>        <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a> shot(Caster, <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(TEST_AUTOREPEAT_SPELL_ID), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967a10578b171eb74dc9851866cc6eb53f3a">TRIGGERED_FULL_MASK</a>);</div>
+<div class="line"><span class="lineno">  482</span>        shot.setState(state);</div>
+<div class="line"><span class="lineno">  483</span>        shot.cancel();</div>
+<div class="line"><span class="lineno">  484</span>    }</div>
+<div class="line"><span class="lineno">  485</span> </div>
+<div class="line"><span class="lineno">  486</span>    EXPECT_EQ(AutoRepeatPacketCapture::ObserverFailedOther.size(), 1u);</div>
+<div class="line"><span class="lineno">  487</span> </div>
+<div class="line"><span class="lineno">  488</span>    observer-&gt;<a class="code hl_function" href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">GetObjectVisibilityContainer</a>().<a class="code hl_function" href="../../d3/d9f/classObjectVisibilityContainer.html#a567fc2f9f863466244482b94d31822cb">CleanVisibilityReferences</a>();</div>
+<div class="line"><span class="lineno">  489</span>}</div>
+<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="ttc" id="aSharedDefines_8h_html_ade9b4e913a84079f5311c2817e3de9daa768883072914aec215a9b37c0f8d7565"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa768883072914aec215a9b37c0f8d7565">SPELL_FAILED_DONT_REPORT</a></div><div class="ttdeci">@ SPELL_FAILED_DONT_REPORT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:964</div></div>
+<div class="ttc" id="aSpellDefines_8h_html_a9f3c49d8db7e142b86eba36bc8951967a10578b171eb74dc9851866cc6eb53f3a"><div class="ttname"><a href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967a10578b171eb74dc9851866cc6eb53f3a">TRIGGERED_FULL_MASK</a></div><div class="ttdeci">@ TRIGGERED_FULL_MASK</div><div class="ttdoc">Will return SPELL_FAILED_DONT_REPORT in CheckCast functions.</div><div class="ttdef"><b>Definition</b> SpellDefines.h:158</div></div>
+<div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:899</div></div>
+<div class="ttc" id="aSpell_8h_html_a821bd91389a0f4046989739b12e84f0a"><div class="ttname"><a href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0a">SpellState</a></div><div class="ttdeci">SpellState</div><div class="ttdef"><b>Definition</b> Spell.h:243</div></div>
+<div class="ttc" id="aSpell_8h_html_a821bd91389a0f4046989739b12e84f0aa301d2895947dd39262654eb77e794452"><div class="ttname"><a href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa301d2895947dd39262654eb77e794452">SPELL_STATE_DELAYED</a></div><div class="ttdeci">@ SPELL_STATE_DELAYED</div><div class="ttdef"><b>Definition</b> Spell.h:249</div></div>
+<div class="ttc" id="aSpell_8h_html_a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3"><div class="ttname"><a href="../../d0/d78/Spell_8h.html#a821bd91389a0f4046989739b12e84f0aa626cba4f3a51caac32066af8b5e13da3">SPELL_STATE_PREPARING</a></div><div class="ttdeci">@ SPELL_STATE_PREPARING</div><div class="ttdef"><b>Definition</b> Spell.h:245</div></div>
+<div class="ttc" id="aclassObjectVisibilityContainer_html_a567fc2f9f863466244482b94d31822cb"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#a567fc2f9f863466244482b94d31822cb">ObjectVisibilityContainer::CleanVisibilityReferences</a></div><div class="ttdeci">void CleanVisibilityReferences()</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:49</div></div>
+<div class="ttc" id="aclassObjectVisibilityContainer_html_ab744b89b7d10ab3fe55acb5f35a2c9c3"><div class="ttname"><a href="../../d3/d9f/classObjectVisibilityContainer.html#ab744b89b7d10ab3fe55acb5f35a2c9c3">ObjectVisibilityContainer::LinkWorldObjectVisibility</a></div><div class="ttdeci">void LinkWorldObjectVisibility(WorldObject *worldObject)</div><div class="ttdef"><b>Definition</b> ObjectVisibilityContainer.cpp:67</div></div>
+<div class="ttc" id="aclassPlayer_html_a6ab11ca64cde7c5cde1f53998a6f7253"><div class="ttname"><a href="../../d2/d4b/classPlayer.html#a6ab11ca64cde7c5cde1f53998a6f7253">Player::GetSession</a></div><div class="ttdeci">WorldSession * GetSession() const</div><div class="ttdef"><b>Definition</b> Player.h:2044</div></div>
+<div class="ttc" id="aclassSpell_html"><div class="ttname"><a href="../../d1/d16/classSpell.html">Spell</a></div><div class="ttdef"><b>Definition</b> Spell.h:306</div></div>
+<div class="ttc" id="aclassTestPlayer_html"><div class="ttname"><a href="../../d6/d8b/classTestPlayer.html">TestPlayer</a></div><div class="ttdef"><b>Definition</b> TestPlayer.h:24</div></div>
+<div class="ttc" id="aclassUnit_html_a6bf7e5f4ddae81b02bae97d126fc459f"><div class="ttname"><a href="../../df/dd9/classUnit.html#a6bf7e5f4ddae81b02bae97d126fc459f">Unit::SetNativeDisplayId</a></div><div class="ttdeci">void SetNativeDisplayId(uint32 displayId)</div><div class="ttdef"><b>Definition</b> Unit.h:2079</div></div>
+<div class="ttc" id="aclassUnit_html_aa3f511c51aa1082be9d4777c770a3485"><div class="ttname"><a href="../../df/dd9/classUnit.html#aa3f511c51aa1082be9d4777c770a3485">Unit::SetPhaseMask</a></div><div class="ttdeci">void SetPhaseMask(uint32 newPhaseMask, bool update) override</div><div class="ttdef"><b>Definition</b> Unit.cpp:16420</div></div>
+<div class="ttc" id="aclassWorldObject_html_ac290821bbb0362b1fe15ba5857c727e7"><div class="ttname"><a href="../../d4/dd0/classWorldObject.html#ac290821bbb0362b1fe15ba5857c727e7">WorldObject::GetObjectVisibilityContainer</a></div><div class="ttdeci">ObjectVisibilityContainer &amp; GetObjectVisibilityContainer()</div><div class="ttdef"><b>Definition</b> Object.h:751</div></div>
+<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bac5f2c84ea32ab573eb3bcc337f1d782d"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac5f2c84ea32ab573eb3bcc337f1d782d">CMSG_CANCEL_AUTO_REPEAT_SPELL</a></div><div class="ttdeci">@ CMSG_CANCEL_AUTO_REPEAT_SPELL</div><div class="ttdef"><b>Definition</b> Opcodes.h:651</div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="../../#l04221">Spell::cancel()</a>, <a class="el" href="../../#l00049">ObjectVisibilityContainer::CleanVisibilityReferences()</a>, <a class="el" href="../../#l00651">CMSG_CANCEL_AUTO_REPEAT_SPELL</a>, <a class="el" href="../../#l00751">WorldObject::GetObjectVisibilityContainer()</a>, <a class="el" href="../../#l02044">Player::GetSession()</a>, <a class="el" href="../../#l00067">ObjectVisibilityContainer::LinkWorldObjectVisibility()</a>, <a class="el" href="../../#l02079">Unit::SetNativeDisplayId()</a>, <a class="el" href="../../#l16420">Unit::SetPhaseMask()</a>, <a class="el" href="../../#l00507">Spell::setState()</a>, <a class="el" href="../../#l00964">SPELL_FAILED_DONT_REPORT</a>, <a class="el" href="../../#l00249">SPELL_STATE_DELAYED</a>, <a class="el" href="../../#l00245">SPELL_STATE_PREPARING</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../#l00158">TRIGGERED_FULL_MASK</a>.</p>
+
+</div>
+</div>
 <a id="a984b63376702858273477b5bb77e7db9" name="a984b63376702858273477b5bb77e7db9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a984b63376702858273477b5bb77e7db9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[1/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a984b63376702858273477b5bb77e7db9">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -173,63 +360,57 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  264</span>{</div>
-<div class="line"><span class="lineno">  265</span>    StartPlayerAutoRepeat();</div>
-<div class="line"><span class="lineno">  266</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  267</span> </div>
-<div class="line"><span class="lineno">  268</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> cancelAutoRepeat(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac5f2c84ea32ab573eb3bcc337f1d782d">CMSG_CANCEL_AUTO_REPEAT_SPELL</a>, 0);</div>
-<div class="line"><span class="lineno">  269</span>    Caster-&gt;GetSession()-&gt;HandleCancelAutoRepeatSpellOpcode(cancelAutoRepeat);</div>
-<div class="line"><span class="lineno">  270</span> </div>
-<div class="line"><span class="lineno">  271</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  272</span>    ASSERT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids.size(), 1u);</div>
-<div class="line"><span class="lineno">  273</span>    EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids[0], Caster-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  274</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CastFailed.empty());</div>
-<div class="line"><span class="lineno">  275</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 0u);</div>
-<div class="line"><span class="lineno">  276</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 0u);</div>
-<div class="line"><span class="lineno">  277</span> </div>
-<div class="line"><span class="lineno">  278</span>    <span class="comment">// Normal cast-time spells still report interruption on cancel.</span></div>
-<div class="line"><span class="lineno">  279</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> selfTargets;</div>
-<div class="line"><span class="lineno">  280</span>    selfTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(Caster);</div>
-<div class="line"><span class="lineno">  281</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>* normalSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(Caster, <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(TEST_CAST_TIME_SPELL_ID), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
-<div class="line"><span class="lineno">  282</span>    normalSpell-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a5fb8197db5d7a6f331a547cb01c3d585">SetFromClient</a>();</div>
-<div class="line"><span class="lineno">  283</span>    normalSpell-&gt;<a class="code hl_variable" href="../../d1/d16/classSpell.html#a6997d5f606e25d2380de24ef96825257">m_cast_count</a> = INITIAL_CAST_COUNT;</div>
-<div class="line"><span class="lineno">  284</span>    ASSERT_EQ(normalSpell-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a26ce7c494bc33a4bdd0bc238d00cff79">prepare</a>(&amp;selfTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
-<div class="line"><span class="lineno">  285</span> </div>
-<div class="line"><span class="lineno">  286</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  287</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> cancelCast(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4e0d3a035a089d4797d3f4917cd91746">CMSG_CANCEL_CAST</a>, 5);</div>
-<div class="line"><span class="lineno">  288</span>    cancelCast &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(1) &lt;&lt; TEST_CAST_TIME_SPELL_ID;</div>
-<div class="line"><span class="lineno">  289</span>    Caster-&gt;GetSession()-&gt;HandleCancelCastOpcode(cancelCast);</div>
-<div class="line"><span class="lineno">  290</span> </div>
-<div class="line"><span class="lineno">  291</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  292</span>    ASSERT_EQ(AutoRepeatPacketCapture::CastFailed.size(), 1u);</div>
-<div class="line"><span class="lineno">  293</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].SpellId, TEST_CAST_TIME_SPELL_ID);</div>
-<div class="line"><span class="lineno">  294</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].Reason, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daafd0beaff636dbf2950814f9697dcb341">SPELL_FAILED_INTERRUPTED</a>));</div>
-<div class="line"><span class="lineno">  295</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 1u);</div>
-<div class="line"><span class="lineno">  296</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 1u);</div>
-<div class="line"><span class="lineno">  297</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a15a8d014fadf85c99a2268d8cbd00767"><div class="ttname"><a href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a></div><div class="ttdeci">std::uint8_t uint8</div><div class="ttdef"><b>Definition</b> Define.h:109</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  323</span>{</div>
+<div class="line"><span class="lineno">  324</span>    StartPlayerAutoRepeat();</div>
+<div class="line"><span class="lineno">  325</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  326</span> </div>
+<div class="line"><span class="lineno">  327</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> cancelAutoRepeat(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac5f2c84ea32ab573eb3bcc337f1d782d">CMSG_CANCEL_AUTO_REPEAT_SPELL</a>, 0);</div>
+<div class="line"><span class="lineno">  328</span>    Caster-&gt;GetSession()-&gt;HandleCancelAutoRepeatSpellOpcode(cancelAutoRepeat);</div>
+<div class="line"><span class="lineno">  329</span> </div>
+<div class="line"><span class="lineno">  330</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  331</span>    ASSERT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids.size(), 1u);</div>
+<div class="line"><span class="lineno">  332</span>    EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids[0], Caster-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  333</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CastFailed.empty());</div>
+<div class="line"><span class="lineno">  334</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 0u);</div>
+<div class="line"><span class="lineno">  335</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 0u);</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <span class="comment">// Normal cast-time spells still report interruption on cancel.</span></div>
+<div class="line"><span class="lineno">  338</span>    <a class="code hl_class" href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a> selfTargets;</div>
+<div class="line"><span class="lineno">  339</span>    selfTargets.<a class="code hl_function" href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SetUnitTarget</a>(Caster);</div>
+<div class="line"><span class="lineno">  340</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>* normalSpell = <span class="keyword">new</span> <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>(Caster, <a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(TEST_CAST_TIME_SPELL_ID), <a class="code hl_enumvalue" href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a>);</div>
+<div class="line"><span class="lineno">  341</span>    normalSpell-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a5fb8197db5d7a6f331a547cb01c3d585">SetFromClient</a>();</div>
+<div class="line"><span class="lineno">  342</span>    normalSpell-&gt;<a class="code hl_variable" href="../../d1/d16/classSpell.html#a6997d5f606e25d2380de24ef96825257">m_cast_count</a> = INITIAL_CAST_COUNT;</div>
+<div class="line"><span class="lineno">  343</span>    ASSERT_EQ(normalSpell-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#a26ce7c494bc33a4bdd0bc238d00cff79">prepare</a>(&amp;selfTargets), <a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a>);</div>
+<div class="line"><span class="lineno">  344</span> </div>
+<div class="line"><span class="lineno">  345</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  346</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> cancelCast(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4e0d3a035a089d4797d3f4917cd91746">CMSG_CANCEL_CAST</a>, 5);</div>
+<div class="line"><span class="lineno">  347</span>    cancelCast &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(1) &lt;&lt; TEST_CAST_TIME_SPELL_ID;</div>
+<div class="line"><span class="lineno">  348</span>    Caster-&gt;GetSession()-&gt;HandleCancelCastOpcode(cancelCast);</div>
+<div class="line"><span class="lineno">  349</span> </div>
+<div class="line"><span class="lineno">  350</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  351</span>    ASSERT_EQ(AutoRepeatPacketCapture::CastFailed.size(), 1u);</div>
+<div class="line"><span class="lineno">  352</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].SpellId, TEST_CAST_TIME_SPELL_ID);</div>
+<div class="line"><span class="lineno">  353</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].Reason, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daafd0beaff636dbf2950814f9697dcb341">SPELL_FAILED_INTERRUPTED</a>));</div>
+<div class="line"><span class="lineno">  354</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 1u);</div>
+<div class="line"><span class="lineno">  355</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 1u);</div>
+<div class="line"><span class="lineno">  356</span>}</div>
 <div class="ttc" id="aSharedDefines_8h_html_ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daadb56426fd2113c3ff3ff3d1815d79fa6">SPELL_CAST_OK</a></div><div class="ttdeci">@ SPELL_CAST_OK</div><div class="ttdef"><b>Definition</b> SharedDefines.h:1126</div></div>
 <div class="ttc" id="aSharedDefines_8h_html_ade9b4e913a84079f5311c2817e3de9daafd0beaff636dbf2950814f9697dcb341"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daafd0beaff636dbf2950814f9697dcb341">SPELL_FAILED_INTERRUPTED</a></div><div class="ttdeci">@ SPELL_FAILED_INTERRUPTED</div><div class="ttdef"><b>Definition</b> SharedDefines.h:977</div></div>
 <div class="ttc" id="aSpellDefines_8h_html_a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20"><div class="ttname"><a href="../../d0/d60/SpellDefines_8h.html#a9f3c49d8db7e142b86eba36bc8951967ad2e82d2342b545f831dfe79d922a3b20">TRIGGERED_NONE</a></div><div class="ttdeci">@ TRIGGERED_NONE</div><div class="ttdef"><b>Definition</b> SpellDefines.h:141</div></div>
-<div class="ttc" id="aSpellMgr_8h_html_aa21e14d8e1145507b746a69b5487109d"><div class="ttname"><a href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a></div><div class="ttdeci">#define sSpellMgr</div><div class="ttdef"><b>Definition</b> SpellMgr.h:899</div></div>
 <div class="ttc" id="aUnit_8h_html_ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1fa9cbac6c5133585dece51a40e9c1908b0">CURRENT_GENERIC_SPELL</a></div><div class="ttdeci">@ CURRENT_GENERIC_SPELL</div><div class="ttdef"><b>Definition</b> Unit.h:594</div></div>
-<div class="ttc" id="aUnit_8h_html_ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1"><div class="ttname"><a href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a></div><div class="ttdeci">@ CURRENT_AUTOREPEAT_SPELL</div><div class="ttdef"><b>Definition</b> Unit.h:596</div></div>
 <div class="ttc" id="aclassSpellCastTargets_html"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html">SpellCastTargets</a></div><div class="ttdef"><b>Definition</b> Spell.h:128</div></div>
-<div class="ttc" id="aclassSpellCastTargets_html_a981f7520eed4002d70d7b15eb5e710a7"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SpellCastTargets::SetUnitTarget</a></div><div class="ttdeci">void SetUnitTarget(Unit *target)</div><div class="ttdef"><b>Definition</b> Spell.cpp:405</div></div>
-<div class="ttc" id="aclassSpell_html"><div class="ttname"><a href="../../d1/d16/classSpell.html">Spell</a></div><div class="ttdef"><b>Definition</b> Spell.h:306</div></div>
-<div class="ttc" id="aclassSpell_html_a26ce7c494bc33a4bdd0bc238d00cff79"><div class="ttname"><a href="../../d1/d16/classSpell.html#a26ce7c494bc33a4bdd0bc238d00cff79">Spell::prepare</a></div><div class="ttdeci">SpellCastResult prepare(SpellCastTargets const *targets, AuraEffect const *triggeredByAura=nullptr)</div><div class="ttdef"><b>Definition</b> Spell.cpp:3933</div></div>
-<div class="ttc" id="aclassSpell_html_a5fb8197db5d7a6f331a547cb01c3d585"><div class="ttname"><a href="../../d1/d16/classSpell.html#a5fb8197db5d7a6f331a547cb01c3d585">Spell::SetFromClient</a></div><div class="ttdeci">void SetFromClient(bool fromClient=true)</div><div class="ttdef"><b>Definition</b> Spell.h:607</div></div>
-<div class="ttc" id="aclassSpell_html_a6997d5f606e25d2380de24ef96825257"><div class="ttname"><a href="../../d1/d16/classSpell.html#a6997d5f606e25d2380de24ef96825257">Spell::m_cast_count</a></div><div class="ttdeci">uint8 m_cast_count</div><div class="ttdef"><b>Definition</b> Spell.h:574</div></div>
-<div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
+<div class="ttc" id="aclassSpellCastTargets_html_a981f7520eed4002d70d7b15eb5e710a7"><div class="ttname"><a href="../../d4/d3a/classSpellCastTargets.html#a981f7520eed4002d70d7b15eb5e710a7">SpellCastTargets::SetUnitTarget</a></div><div class="ttdeci">void SetUnitTarget(Unit *target)</div><div class="ttdef"><b>Definition</b> Spell.cpp:401</div></div>
+<div class="ttc" id="aclassSpell_html_a26ce7c494bc33a4bdd0bc238d00cff79"><div class="ttname"><a href="../../d1/d16/classSpell.html#a26ce7c494bc33a4bdd0bc238d00cff79">Spell::prepare</a></div><div class="ttdeci">SpellCastResult prepare(SpellCastTargets const *targets, AuraEffect const *triggeredByAura=nullptr)</div><div class="ttdef"><b>Definition</b> Spell.cpp:3943</div></div>
+<div class="ttc" id="aclassSpell_html_a5fb8197db5d7a6f331a547cb01c3d585"><div class="ttname"><a href="../../d1/d16/classSpell.html#a5fb8197db5d7a6f331a547cb01c3d585">Spell::SetFromClient</a></div><div class="ttdeci">void SetFromClient(bool fromClient=true)</div><div class="ttdef"><b>Definition</b> Spell.h:608</div></div>
+<div class="ttc" id="aclassSpell_html_a6997d5f606e25d2380de24ef96825257"><div class="ttname"><a href="../../d1/d16/classSpell.html#a6997d5f606e25d2380de24ef96825257">Spell::m_cast_count</a></div><div class="ttdeci">uint8 m_cast_count</div><div class="ttdef"><b>Definition</b> Spell.h:575</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba4e0d3a035a089d4797d3f4917cd91746"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba4e0d3a035a089d4797d3f4917cd91746">CMSG_CANCEL_CAST</a></div><div class="ttdeci">@ CMSG_CANCEL_CAST</div><div class="ttdef"><b>Definition</b> Opcodes.h:333</div></div>
-<div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9bac5f2c84ea32ab573eb3bcc337f1d782d"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9bac5f2c84ea32ab573eb3bcc337f1d782d">CMSG_CANCEL_AUTO_REPEAT_SPELL</a></div><div class="ttdeci">@ CMSG_CANCEL_AUTO_REPEAT_SPELL</div><div class="ttdef"><b>Definition</b> Opcodes.h:651</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00651">CMSG_CANCEL_AUTO_REPEAT_SPELL</a>, <a class="el" href="../../#l00333">CMSG_CANCEL_CAST</a>, <a class="el" href="../../#l00596">CURRENT_AUTOREPEAT_SPELL</a>, <a class="el" href="../../#l00594">CURRENT_GENERIC_SPELL</a>, <a class="el" href="../../#l00574">Spell::m_cast_count</a>, <a class="el" href="../../#l03933">Spell::prepare()</a>, <a class="el" href="../../#l00607">Spell::SetFromClient()</a>, <a class="el" href="../../#l00405">SpellCastTargets::SetUnitTarget()</a>, <a class="el" href="../../#l01126">SPELL_CAST_OK</a>, <a class="el" href="../../#l00977">SPELL_FAILED_INTERRUPTED</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../#l00141">TRIGGERED_NONE</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00651">CMSG_CANCEL_AUTO_REPEAT_SPELL</a>, <a class="el" href="../../#l00333">CMSG_CANCEL_CAST</a>, <a class="el" href="../../#l00596">CURRENT_AUTOREPEAT_SPELL</a>, <a class="el" href="../../#l00594">CURRENT_GENERIC_SPELL</a>, <a class="el" href="../../#l00575">Spell::m_cast_count</a>, <a class="el" href="../../#l03943">Spell::prepare()</a>, <a class="el" href="../../#l00608">Spell::SetFromClient()</a>, <a class="el" href="../../#l00401">SpellCastTargets::SetUnitTarget()</a>, <a class="el" href="../../#l01126">SPELL_CAST_OK</a>, <a class="el" href="../../#l00977">SPELL_FAILED_INTERRUPTED</a>, <a class="el" href="../../#l00899">sSpellMgr</a>, and <a class="el" href="../../#l00141">TRIGGERED_NONE</a>.</p>
 
 </div>
 </div>
 <a id="a1342e01ae0849e9effc82d4ef04d7e3f" name="a1342e01ae0849e9effc82d4ef04d7e3f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1342e01ae0849e9effc82d4ef04d7e3f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[2/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1342e01ae0849e9effc82d4ef04d7e3f">&#9670;&#160;</a></span>TEST_F() <span class="overload">[5/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253,19 +434,19 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  342</span>{</div>
-<div class="line"><span class="lineno">  343</span>    StartPlayerAutoRepeat();</div>
-<div class="line"><span class="lineno">  344</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  345</span> </div>
-<div class="line"><span class="lineno">  346</span>    ASSERT_NE(Caster-&gt;AddAura(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(TEST_FEIGN_DEATH_SPELL_ID), <a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a>, Caster), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  349</span>    ASSERT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids.size(), 1u);</div>
-<div class="line"><span class="lineno">  350</span>    EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids[0], Caster-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  351</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CastFailed.empty());</div>
-<div class="line"><span class="lineno">  352</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 0u);</div>
-<div class="line"><span class="lineno">  353</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 0u);</div>
-<div class="line"><span class="lineno">  354</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  441</span>{</div>
+<div class="line"><span class="lineno">  442</span>    StartPlayerAutoRepeat();</div>
+<div class="line"><span class="lineno">  443</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  444</span> </div>
+<div class="line"><span class="lineno">  445</span>    ASSERT_NE(Caster-&gt;AddAura(<a class="code hl_define" href="../../de/d30/SpellMgr_8h.html#aa21e14d8e1145507b746a69b5487109d">sSpellMgr</a>-&gt;GetSpellInfo(TEST_FEIGN_DEATH_SPELL_ID), <a class="code hl_define" href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a>, Caster), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  446</span> </div>
+<div class="line"><span class="lineno">  447</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  448</span>    ASSERT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids.size(), 1u);</div>
+<div class="line"><span class="lineno">  449</span>    EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids[0], Caster-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  450</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CastFailed.empty());</div>
+<div class="line"><span class="lineno">  451</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 0u);</div>
+<div class="line"><span class="lineno">  452</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 0u);</div>
+<div class="line"><span class="lineno">  453</span>}</div>
 <div class="ttc" id="aDBCStructure_8h_html_a3ac65d8635b4379f0d5b75a0e2dfd9c8"><div class="ttname"><a href="../../d3/dbd/DBCStructure_8h.html#a3ac65d8635b4379f0d5b75a0e2dfd9c8">MAX_EFFECT_MASK</a></div><div class="ttdeci">#define MAX_EFFECT_MASK</div><div class="ttdef"><b>Definition</b> DBCStructure.h:1706</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00596">CURRENT_AUTOREPEAT_SPELL</a>, <a class="el" href="../../#l01706">MAX_EFFECT_MASK</a>, and <a class="el" href="../../#l00899">sSpellMgr</a>.</p>
@@ -273,7 +454,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a71df4a29a17a630f5295e90217aaee7c" name="a71df4a29a17a630f5295e90217aaee7c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a71df4a29a17a630f5295e90217aaee7c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[3/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a71df4a29a17a630f5295e90217aaee7c">&#9670;&#160;</a></span>TEST_F() <span class="overload">[6/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -297,25 +478,23 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  322</span>{</div>
-<div class="line"><span class="lineno">  323</span>    StartPlayerAutoRepeat();</div>
-<div class="line"><span class="lineno">  324</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>* activeAutoRepeat = Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>);</div>
-<div class="line"><span class="lineno">  325</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  326</span> </div>
-<div class="line"><span class="lineno">  327</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recastPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeb17bfc28de0dbd7be0fb07a52251ee5">CMSG_CAST_SPELL</a>, 24);</div>
-<div class="line"><span class="lineno">  328</span>    recastPacket &lt;&lt; RECAST_COUNT &lt;&lt; TEST_AUTOREPEAT_SPELL_ID &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a>);</div>
-<div class="line"><span class="lineno">  329</span>    recastPacket &lt;&lt; Enemy-&gt;GetPackGUID();</div>
-<div class="line"><span class="lineno">  330</span>    Caster-&gt;GetSession()-&gt;HandleCastSpellOpcode(recastPacket);</div>
-<div class="line"><span class="lineno">  331</span> </div>
-<div class="line"><span class="lineno">  332</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), activeAutoRepeat);</div>
-<div class="line"><span class="lineno">  333</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CancelAutoRepeatGuids.empty());</div>
-<div class="line"><span class="lineno">  334</span>    ASSERT_EQ(AutoRepeatPacketCapture::CastFailed.size(), 1u);</div>
-<div class="line"><span class="lineno">  335</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].CastCount, RECAST_COUNT);</div>
-<div class="line"><span class="lineno">  336</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].SpellId, TEST_AUTOREPEAT_SPELL_ID);</div>
-<div class="line"><span class="lineno">  337</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].Reason, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa768883072914aec215a9b37c0f8d7565">SPELL_FAILED_DONT_REPORT</a>));</div>
-<div class="line"><span class="lineno">  338</span>}</div>
-<div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
-<div class="ttc" id="aSharedDefines_8h_html_ade9b4e913a84079f5311c2817e3de9daa768883072914aec215a9b37c0f8d7565"><div class="ttname"><a href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa768883072914aec215a9b37c0f8d7565">SPELL_FAILED_DONT_REPORT</a></div><div class="ttdeci">@ SPELL_FAILED_DONT_REPORT</div><div class="ttdef"><b>Definition</b> SharedDefines.h:964</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  381</span>{</div>
+<div class="line"><span class="lineno">  382</span>    StartPlayerAutoRepeat();</div>
+<div class="line"><span class="lineno">  383</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>* activeAutoRepeat = Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>);</div>
+<div class="line"><span class="lineno">  384</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  385</span> </div>
+<div class="line"><span class="lineno">  386</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> recastPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeb17bfc28de0dbd7be0fb07a52251ee5">CMSG_CAST_SPELL</a>, 24);</div>
+<div class="line"><span class="lineno">  387</span>    recastPacket &lt;&lt; RECAST_COUNT &lt;&lt; TEST_AUTOREPEAT_SPELL_ID &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(0) &lt;&lt; <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a>(<a class="code hl_enumvalue" href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a>);</div>
+<div class="line"><span class="lineno">  388</span>    recastPacket &lt;&lt; Enemy-&gt;GetPackGUID();</div>
+<div class="line"><span class="lineno">  389</span>    Caster-&gt;GetSession()-&gt;HandleCastSpellOpcode(recastPacket);</div>
+<div class="line"><span class="lineno">  390</span> </div>
+<div class="line"><span class="lineno">  391</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), activeAutoRepeat);</div>
+<div class="line"><span class="lineno">  392</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CancelAutoRepeatGuids.empty());</div>
+<div class="line"><span class="lineno">  393</span>    ASSERT_EQ(AutoRepeatPacketCapture::CastFailed.size(), 1u);</div>
+<div class="line"><span class="lineno">  394</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].CastCount, RECAST_COUNT);</div>
+<div class="line"><span class="lineno">  395</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].SpellId, TEST_AUTOREPEAT_SPELL_ID);</div>
+<div class="line"><span class="lineno">  396</span>    EXPECT_EQ(AutoRepeatPacketCapture::CastFailed[0].Reason, <a class="code hl_typedef" href="../../da/d97/Define_8h.html#a15a8d014fadf85c99a2268d8cbd00767">uint8</a>(<a class="code hl_enumvalue" href="../../de/d0a/SharedDefines_8h.html#ade9b4e913a84079f5311c2817e3de9daa768883072914aec215a9b37c0f8d7565">SPELL_FAILED_DONT_REPORT</a>));</div>
+<div class="line"><span class="lineno">  397</span>}</div>
 <div class="ttc" id="aSpellInfo_8h_html_a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e"><div class="ttname"><a href="../../d0/dba/SpellInfo_8h.html#a3c11f0d0cd9689554b34ccbc325da54fa9bdbe71c2e8d869741084e7d1b9c0e7e">TARGET_FLAG_UNIT</a></div><div class="ttdeci">@ TARGET_FLAG_UNIT</div><div class="ttdef"><b>Definition</b> SpellInfo.h:50</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9baeb17bfc28de0dbd7be0fb07a52251ee5"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9baeb17bfc28de0dbd7be0fb07a52251ee5">CMSG_CAST_SPELL</a></div><div class="ttdeci">@ CMSG_CAST_SPELL</div><div class="ttdef"><b>Definition</b> Opcodes.h:332</div></div>
 </div><!-- fragment -->
@@ -324,7 +503,7 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a id="a28c0df463c35721771b9a1f8a10755af" name="a28c0df463c35721771b9a1f8a10755af"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a28c0df463c35721771b9a1f8a10755af">&#9670;&#160;</a></span>TEST_F() <span class="overload">[4/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a28c0df463c35721771b9a1f8a10755af">&#9670;&#160;</a></span>TEST_F() <span class="overload">[7/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -348,28 +527,28 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  301</span>{</div>
-<div class="line"><span class="lineno">  302</span>    StartPlayerAutoRepeat();</div>
-<div class="line"><span class="lineno">  303</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>* spell = Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>);</div>
-<div class="line"><span class="lineno">  304</span>    ASSERT_NE(spell, <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  305</span> </div>
-<div class="line"><span class="lineno">  306</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
-<div class="line"><span class="lineno">  307</span>    GetTestMap()-&gt;GetObjectsStore().Remove&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(Enemy-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  308</span>    EnemyInserted = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  309</span> </div>
-<div class="line"><span class="lineno">  310</span>    spell-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">update</a>(1);</div>
-<div class="line"><span class="lineno">  311</span> </div>
-<div class="line"><span class="lineno">  312</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
-<div class="line"><span class="lineno">  313</span>    ASSERT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids.size(), 1u);</div>
-<div class="line"><span class="lineno">  314</span>    EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids[0], Caster-&gt;GetGUID());</div>
-<div class="line"><span class="lineno">  315</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CastFailed.empty());</div>
-<div class="line"><span class="lineno">  316</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 0u);</div>
-<div class="line"><span class="lineno">  317</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 0u);</div>
-<div class="line"><span class="lineno">  318</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  360</span>{</div>
+<div class="line"><span class="lineno">  361</span>    StartPlayerAutoRepeat();</div>
+<div class="line"><span class="lineno">  362</span>    <a class="code hl_class" href="../../d1/d16/classSpell.html">Spell</a>* spell = Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>);</div>
+<div class="line"><span class="lineno">  363</span>    ASSERT_NE(spell, <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>    AutoRepeatPacketCapture::Reset(Caster-&gt;GetSession());</div>
+<div class="line"><span class="lineno">  366</span>    GetTestMap()-&gt;GetObjectsStore().Remove&lt;<a class="code hl_class" href="../../db/dd5/classCreature.html">Creature</a>&gt;(Enemy-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  367</span>    EnemyInserted = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  368</span> </div>
+<div class="line"><span class="lineno">  369</span>    spell-&gt;<a class="code hl_function" href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">update</a>(1);</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    EXPECT_EQ(Caster-&gt;GetCurrentSpell(<a class="code hl_enumvalue" href="../../d1/daf/Unit_8h.html#ab791040bd6d685b1fd2cfd12c96d0a1faf4d9017fa01b68842e61b948323e93c1">CURRENT_AUTOREPEAT_SPELL</a>), <span class="keyword">nullptr</span>);</div>
+<div class="line"><span class="lineno">  372</span>    ASSERT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids.size(), 1u);</div>
+<div class="line"><span class="lineno">  373</span>    EXPECT_EQ(AutoRepeatPacketCapture::CancelAutoRepeatGuids[0], Caster-&gt;GetGUID());</div>
+<div class="line"><span class="lineno">  374</span>    EXPECT_TRUE(AutoRepeatPacketCapture::CastFailed.empty());</div>
+<div class="line"><span class="lineno">  375</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailureCount, 0u);</div>
+<div class="line"><span class="lineno">  376</span>    EXPECT_EQ(AutoRepeatPacketCapture::SpellFailedOtherCount, 0u);</div>
+<div class="line"><span class="lineno">  377</span>}</div>
 <div class="ttc" id="aclassCreature_html"><div class="ttname"><a href="../../db/dd5/classCreature.html">Creature</a></div><div class="ttdef"><b>Definition</b> Creature.h:47</div></div>
-<div class="ttc" id="aclassSpell_html_acc435ce7ca5fc0510122e720a6aea580"><div class="ttname"><a href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">Spell::update</a></div><div class="ttdeci">void update(uint32 difftime)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4963</div></div>
+<div class="ttc" id="aclassSpell_html_acc435ce7ca5fc0510122e720a6aea580"><div class="ttname"><a href="../../d1/d16/classSpell.html#acc435ce7ca5fc0510122e720a6aea580">Spell::update</a></div><div class="ttdeci">void update(uint32 difftime)</div><div class="ttdef"><b>Definition</b> Spell.cpp:4978</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00596">CURRENT_AUTOREPEAT_SPELL</a>, and <a class="el" href="../../#l04963">Spell::update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00596">CURRENT_AUTOREPEAT_SPELL</a>, and <a class="el" href="../../#l04978">Spell::update()</a>.</p>
 
 </div>
 </div>
@@ -379,7 +558,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_7ee4929d46277e5eb29eea0f8a31fa60.html">Spells</a></li><li class="navelem"><a class="el" href="../../d8/d41/AutoRepeatSpellMessagesTest_8cpp.html">AutoRepeatSpellMessagesTest.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:50 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:06 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

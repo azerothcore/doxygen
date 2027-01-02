@@ -12,6 +12,7 @@ var classgo__commandscript =
     [ "HandleGoCreatureNameCommand", "d4/d4d/classgo__commandscript.html#a8ba4cf43263d267e29efa76d6b92149d", null ],
     [ "HandleGoCreatureSpawnIdCommand", "d4/d4d/classgo__commandscript.html#ab7fbdfbfdd9b1f94966044f4873e18a7", null ],
     [ "HandleGoGameObjectGOIdCommand", "d4/d4d/classgo__commandscript.html#a178f15f26efaafc534e59a25de44ae6e", null ],
+    [ "HandleGoGameObjectNameCommand", "d4/d4d/classgo__commandscript.html#a4ea82b0f504bf16db9249074adca37d8", null ],
     [ "HandleGoGameObjectSpawnIdCommand", "d4/d4d/classgo__commandscript.html#ae8ee37da2d5a4cbf5e6ee64a635b804b", null ],
     [ "HandleGoGraveyardCommand", "d4/d4d/classgo__commandscript.html#a4138d8299e150a55ae38613cac8e4c8b", null ],
     [ "HandleGoGridCommand", "d4/d4d/classgo__commandscript.html#a88a8a00453f822322720476dfe91e866", null ],

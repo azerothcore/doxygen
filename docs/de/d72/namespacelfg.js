@@ -230,5 +230,6 @@ var namespacelfg =
     [ "TEST_F", "de/d72/namespacelfg.html#aaa15ffce5be486f4793de90dbb9b9e42", null ],
     [ "TEST_F", "de/d72/namespacelfg.html#a0781c61b17a72d5776a69d482a261f83", null ],
     [ "TEST_F", "de/d72/namespacelfg.html#aa1f634bfd4c975eacca67a69f1eef943", null ],
-    [ "TEST_F", "de/d72/namespacelfg.html#a6524d12dc784ed439b28e5fd51593501", null ]
+    [ "TEST_F", "de/d72/namespacelfg.html#a6524d12dc784ed439b28e5fd51593501", null ],
+    [ "UsesPartyLfgUpdate", "de/d72/namespacelfg.html#afa289191f80436412b76f5bde977b511", null ]
 ];

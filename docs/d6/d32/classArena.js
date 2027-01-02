@@ -6,6 +6,7 @@ var classArena =
     [ "EndBattleground", "d6/d32/classArena.html#a2be61602189b530a16a9ca954d180914", null ],
     [ "FillInitialWorldStates", "d6/d32/classArena.html#a592100d0f0ed492a5cdf941e57db787f", null ],
     [ "HandleKillPlayer", "d6/d32/classArena.html#ae0a56f524bfc9eec6753874ce35d0466", null ],
+    [ "HandlePlayerResurrect", "d6/d32/classArena.html#a321c6928311d41cdf344157f490437df", null ],
     [ "RemovePlayer", "d6/d32/classArena.html#ab5348b8bd4bfd58c01cdf61f16f72db1", null ],
     [ "RemovePlayerAtLeave", "d6/d32/classArena.html#acae21233e11b21b612e5c051bfa7720e", null ],
     [ "UpdateArenaWorldState", "d6/d32/classArena.html#a422925ee29e9a5f64aeb4264169ff2d6", null ]

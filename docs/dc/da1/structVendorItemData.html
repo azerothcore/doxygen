@@ -185,15 +185,15 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  471</span>    {</div>
-<div class="line"><span class="lineno">  472</span>        <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.push_back(<span class="keyword">new</span> <a class="code hl_struct" href="../../df/d05/structVendorItem.html">VendorItem</a>(item, maxcount, ptime, ExtendedCost));</div>
-<div class="line"><span class="lineno">  473</span>    }</div>
-<div class="ttc" id="astructVendorItemData_html_aa16668e54fce8fffe8651644cdef4335"><div class="ttname"><a href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">VendorItemData::m_items</a></div><div class="ttdeci">VendorItemList m_items</div><div class="ttdef"><b>Definition</b> CreatureData.h:459</div></div>
-<div class="ttc" id="astructVendorItem_html"><div class="ttname"><a href="../../df/d05/structVendorItem.html">VendorItem</a></div><div class="ttdef"><b>Definition</b> CreatureData.h:443</div></div>
+<div class="fragment"><div class="line"><span class="lineno">  477</span>    {</div>
+<div class="line"><span class="lineno">  478</span>        <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.push_back(<span class="keyword">new</span> <a class="code hl_struct" href="../../df/d05/structVendorItem.html">VendorItem</a>(item, maxcount, ptime, ExtendedCost));</div>
+<div class="line"><span class="lineno">  479</span>    }</div>
+<div class="ttc" id="astructVendorItemData_html_aa16668e54fce8fffe8651644cdef4335"><div class="ttname"><a href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">VendorItemData::m_items</a></div><div class="ttdeci">VendorItemList m_items</div><div class="ttdef"><b>Definition</b> CreatureData.h:465</div></div>
+<div class="ttc" id="astructVendorItem_html"><div class="ttname"><a href="../../df/d05/structVendorItem.html">VendorItem</a></div><div class="ttdef"><b>Definition</b> CreatureData.h:449</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00459">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00465">m_items</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l11106">ObjectMgr::AddVendorItem()</a>, <a class="el" href="../../#l10885">ObjectMgr::LoadReferenceVendor()</a>, and <a class="el" href="../../#l10924">ObjectMgr::LoadVendors()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11151">ObjectMgr::AddVendorItem()</a>, <a class="el" href="../../#l10930">ObjectMgr::LoadReferenceVendor()</a>, and <a class="el" href="../../#l10969">ObjectMgr::LoadVendors()</a>.</p>
 
 </div>
 </div>
@@ -219,13 +219,13 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  477</span>    {</div>
-<div class="line"><span class="lineno">  478</span>        <span class="keywordflow">for</span> (VendorItemList::const_iterator itr = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.begin(); itr != <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.end(); ++itr)</div>
-<div class="line"><span class="lineno">  479</span>            <span class="keyword">delete</span> (*itr);</div>
-<div class="line"><span class="lineno">  480</span>        <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.clear();</div>
-<div class="line"><span class="lineno">  481</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  483</span>    {</div>
+<div class="line"><span class="lineno">  484</span>        <span class="keywordflow">for</span> (VendorItemList::const_iterator itr = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.begin(); itr != <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.end(); ++itr)</div>
+<div class="line"><span class="lineno">  485</span>            <span class="keyword">delete</span> (*itr);</div>
+<div class="line"><span class="lineno">  486</span>        <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.clear();</div>
+<div class="line"><span class="lineno">  487</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00459">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00465">m_items</a>.</p>
 
 </div>
 </div>
@@ -251,11 +251,11 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  468</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.empty(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  474</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.empty(); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00459">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00465">m_items</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l11082">Player::BuyItemFromVendorSlot()</a>, and <a class="el" href="../../#l00034">Player::PrepareGossipMenu()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11231">Player::BuyItemFromVendorSlot()</a>, and <a class="el" href="../../#l00034">Player::PrepareGossipMenu()</a>.</p>
 
 </div>
 </div>
@@ -284,16 +284,16 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  118</span>{</div>
-<div class="line"><span class="lineno">  119</span>    <span class="keywordflow">for</span> (VendorItemList::const_iterator i = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.begin(); i != <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.end(); ++i)</div>
-<div class="line"><span class="lineno">  120</span>        <span class="keywordflow">if</span> ((*i)-&gt;item == item_id &amp;&amp; (*i)-&gt;ExtendedCost == extendedCost)</div>
-<div class="line"><span class="lineno">  121</span>            <span class="keywordflow">return</span> *i;</div>
-<div class="line"><span class="lineno">  122</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  123</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  114</span>{</div>
+<div class="line"><span class="lineno">  115</span>    <span class="keywordflow">for</span> (VendorItemList::const_iterator i = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.begin(); i != <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.end(); ++i)</div>
+<div class="line"><span class="lineno">  116</span>        <span class="keywordflow">if</span> ((*i)-&gt;item == item_id &amp;&amp; (*i)-&gt;ExtendedCost == extendedCost)</div>
+<div class="line"><span class="lineno">  117</span>            <span class="keywordflow">return</span> *i;</div>
+<div class="line"><span class="lineno">  118</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  119</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00459">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00465">m_items</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l11147">ObjectMgr::IsVendorItemValid()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11192">ObjectMgr::IsVendorItemValid()</a>.</p>
 
 </div>
 </div>
@@ -320,16 +320,16 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  462</span>    {</div>
-<div class="line"><span class="lineno">  463</span>        <span class="keywordflow">if</span> (slot &gt;= <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.size())</div>
-<div class="line"><span class="lineno">  464</span>            <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><span class="lineno">  465</span> </div>
-<div class="line"><span class="lineno">  466</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>[slot];</div>
-<div class="line"><span class="lineno">  467</span>    }</div>
+<div class="fragment"><div class="line"><span class="lineno">  468</span>    {</div>
+<div class="line"><span class="lineno">  469</span>        <span class="keywordflow">if</span> (slot &gt;= <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.size())</div>
+<div class="line"><span class="lineno">  470</span>            <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  471</span> </div>
+<div class="line"><span class="lineno">  472</span>        <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>[slot];</div>
+<div class="line"><span class="lineno">  473</span>    }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00459">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00465">m_items</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l11082">Player::BuyItemFromVendorSlot()</a>, and <a class="el" href="../../#l00883">WorldSession::SendListInventory()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11231">Player::BuyItemFromVendorSlot()</a>, and <a class="el" href="../../#l00888">WorldSession::SendListInventory()</a>.</p>
 
 </div>
 </div>
@@ -355,11 +355,11 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  469</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.size(); }</div>
+<div class="fragment"><div class="line"><span class="lineno">  475</span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.size(); }</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00459">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00465">m_items</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="../../#l11082">Player::BuyItemFromVendorSlot()</a>, and <a class="el" href="../../#l00883">WorldSession::SendListInventory()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l11231">Player::BuyItemFromVendorSlot()</a>, and <a class="el" href="../../#l00888">WorldSession::SendListInventory()</a>.</p>
 
 </div>
 </div>
@@ -378,22 +378,22 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   99</span>{</div>
-<div class="line"><span class="lineno">  100</span>    <span class="keywordtype">bool</span> found = <span class="keyword">false</span>;</div>
-<div class="line"><span class="lineno">  101</span>    <span class="keywordflow">for</span> (VendorItemList::iterator i = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.begin(); i != <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.end();)</div>
-<div class="line"><span class="lineno">  102</span>    {</div>
-<div class="line"><span class="lineno">  103</span>        <span class="keywordflow">if</span> ((*i)-&gt;item == item_id)</div>
-<div class="line"><span class="lineno">  104</span>        {</div>
-<div class="line"><span class="lineno">  105</span>            i = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.erase(i);</div>
-<div class="line"><span class="lineno">  106</span>            found = <span class="keyword">true</span>;</div>
-<div class="line"><span class="lineno">  107</span>        }</div>
-<div class="line"><span class="lineno">  108</span>        <span class="keywordflow">else</span></div>
-<div class="line"><span class="lineno">  109</span>            ++i;</div>
-<div class="line"><span class="lineno">  110</span>    }</div>
-<div class="line"><span class="lineno">  111</span>    <span class="keywordflow">return</span> found;</div>
-<div class="line"><span class="lineno">  112</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">   95</span>{</div>
+<div class="line"><span class="lineno">   96</span>    <span class="keywordtype">bool</span> found = <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">   97</span>    <span class="keywordflow">for</span> (VendorItemList::iterator i = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.begin(); i != <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.end();)</div>
+<div class="line"><span class="lineno">   98</span>    {</div>
+<div class="line"><span class="lineno">   99</span>        <span class="keywordflow">if</span> ((*i)-&gt;item == item_id)</div>
+<div class="line"><span class="lineno">  100</span>        {</div>
+<div class="line"><span class="lineno">  101</span>            i = <a class="code hl_variable" href="../../dc/da1/structVendorItemData.html#aa16668e54fce8fffe8651644cdef4335">m_items</a>.erase(i);</div>
+<div class="line"><span class="lineno">  102</span>            found = <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  103</span>        }</div>
+<div class="line"><span class="lineno">  104</span>        <span class="keywordflow">else</span></div>
+<div class="line"><span class="lineno">  105</span>            ++i;</div>
+<div class="line"><span class="lineno">  106</span>    }</div>
+<div class="line"><span class="lineno">  107</span>    <span class="keywordflow">return</span> found;</div>
+<div class="line"><span class="lineno">  108</span>}</div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00459">m_items</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00465">m_items</a>.</p>
 
 </div>
 </div>
@@ -410,7 +410,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="reference">Referenced by <a class="el" href="../../#l00470">AddItem()</a>, <a class="el" href="../../#l00476">Clear()</a>, <a class="el" href="../../#l00468">Empty()</a>, <a class="el" href="../../#l00117">FindItemCostPair()</a>, <a class="el" href="../../#l00461">GetItem()</a>, <a class="el" href="../../#l00469">GetItemCount()</a>, and <a class="el" href="../../#l00098">RemoveItem()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00476">AddItem()</a>, <a class="el" href="../../#l00482">Clear()</a>, <a class="el" href="../../#l00474">Empty()</a>, <a class="el" href="../../#l00113">FindItemCostPair()</a>, <a class="el" href="../../#l00467">GetItem()</a>, <a class="el" href="../../#l00475">GetItemCount()</a>, and <a class="el" href="../../#l00094">RemoveItem()</a>.</p>
 
 </div>
 </div>
@@ -424,7 +424,7 @@ Public Attributes</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dc/da1/structVendorItemData.html">VendorItemData</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:26:43 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:09:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

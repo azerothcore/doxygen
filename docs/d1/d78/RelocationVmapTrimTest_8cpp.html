@@ -190,119 +190,119 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  631</span>{</div>
-<div class="line"><span class="lineno">  632</span>    CountingCreature* creature = CreateCountingCreature(100, 100.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  633</span>    CountingPlayer* player = CreateCountingPlayer(101, <span class="stringliteral">&quot;CollisionPlayer&quot;</span>, 100.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  634</span> </div>
-<div class="line"><span class="lineno">  635</span>    <span class="keyword">auto</span> assertParity = [](<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* unit)</div>
-<div class="line"><span class="lineno">  636</span>    {</div>
-<div class="line"><span class="lineno">  637</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedH1 = unit-&gt;GetCollisionHeight();</div>
-<div class="line"><span class="lineno">  638</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedH2 = unit-&gt;GetCollisionHeight();</div>
-<div class="line"><span class="lineno">  639</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedW1 = unit-&gt;GetCollisionWidth();</div>
-<div class="line"><span class="lineno">  640</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedW2 = unit-&gt;GetCollisionWidth();</div>
-<div class="line"><span class="lineno">  641</span>        EXPECT_FLOAT_EQ(cachedH1, cachedH2);</div>
-<div class="line"><span class="lineno">  642</span>        EXPECT_FLOAT_EQ(cachedW1, cachedW2);</div>
-<div class="line"><span class="lineno">  643</span>        EXPECT_FLOAT_EQ(cachedH1, ComputeExpectedCollisionHeight(unit));</div>
-<div class="line"><span class="lineno">  644</span>        EXPECT_FLOAT_EQ(cachedW1, ComputeExpectedCollisionWidth(unit));</div>
-<div class="line"><span class="lineno">  645</span> </div>
-<div class="line"><span class="lineno">  646</span>        unit-&gt;InvalidateCollisionCache();</div>
-<div class="line"><span class="lineno">  647</span>        EXPECT_FLOAT_EQ(cachedH1, unit-&gt;GetCollisionHeight());</div>
-<div class="line"><span class="lineno">  648</span>        EXPECT_FLOAT_EQ(cachedW1, unit-&gt;GetCollisionWidth());</div>
-<div class="line"><span class="lineno">  649</span>    };</div>
-<div class="line"><span class="lineno">  650</span> </div>
-<div class="line"><span class="lineno">  651</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  652</span>    assertParity(player);</div>
-<div class="line"><span class="lineno">  653</span> </div>
-<div class="line"><span class="lineno">  654</span>    <span class="comment">// 1. SetObjectScale (including player &lt; 1.0 clamp and creature arbitrary scale)</span></div>
-<div class="line"><span class="lineno">  655</span>    creature-&gt;SetObjectScale(1.75f);</div>
-<div class="line"><span class="lineno">  656</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  657</span>    creature-&gt;SetObjectScale(0.5f);</div>
-<div class="line"><span class="lineno">  658</span>    assertParity(creature);</div>
+<div class="fragment"><div class="line"><span class="lineno">  645</span>{</div>
+<div class="line"><span class="lineno">  646</span>    CountingCreature* creature = CreateCountingCreature(100, 100.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  647</span>    CountingPlayer* player = CreateCountingPlayer(101, <span class="stringliteral">&quot;CollisionPlayer&quot;</span>, 100.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  648</span> </div>
+<div class="line"><span class="lineno">  649</span>    <span class="keyword">auto</span> assertParity = [](<a class="code hl_class" href="../../df/dd9/classUnit.html">Unit</a>* unit)</div>
+<div class="line"><span class="lineno">  650</span>    {</div>
+<div class="line"><span class="lineno">  651</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedH1 = unit-&gt;GetCollisionHeight();</div>
+<div class="line"><span class="lineno">  652</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedH2 = unit-&gt;GetCollisionHeight();</div>
+<div class="line"><span class="lineno">  653</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedW1 = unit-&gt;GetCollisionWidth();</div>
+<div class="line"><span class="lineno">  654</span>        <span class="keywordtype">float</span> <span class="keyword">const</span> cachedW2 = unit-&gt;GetCollisionWidth();</div>
+<div class="line"><span class="lineno">  655</span>        EXPECT_FLOAT_EQ(cachedH1, cachedH2);</div>
+<div class="line"><span class="lineno">  656</span>        EXPECT_FLOAT_EQ(cachedW1, cachedW2);</div>
+<div class="line"><span class="lineno">  657</span>        EXPECT_FLOAT_EQ(cachedH1, ComputeExpectedCollisionHeight(unit));</div>
+<div class="line"><span class="lineno">  658</span>        EXPECT_FLOAT_EQ(cachedW1, ComputeExpectedCollisionWidth(unit));</div>
 <div class="line"><span class="lineno">  659</span> </div>
-<div class="line"><span class="lineno">  660</span>    player-&gt;SetObjectScale(0.6f);</div>
-<div class="line"><span class="lineno">  661</span>    assertParity(player);</div>
-<div class="line"><span class="lineno">  662</span>    player-&gt;SetObjectScale(1.8f);</div>
-<div class="line"><span class="lineno">  663</span>    assertParity(player);</div>
+<div class="line"><span class="lineno">  660</span>        unit-&gt;InvalidateCollisionCache();</div>
+<div class="line"><span class="lineno">  661</span>        EXPECT_FLOAT_EQ(cachedH1, unit-&gt;GetCollisionHeight());</div>
+<div class="line"><span class="lineno">  662</span>        EXPECT_FLOAT_EQ(cachedW1, unit-&gt;GetCollisionWidth());</div>
+<div class="line"><span class="lineno">  663</span>    };</div>
 <div class="line"><span class="lineno">  664</span> </div>
-<div class="line"><span class="lineno">  665</span>    <span class="comment">// 2. Direct SetFloatValue on OBJECT_FIELD_SCALE_X and UNIT_FIELD_COMBATREACH (read by GetObjectSize())</span></div>
-<div class="line"><span class="lineno">  666</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a3a7fe22e4a9448b53c4dc1fb45104e98a0dadb5eae03b1016a434daf8a85812b1">OBJECT_FIELD_SCALE_X</a>, 2.25f);</div>
-<div class="line"><span class="lineno">  667</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  668</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> widthBeforeReach = creature-&gt;GetCollisionWidth();</div>
-<div class="line"><span class="lineno">  669</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, 4.5f);</div>
-<div class="line"><span class="lineno">  670</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionWidth(), 4.5f);</div>
-<div class="line"><span class="lineno">  671</span>    EXPECT_NE(creature-&gt;GetCollisionWidth(), widthBeforeReach);</div>
+<div class="line"><span class="lineno">  665</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  666</span>    assertParity(player);</div>
+<div class="line"><span class="lineno">  667</span> </div>
+<div class="line"><span class="lineno">  668</span>    <span class="comment">// 1. SetObjectScale (including player &lt; 1.0 clamp and creature arbitrary scale)</span></div>
+<div class="line"><span class="lineno">  669</span>    creature-&gt;SetObjectScale(1.75f);</div>
+<div class="line"><span class="lineno">  670</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  671</span>    creature-&gt;SetObjectScale(0.5f);</div>
 <div class="line"><span class="lineno">  672</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  673</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, <a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a913c166f7a4cd692f382db2df507a059">DEFAULT_WORLD_OBJECT_SIZE</a> * creature-&gt;GetObjectScale());</div>
-<div class="line"><span class="lineno">  674</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  675</span> </div>
-<div class="line"><span class="lineno">  676</span>    <span class="comment">// 2b. Raw integer writes (e.g. .debug setvalue) to OBJECT_FIELD_SCALE_X and UNIT_FIELD_COMBATREACH</span></div>
-<div class="line"><span class="lineno">  677</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> heightBeforeRawScale = creature-&gt;GetCollisionHeight();</div>
-<div class="line"><span class="lineno">  678</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a3a7fe22e4a9448b53c4dc1fb45104e98a0dadb5eae03b1016a434daf8a85812b1">OBJECT_FIELD_SCALE_X</a>, std::bit_cast&lt;uint32&gt;(1.5f));</div>
-<div class="line"><span class="lineno">  679</span>    EXPECT_NE(creature-&gt;GetCollisionHeight(), heightBeforeRawScale);</div>
-<div class="line"><span class="lineno">  680</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  681</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> widthBeforeRawReach = creature-&gt;GetCollisionWidth();</div>
-<div class="line"><span class="lineno">  682</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, std::bit_cast&lt;uint32&gt;(5.25f));</div>
-<div class="line"><span class="lineno">  683</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionWidth(), 5.25f);</div>
-<div class="line"><span class="lineno">  684</span>    EXPECT_NE(creature-&gt;GetCollisionWidth(), widthBeforeRawReach);</div>
-<div class="line"><span class="lineno">  685</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  686</span>    creature-&gt;UpdateUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, std::bit_cast&lt;uint32&gt;(<a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a913c166f7a4cd692f382db2df507a059">DEFAULT_WORLD_OBJECT_SIZE</a> * creature-&gt;GetObjectScale()));</div>
-<div class="line"><span class="lineno">  687</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  688</span> </div>
-<div class="line"><span class="lineno">  689</span>    <span class="comment">// 3. SetNativeDisplayId and direct SetUInt32Value/SetInt32Value on UNIT_FIELD_NATIVEDISPLAYID</span></div>
-<div class="line"><span class="lineno">  690</span>    creature-&gt;SetNativeDisplayId(TEST_NATIVE_DISPLAY_B);</div>
-<div class="line"><span class="lineno">  691</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  692</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2713660bbfa07b5f215f8f5cc19a2a0">UNIT_FIELD_NATIVEDISPLAYID</a>, TEST_NATIVE_DISPLAY_A);</div>
-<div class="line"><span class="lineno">  693</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  694</span>    creature-&gt;SetInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2713660bbfa07b5f215f8f5cc19a2a0">UNIT_FIELD_NATIVEDISPLAYID</a>, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a><span class="keyword">&gt;</span>(TEST_NATIVE_DISPLAY_B));</div>
-<div class="line"><span class="lineno">  695</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  696</span> </div>
-<div class="line"><span class="lineno">  697</span>    <span class="comment">// 4. Mount / dismount via UNIT_FIELD_MOUNTDISPLAYID and UNIT_FLAG_MOUNT (SetFlag/RemoveFlag/SetUInt32Value/UpdateUInt32Value)</span></div>
-<div class="line"><span class="lineno">  698</span>    creature-&gt;SetNativeDisplayId(TEST_NATIVE_DISPLAY_A);</div>
-<div class="line"><span class="lineno">  699</span>    creature-&gt;SetObjectScale(1.0f);</div>
-<div class="line"><span class="lineno">  700</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, <a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a913c166f7a4cd692f382db2df507a059">DEFAULT_WORLD_OBJECT_SIZE</a>);</div>
-<div class="line"><span class="lineno">  701</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> unmountedCreatureH = creature-&gt;GetCollisionHeight();</div>
-<div class="line"><span class="lineno">  702</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> unmountedCreatureW = creature-&gt;GetCollisionWidth();</div>
-<div class="line"><span class="lineno">  703</span> </div>
-<div class="line"><span class="lineno">  704</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, TEST_MOUNT_DISPLAY);</div>
+<div class="line"><span class="lineno">  673</span> </div>
+<div class="line"><span class="lineno">  674</span>    player-&gt;SetObjectScale(0.6f);</div>
+<div class="line"><span class="lineno">  675</span>    assertParity(player);</div>
+<div class="line"><span class="lineno">  676</span>    player-&gt;SetObjectScale(1.8f);</div>
+<div class="line"><span class="lineno">  677</span>    assertParity(player);</div>
+<div class="line"><span class="lineno">  678</span> </div>
+<div class="line"><span class="lineno">  679</span>    <span class="comment">// 2. Direct SetFloatValue on OBJECT_FIELD_SCALE_X and UNIT_FIELD_COMBATREACH (read by GetObjectSize())</span></div>
+<div class="line"><span class="lineno">  680</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a3a7fe22e4a9448b53c4dc1fb45104e98a0dadb5eae03b1016a434daf8a85812b1">OBJECT_FIELD_SCALE_X</a>, 2.25f);</div>
+<div class="line"><span class="lineno">  681</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  682</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> widthBeforeReach = creature-&gt;GetCollisionWidth();</div>
+<div class="line"><span class="lineno">  683</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, 4.5f);</div>
+<div class="line"><span class="lineno">  684</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionWidth(), 4.5f);</div>
+<div class="line"><span class="lineno">  685</span>    EXPECT_NE(creature-&gt;GetCollisionWidth(), widthBeforeReach);</div>
+<div class="line"><span class="lineno">  686</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  687</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, <a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a913c166f7a4cd692f382db2df507a059">DEFAULT_WORLD_OBJECT_SIZE</a> * creature-&gt;GetObjectScale());</div>
+<div class="line"><span class="lineno">  688</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  689</span> </div>
+<div class="line"><span class="lineno">  690</span>    <span class="comment">// 2b. Raw integer writes (e.g. .debug setvalue) to OBJECT_FIELD_SCALE_X and UNIT_FIELD_COMBATREACH</span></div>
+<div class="line"><span class="lineno">  691</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> heightBeforeRawScale = creature-&gt;GetCollisionHeight();</div>
+<div class="line"><span class="lineno">  692</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a3a7fe22e4a9448b53c4dc1fb45104e98a0dadb5eae03b1016a434daf8a85812b1">OBJECT_FIELD_SCALE_X</a>, std::bit_cast&lt;uint32&gt;(1.5f));</div>
+<div class="line"><span class="lineno">  693</span>    EXPECT_NE(creature-&gt;GetCollisionHeight(), heightBeforeRawScale);</div>
+<div class="line"><span class="lineno">  694</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  695</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> widthBeforeRawReach = creature-&gt;GetCollisionWidth();</div>
+<div class="line"><span class="lineno">  696</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, std::bit_cast&lt;uint32&gt;(5.25f));</div>
+<div class="line"><span class="lineno">  697</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionWidth(), 5.25f);</div>
+<div class="line"><span class="lineno">  698</span>    EXPECT_NE(creature-&gt;GetCollisionWidth(), widthBeforeRawReach);</div>
+<div class="line"><span class="lineno">  699</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  700</span>    creature-&gt;UpdateUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, std::bit_cast&lt;uint32&gt;(<a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a913c166f7a4cd692f382db2df507a059">DEFAULT_WORLD_OBJECT_SIZE</a> * creature-&gt;GetObjectScale()));</div>
+<div class="line"><span class="lineno">  701</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  702</span> </div>
+<div class="line"><span class="lineno">  703</span>    <span class="comment">// 3. SetNativeDisplayId and direct SetUInt32Value/SetInt32Value on UNIT_FIELD_NATIVEDISPLAYID</span></div>
+<div class="line"><span class="lineno">  704</span>    creature-&gt;SetNativeDisplayId(TEST_NATIVE_DISPLAY_B);</div>
 <div class="line"><span class="lineno">  705</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  706</span>    <span class="comment">// Toggling UNIT_FLAG_MOUNT alone (without changing mount display ID) must invalidate both caches.</span></div>
-<div class="line"><span class="lineno">  707</span>    creature-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
-<div class="line"><span class="lineno">  708</span>    EXPECT_GT(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
-<div class="line"><span class="lineno">  709</span>    EXPECT_GT(creature-&gt;GetCollisionWidth(), unmountedCreatureW);</div>
-<div class="line"><span class="lineno">  710</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  711</span>    creature-&gt;RemoveUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
-<div class="line"><span class="lineno">  712</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
-<div class="line"><span class="lineno">  713</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionWidth(), unmountedCreatureW);</div>
-<div class="line"><span class="lineno">  714</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  715</span> </div>
-<div class="line"><span class="lineno">  716</span>    <span class="comment">// Toggling UNIT_FLAG_MOUNT via SetUInt32Value / UpdateUInt32Value must also invalidate.</span></div>
-<div class="line"><span class="lineno">  717</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
-<div class="line"><span class="lineno">  718</span>    EXPECT_GT(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
+<div class="line"><span class="lineno">  706</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2713660bbfa07b5f215f8f5cc19a2a0">UNIT_FIELD_NATIVEDISPLAYID</a>, TEST_NATIVE_DISPLAY_A);</div>
+<div class="line"><span class="lineno">  707</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  708</span>    creature-&gt;SetInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881af2713660bbfa07b5f215f8f5cc19a2a0">UNIT_FIELD_NATIVEDISPLAYID</a>, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a><span class="keyword">&gt;</span>(TEST_NATIVE_DISPLAY_B));</div>
+<div class="line"><span class="lineno">  709</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  710</span> </div>
+<div class="line"><span class="lineno">  711</span>    <span class="comment">// 4. Mount / dismount via UNIT_FIELD_MOUNTDISPLAYID and UNIT_FLAG_MOUNT (SetFlag/RemoveFlag/SetUInt32Value/UpdateUInt32Value)</span></div>
+<div class="line"><span class="lineno">  712</span>    creature-&gt;SetNativeDisplayId(TEST_NATIVE_DISPLAY_A);</div>
+<div class="line"><span class="lineno">  713</span>    creature-&gt;SetObjectScale(1.0f);</div>
+<div class="line"><span class="lineno">  714</span>    creature-&gt;SetFloatValue(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a5d4231a6ae9534b6e7984b5c1e269cb3">UNIT_FIELD_COMBATREACH</a>, <a class="code hl_define" href="../../df/d14/ObjectDefines_8h.html#a913c166f7a4cd692f382db2df507a059">DEFAULT_WORLD_OBJECT_SIZE</a>);</div>
+<div class="line"><span class="lineno">  715</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> unmountedCreatureH = creature-&gt;GetCollisionHeight();</div>
+<div class="line"><span class="lineno">  716</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> unmountedCreatureW = creature-&gt;GetCollisionWidth();</div>
+<div class="line"><span class="lineno">  717</span> </div>
+<div class="line"><span class="lineno">  718</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, TEST_MOUNT_DISPLAY);</div>
 <div class="line"><span class="lineno">  719</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  720</span>    creature-&gt;UpdateUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, 0);</div>
-<div class="line"><span class="lineno">  721</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
-<div class="line"><span class="lineno">  722</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  723</span>    creature-&gt;UpdateUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, 0);</div>
+<div class="line"><span class="lineno">  720</span>    <span class="comment">// Toggling UNIT_FLAG_MOUNT alone (without changing mount display ID) must invalidate both caches.</span></div>
+<div class="line"><span class="lineno">  721</span>    creature-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
+<div class="line"><span class="lineno">  722</span>    EXPECT_GT(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
+<div class="line"><span class="lineno">  723</span>    EXPECT_GT(creature-&gt;GetCollisionWidth(), unmountedCreatureW);</div>
 <div class="line"><span class="lineno">  724</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  725</span> </div>
-<div class="line"><span class="lineno">  726</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> unmountedPlayerH = player-&gt;GetCollisionHeight();</div>
-<div class="line"><span class="lineno">  727</span>    player-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, TEST_MOUNT_DISPLAY);</div>
-<div class="line"><span class="lineno">  728</span>    player-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
-<div class="line"><span class="lineno">  729</span>    EXPECT_GT(player-&gt;GetCollisionHeight(), unmountedPlayerH);</div>
-<div class="line"><span class="lineno">  730</span>    assertParity(player);</div>
-<div class="line"><span class="lineno">  731</span>    player-&gt;RemoveUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
-<div class="line"><span class="lineno">  732</span>    player-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, 0);</div>
-<div class="line"><span class="lineno">  733</span>    EXPECT_FLOAT_EQ(player-&gt;GetCollisionHeight(), unmountedPlayerH);</div>
-<div class="line"><span class="lineno">  734</span>    assertParity(player);</div>
-<div class="line"><span class="lineno">  735</span> </div>
-<div class="line"><span class="lineno">  736</span>    <span class="comment">// 5. Morph / demorph / shapeshift paths (SetDisplayId with displayScale, DeMorph, direct UNIT_FIELD_DISPLAYID)</span></div>
-<div class="line"><span class="lineno">  737</span>    creature-&gt;SetDisplayId(TEST_MORPH_DISPLAY, 1.35f);</div>
+<div class="line"><span class="lineno">  725</span>    creature-&gt;RemoveUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
+<div class="line"><span class="lineno">  726</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
+<div class="line"><span class="lineno">  727</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionWidth(), unmountedCreatureW);</div>
+<div class="line"><span class="lineno">  728</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  729</span> </div>
+<div class="line"><span class="lineno">  730</span>    <span class="comment">// Toggling UNIT_FLAG_MOUNT via SetUInt32Value / UpdateUInt32Value must also invalidate.</span></div>
+<div class="line"><span class="lineno">  731</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, <a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
+<div class="line"><span class="lineno">  732</span>    EXPECT_GT(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
+<div class="line"><span class="lineno">  733</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  734</span>    creature-&gt;UpdateUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881aab4868b631f1cfaf30faee627f7c9dbf">UNIT_FIELD_FLAGS</a>, 0);</div>
+<div class="line"><span class="lineno">  735</span>    EXPECT_FLOAT_EQ(creature-&gt;GetCollisionHeight(), unmountedCreatureH);</div>
+<div class="line"><span class="lineno">  736</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  737</span>    creature-&gt;UpdateUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, 0);</div>
 <div class="line"><span class="lineno">  738</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  739</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a457fdb5cc1a5e88757e62eca03a88a70">UNIT_FIELD_DISPLAYID</a>, TEST_NATIVE_DISPLAY_A);</div>
-<div class="line"><span class="lineno">  740</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  741</span>    creature-&gt;DeMorph();</div>
-<div class="line"><span class="lineno">  742</span>    assertParity(creature);</div>
-<div class="line"><span class="lineno">  743</span>}</div>
+<div class="line"><span class="lineno">  739</span> </div>
+<div class="line"><span class="lineno">  740</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> unmountedPlayerH = player-&gt;GetCollisionHeight();</div>
+<div class="line"><span class="lineno">  741</span>    player-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, TEST_MOUNT_DISPLAY);</div>
+<div class="line"><span class="lineno">  742</span>    player-&gt;SetUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
+<div class="line"><span class="lineno">  743</span>    EXPECT_GT(player-&gt;GetCollisionHeight(), unmountedPlayerH);</div>
+<div class="line"><span class="lineno">  744</span>    assertParity(player);</div>
+<div class="line"><span class="lineno">  745</span>    player-&gt;RemoveUnitFlag(<a class="code hl_enumvalue" href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a>);</div>
+<div class="line"><span class="lineno">  746</span>    player-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6d4a274cf53b00cfcea24a3479588031">UNIT_FIELD_MOUNTDISPLAYID</a>, 0);</div>
+<div class="line"><span class="lineno">  747</span>    EXPECT_FLOAT_EQ(player-&gt;GetCollisionHeight(), unmountedPlayerH);</div>
+<div class="line"><span class="lineno">  748</span>    assertParity(player);</div>
+<div class="line"><span class="lineno">  749</span> </div>
+<div class="line"><span class="lineno">  750</span>    <span class="comment">// 5. Morph / demorph / shapeshift paths (SetDisplayId with displayScale, DeMorph, direct UNIT_FIELD_DISPLAYID)</span></div>
+<div class="line"><span class="lineno">  751</span>    creature-&gt;SetDisplayId(TEST_MORPH_DISPLAY, 1.35f);</div>
+<div class="line"><span class="lineno">  752</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  753</span>    creature-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a457fdb5cc1a5e88757e62eca03a88a70">UNIT_FIELD_DISPLAYID</a>, TEST_NATIVE_DISPLAY_A);</div>
+<div class="line"><span class="lineno">  754</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  755</span>    creature-&gt;DeMorph();</div>
+<div class="line"><span class="lineno">  756</span>    assertParity(creature);</div>
+<div class="line"><span class="lineno">  757</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a0bf9964a3ce962c07ad3d8b5432bbbcd"><div class="ttname"><a href="../../da/d97/Define_8h.html#a0bf9964a3ce962c07ad3d8b5432bbbcd">int32</a></div><div class="ttdeci">std::int32_t int32</div><div class="ttdef"><b>Definition</b> Define.h:103</div></div>
 <div class="ttc" id="aObjectDefines_8h_html_a913c166f7a4cd692f382db2df507a059"><div class="ttname"><a href="../../df/d14/ObjectDefines_8h.html#a913c166f7a4cd692f382db2df507a059">DEFAULT_WORLD_OBJECT_SIZE</a></div><div class="ttdeci">#define DEFAULT_WORLD_OBJECT_SIZE</div><div class="ttdef"><b>Definition</b> ObjectDefines.h:45</div></div>
 <div class="ttc" id="aUnitDefines_8h_html_affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe"><div class="ttname"><a href="../../d7/df1/UnitDefines_8h.html#affdd0d554c8bcaaa85a879f5a9d60934ae96e9aa4c95102d2db3b522b7707aefe">UNIT_FLAG_MOUNT</a></div><div class="ttdeci">@ UNIT_FLAG_MOUNT</div><div class="ttdef"><b>Definition</b> UnitDefines.h:286</div></div>
@@ -314,7 +314,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aUpdateFields_8h_html_a3a7fe22e4a9448b53c4dc1fb45104e98a0dadb5eae03b1016a434daf8a85812b1"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a3a7fe22e4a9448b53c4dc1fb45104e98a0dadb5eae03b1016a434daf8a85812b1">OBJECT_FIELD_SCALE_X</a></div><div class="ttdeci">@ OBJECT_FIELD_SCALE_X</div><div class="ttdef"><b>Definition</b> UpdateFields.h:28</div></div>
 <div class="ttc" id="aclassUnit_html"><div class="ttname"><a href="../../df/dd9/classUnit.html">Unit</a></div><div class="ttdef"><b>Definition</b> Unit.h:700</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00045">DEFAULT_WORLD_OBJECT_SIZE</a>, <a class="el" href="../../#l18412">Unit::GetCollisionHeight()</a>, <a class="el" href="../../#l18362">Unit::GetCollisionWidth()</a>, <a class="el" href="../../#l02101">Unit::InvalidateCollisionCache()</a>, <a class="el" href="../../#l00028">OBJECT_FIELD_SCALE_X</a>, <a class="el" href="../../#l00123">UNIT_FIELD_COMBATREACH</a>, <a class="el" href="../../#l00124">UNIT_FIELD_DISPLAYID</a>, <a class="el" href="../../#l00117">UNIT_FIELD_FLAGS</a>, <a class="el" href="../../#l00126">UNIT_FIELD_MOUNTDISPLAYID</a>, <a class="el" href="../../#l00125">UNIT_FIELD_NATIVEDISPLAYID</a>, and <a class="el" href="../../#l00286">UNIT_FLAG_MOUNT</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00045">DEFAULT_WORLD_OBJECT_SIZE</a>, <a class="el" href="../../#l18510">Unit::GetCollisionHeight()</a>, <a class="el" href="../../#l18460">Unit::GetCollisionWidth()</a>, <a class="el" href="../../#l02102">Unit::InvalidateCollisionCache()</a>, <a class="el" href="../../#l00028">OBJECT_FIELD_SCALE_X</a>, <a class="el" href="../../#l00123">UNIT_FIELD_COMBATREACH</a>, <a class="el" href="../../#l00124">UNIT_FIELD_DISPLAYID</a>, <a class="el" href="../../#l00117">UNIT_FIELD_FLAGS</a>, <a class="el" href="../../#l00126">UNIT_FIELD_MOUNTDISPLAYID</a>, <a class="el" href="../../#l00125">UNIT_FIELD_NATIVEDISPLAYID</a>, and <a class="el" href="../../#l00286">UNIT_FLAG_MOUNT</a>.</p>
 
 </div>
 </div>
@@ -343,76 +343,76 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  845</span>{</div>
-<div class="line"><span class="lineno">  846</span>    WriteFlatTerrain(100.0f, 100.0f, 0.0f, TEST_AREA_OUTDOOR, std::nullopt);</div>
-<div class="line"><span class="lineno">  847</span>    CountingCreature* creature = CreateCountingCreature(401, 100.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  848</span>    CountingPlayer* enemy = CreateCountingPlayer(402, <span class="stringliteral">&quot;Enemy&quot;</span>, 110.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  849</span> </div>
-<div class="line"><span class="lineno">  850</span>    <span class="comment">// Put creature into combat and launch an active spline so !movespline-&gt;Finalized().</span></div>
-<div class="line"><span class="lineno">  851</span>    creature-&gt;SetInCombatWith(enemy);</div>
-<div class="line"><span class="lineno">  852</span>    ASSERT_TRUE(creature-&gt;IsInCombat());</div>
-<div class="line"><span class="lineno">  853</span> </div>
-<div class="line"><span class="lineno">  854</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(creature);</div>
-<div class="line"><span class="lineno">  855</span>    init.MoveTo(105.0f, 100.0f, 0.0f, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  856</span>    init.Launch();</div>
-<div class="line"><span class="lineno">  857</span>    ASSERT_FALSE(creature-&gt;movespline-&gt;Finalized());</div>
-<div class="line"><span class="lineno">  858</span>    creature-&gt;PositionDataUpdateCount = 0;</div>
-<div class="line"><span class="lineno">  859</span> </div>
-<div class="line"><span class="lineno">  860</span>    <span class="comment">// 1. Pure rotation on active spline skips UpdatePositionData() and does not mark pending.</span></div>
-<div class="line"><span class="lineno">  861</span>    GetTestMap()-&gt;CreatureRelocation(creature, 100.0f, 100.0f, 0.0f, 1.0f);</div>
-<div class="line"><span class="lineno">  862</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 0u);</div>
-<div class="line"><span class="lineno">  863</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
-<div class="line"><span class="lineno">  864</span> </div>
-<div class="line"><span class="lineno">  865</span>    <span class="comment">// 2. Sub-1-yard spline step is throttled (deferred) but marks pending so lazy getters remain exact.</span></div>
-<div class="line"><span class="lineno">  866</span>    GetTestMap()-&gt;CreatureRelocation(creature, 100.4f, 100.0f, 0.0f, 1.0f);</div>
-<div class="line"><span class="lineno">  867</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 0u);</div>
-<div class="line"><span class="lineno">  868</span>    EXPECT_TRUE(creature-&gt;IsPositionDataUpdatePending());</div>
-<div class="line"><span class="lineno">  869</span> </div>
-<div class="line"><span class="lineno">  870</span>    GetTestMap()-&gt;CreatureRelocation(creature, 100.8f, 100.0f, 0.0f, 1.0f);</div>
-<div class="line"><span class="lineno">  871</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 0u);</div>
-<div class="line"><span class="lineno">  872</span>    EXPECT_TRUE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="fragment"><div class="line"><span class="lineno">  859</span>{</div>
+<div class="line"><span class="lineno">  860</span>    WriteFlatTerrain(100.0f, 100.0f, 0.0f, TEST_AREA_OUTDOOR, std::nullopt);</div>
+<div class="line"><span class="lineno">  861</span>    CountingCreature* creature = CreateCountingCreature(401, 100.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  862</span>    CountingPlayer* enemy = CreateCountingPlayer(402, <span class="stringliteral">&quot;Enemy&quot;</span>, 110.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  863</span> </div>
+<div class="line"><span class="lineno">  864</span>    <span class="comment">// Put creature into combat and launch an active spline so !movespline-&gt;Finalized().</span></div>
+<div class="line"><span class="lineno">  865</span>    creature-&gt;SetInCombatWith(enemy);</div>
+<div class="line"><span class="lineno">  866</span>    ASSERT_TRUE(creature-&gt;IsInCombat());</div>
+<div class="line"><span class="lineno">  867</span> </div>
+<div class="line"><span class="lineno">  868</span>    <a class="code hl_class" href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a> init(creature);</div>
+<div class="line"><span class="lineno">  869</span>    init.MoveTo(105.0f, 100.0f, 0.0f, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  870</span>    init.Launch();</div>
+<div class="line"><span class="lineno">  871</span>    ASSERT_FALSE(creature-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  872</span>    creature-&gt;PositionDataUpdateCount = 0;</div>
 <div class="line"><span class="lineno">  873</span> </div>
-<div class="line"><span class="lineno">  874</span>    <span class="comment">// 3. Crossing &gt;= 1.0 yd from LastMovementFlagsPos refreshes immediately.</span></div>
-<div class="line"><span class="lineno">  875</span>    GetTestMap()-&gt;CreatureRelocation(creature, 101.1f, 100.0f, 0.0f, 1.0f);</div>
-<div class="line"><span class="lineno">  876</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 1u);</div>
+<div class="line"><span class="lineno">  874</span>    <span class="comment">// 1. Pure rotation on active spline skips UpdatePositionData() and does not mark pending.</span></div>
+<div class="line"><span class="lineno">  875</span>    GetTestMap()-&gt;CreatureRelocation(creature, 100.0f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  876</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 0u);</div>
 <div class="line"><span class="lineno">  877</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
 <div class="line"><span class="lineno">  878</span> </div>
-<div class="line"><span class="lineno">  879</span>    <span class="comment">// 4. Lazy getter resolves immediately even while throttled.</span></div>
-<div class="line"><span class="lineno">  880</span>    GetTestMap()-&gt;CreatureRelocation(creature, 101.5f, 100.0f, 0.0f, 1.0f);</div>
-<div class="line"><span class="lineno">  881</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 1u);</div>
+<div class="line"><span class="lineno">  879</span>    <span class="comment">// 2. Sub-1-yard spline step is throttled (deferred) but marks pending so lazy getters remain exact.</span></div>
+<div class="line"><span class="lineno">  880</span>    GetTestMap()-&gt;CreatureRelocation(creature, 100.4f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  881</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 0u);</div>
 <div class="line"><span class="lineno">  882</span>    EXPECT_TRUE(creature-&gt;IsPositionDataUpdatePending());</div>
-<div class="line"><span class="lineno">  883</span>    (void)creature-&gt;GetAreaId();</div>
-<div class="line"><span class="lineno">  884</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 2u);</div>
-<div class="line"><span class="lineno">  885</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
-<div class="line"><span class="lineno">  886</span> </div>
-<div class="line"><span class="lineno">  887</span>    <span class="comment">// 5. Cell boundary crossing refreshes immediately even for a tiny step (&lt; 1.0 yd).</span></div>
-<div class="line"><span class="lineno">  888</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> cellBoundaryX = <a class="code hl_define" href="../../d7/d34/GridDefines_8h.html#a9b6a301ce296e14e23233b5bcd6929af">SIZE_OF_GRID_CELL</a>;</div>
-<div class="line"><span class="lineno">  889</span>    GetTestMap()-&gt;CreatureRelocation(creature, cellBoundaryX - 0.2f, 100.0f, 0.0f, 1.0f);</div>
-<div class="line"><span class="lineno">  890</span>    GetTestMap()-&gt;MoveAllCreaturesInMoveList();</div>
-<div class="line"><span class="lineno">  891</span>    creature-&gt;UpdatePositionData();</div>
-<div class="line"><span class="lineno">  892</span>    creature-&gt;PositionDataUpdateCount = 0;</div>
-<div class="line"><span class="lineno">  893</span> </div>
-<div class="line"><span class="lineno">  894</span>    GetTestMap()-&gt;CreatureRelocation(creature, cellBoundaryX + 0.2f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  883</span> </div>
+<div class="line"><span class="lineno">  884</span>    GetTestMap()-&gt;CreatureRelocation(creature, 100.8f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  885</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 0u);</div>
+<div class="line"><span class="lineno">  886</span>    EXPECT_TRUE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  887</span> </div>
+<div class="line"><span class="lineno">  888</span>    <span class="comment">// 3. Crossing &gt;= 1.0 yd from LastMovementFlagsPos refreshes immediately.</span></div>
+<div class="line"><span class="lineno">  889</span>    GetTestMap()-&gt;CreatureRelocation(creature, 101.1f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  890</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 1u);</div>
+<div class="line"><span class="lineno">  891</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  892</span> </div>
+<div class="line"><span class="lineno">  893</span>    <span class="comment">// 4. Lazy getter resolves immediately even while throttled.</span></div>
+<div class="line"><span class="lineno">  894</span>    GetTestMap()-&gt;CreatureRelocation(creature, 101.5f, 100.0f, 0.0f, 1.0f);</div>
 <div class="line"><span class="lineno">  895</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 1u);</div>
-<div class="line"><span class="lineno">  896</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
-<div class="line"><span class="lineno">  897</span> </div>
-<div class="line"><span class="lineno">  898</span>    <span class="comment">// 6. Spline arrival (Finalized() == true) refreshes immediately even for a sub-1-yard step.</span></div>
-<div class="line"><span class="lineno">  899</span>    GetTestMap()-&gt;MoveAllCreaturesInMoveList();</div>
-<div class="line"><span class="lineno">  900</span>    creature-&gt;DisableSpline();</div>
-<div class="line"><span class="lineno">  901</span>    ASSERT_TRUE(creature-&gt;movespline-&gt;Finalized());</div>
-<div class="line"><span class="lineno">  902</span>    creature-&gt;PositionDataUpdateCount = 0;</div>
-<div class="line"><span class="lineno">  903</span> </div>
-<div class="line"><span class="lineno">  904</span>    GetTestMap()-&gt;CreatureRelocation(creature, cellBoundaryX + 0.5f, 100.0f, 0.0f, 1.0f);</div>
-<div class="line"><span class="lineno">  905</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 1u);</div>
-<div class="line"><span class="lineno">  906</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  896</span>    EXPECT_TRUE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  897</span>    (void)creature-&gt;GetAreaId();</div>
+<div class="line"><span class="lineno">  898</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 2u);</div>
+<div class="line"><span class="lineno">  899</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  900</span> </div>
+<div class="line"><span class="lineno">  901</span>    <span class="comment">// 5. Cell boundary crossing refreshes immediately even for a tiny step (&lt; 1.0 yd).</span></div>
+<div class="line"><span class="lineno">  902</span>    <span class="keywordtype">float</span> <span class="keyword">const</span> cellBoundaryX = <a class="code hl_define" href="../../d7/d34/GridDefines_8h.html#a9b6a301ce296e14e23233b5bcd6929af">SIZE_OF_GRID_CELL</a>;</div>
+<div class="line"><span class="lineno">  903</span>    GetTestMap()-&gt;CreatureRelocation(creature, cellBoundaryX - 0.2f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  904</span>    GetTestMap()-&gt;MoveAllCreaturesInMoveList();</div>
+<div class="line"><span class="lineno">  905</span>    creature-&gt;UpdatePositionData();</div>
+<div class="line"><span class="lineno">  906</span>    creature-&gt;PositionDataUpdateCount = 0;</div>
 <div class="line"><span class="lineno">  907</span> </div>
-<div class="line"><span class="lineno">  908</span>    <span class="comment">// 7. Clean up combat state before teardown.</span></div>
-<div class="line"><span class="lineno">  909</span>    creature-&gt;GetCombatManager().EndAllCombat();</div>
-<div class="line"><span class="lineno">  910</span>}</div>
+<div class="line"><span class="lineno">  908</span>    GetTestMap()-&gt;CreatureRelocation(creature, cellBoundaryX + 0.2f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  909</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 1u);</div>
+<div class="line"><span class="lineno">  910</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  911</span> </div>
+<div class="line"><span class="lineno">  912</span>    <span class="comment">// 6. Spline arrival (Finalized() == true) refreshes immediately even for a sub-1-yard step.</span></div>
+<div class="line"><span class="lineno">  913</span>    GetTestMap()-&gt;MoveAllCreaturesInMoveList();</div>
+<div class="line"><span class="lineno">  914</span>    creature-&gt;DisableSpline();</div>
+<div class="line"><span class="lineno">  915</span>    ASSERT_TRUE(creature-&gt;movespline-&gt;Finalized());</div>
+<div class="line"><span class="lineno">  916</span>    creature-&gt;PositionDataUpdateCount = 0;</div>
+<div class="line"><span class="lineno">  917</span> </div>
+<div class="line"><span class="lineno">  918</span>    GetTestMap()-&gt;CreatureRelocation(creature, cellBoundaryX + 0.5f, 100.0f, 0.0f, 1.0f);</div>
+<div class="line"><span class="lineno">  919</span>    EXPECT_EQ(creature-&gt;PositionDataUpdateCount, 1u);</div>
+<div class="line"><span class="lineno">  920</span>    EXPECT_FALSE(creature-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  921</span> </div>
+<div class="line"><span class="lineno">  922</span>    <span class="comment">// 7. Clean up combat state before teardown.</span></div>
+<div class="line"><span class="lineno">  923</span>    creature-&gt;GetCombatManager().EndAllCombat();</div>
+<div class="line"><span class="lineno">  924</span>}</div>
 <div class="ttc" id="aGridDefines_8h_html_a9b6a301ce296e14e23233b5bcd6929af"><div class="ttname"><a href="../../d7/d34/GridDefines_8h.html#a9b6a301ce296e14e23233b5bcd6929af">SIZE_OF_GRID_CELL</a></div><div class="ttdeci">#define SIZE_OF_GRID_CELL</div><div class="ttdef"><b>Definition</b> GridDefines.h:42</div></div>
 <div class="ttc" id="aclassMovement_1_1MoveSplineInit_html"><div class="ttname"><a href="../../d4/d99/classMovement_1_1MoveSplineInit.html">Movement::MoveSplineInit</a></div><div class="ttdef"><b>Definition</b> MoveSplineInit.h:63</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00035">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00207">Movement::MoveSplineInit::MoveTo()</a>, and <a class="el" href="../../#l00042">SIZE_OF_GRID_CELL</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00036">Movement::MoveSplineInit::Launch()</a>, <a class="el" href="../../#l00218">Movement::MoveSplineInit::MoveTo()</a>, and <a class="el" href="../../#l00042">SIZE_OF_GRID_CELL</a>.</p>
 
 </div>
 </div>
@@ -441,45 +441,45 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  913</span>{</div>
-<div class="line"><span class="lineno">  914</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> X = 100.0f;</div>
-<div class="line"><span class="lineno">  915</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> Y = 100.0f;</div>
-<div class="line"><span class="lineno">  916</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> GROUND = 0.0f;</div>
-<div class="line"><span class="lineno">  917</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> WATER_LEVEL = 6.0f;</div>
-<div class="line"><span class="lineno">  918</span> </div>
-<div class="line"><span class="lineno">  919</span>    WriteFlatTerrain(X, Y, GROUND, TEST_AREA_OUTDOOR, WATER_LEVEL, <a class="code hl_define" href="../../db/dab/GridTerrainData_8h.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a>);</div>
-<div class="line"><span class="lineno">  920</span> </div>
-<div class="line"><span class="lineno">  921</span>    <span class="comment">// Outdoor terrain area &amp; liquid data parity.</span></div>
-<div class="line"><span class="lineno">  922</span>    EXPECT_EQ(GetTestMap()-&gt;GetAreaId(1, X, Y, 2.0f), TEST_AREA_OUTDOOR);</div>
-<div class="line"><span class="lineno">  923</span> </div>
-<div class="line"><span class="lineno">  924</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> underwater = GetTestMap()-&gt;GetLiquidData(1, X, Y, 2.0f, 2.0f, std::nullopt);</div>
-<div class="line"><span class="lineno">  925</span>    EXPECT_EQ(underwater.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857">LIQUID_MAP_UNDER_WATER</a>);</div>
-<div class="line"><span class="lineno">  926</span>    EXPECT_FLOAT_EQ(underwater.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#a7c596e921e383bbdbdacbcd4307fe380">Level</a>, WATER_LEVEL);</div>
-<div class="line"><span class="lineno">  927</span>    EXPECT_NE(underwater.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#aa0903ec4233bcfa34494cea5068cd19c">Flags</a> &amp; <a class="code hl_define" href="../../db/dab/GridTerrainData_8h.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a>, 0u);</div>
-<div class="line"><span class="lineno">  928</span> </div>
-<div class="line"><span class="lineno">  929</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> wading = GetTestMap()-&gt;GetLiquidData(1, X, Y, 5.0f, 2.0f, std::nullopt);</div>
-<div class="line"><span class="lineno">  930</span>    EXPECT_EQ(wading.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af4e67ea19276ef09ee06c196ee361e01">LIQUID_MAP_IN_WATER</a>);</div>
-<div class="line"><span class="lineno">  931</span> </div>
-<div class="line"><span class="lineno">  932</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> above = GetTestMap()-&gt;GetLiquidData(1, X, Y, 8.0f, 2.0f, std::nullopt);</div>
-<div class="line"><span class="lineno">  933</span>    EXPECT_EQ(above.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af6081f84e48299232ed52bb6a2c8df71">LIQUID_MAP_ABOVE_WATER</a>);</div>
+<div class="fragment"><div class="line"><span class="lineno">  927</span>{</div>
+<div class="line"><span class="lineno">  928</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> X = 100.0f;</div>
+<div class="line"><span class="lineno">  929</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> Y = 100.0f;</div>
+<div class="line"><span class="lineno">  930</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> GROUND = 0.0f;</div>
+<div class="line"><span class="lineno">  931</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> WATER_LEVEL = 6.0f;</div>
+<div class="line"><span class="lineno">  932</span> </div>
+<div class="line"><span class="lineno">  933</span>    WriteFlatTerrain(X, Y, GROUND, TEST_AREA_OUTDOOR, WATER_LEVEL, <a class="code hl_define" href="../../df/d09/TerrainBuilder_8cpp.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a>);</div>
 <div class="line"><span class="lineno">  934</span> </div>
-<div class="line"><span class="lineno">  935</span>    <span class="comment">// Dynamic WMO floor in phase 2: area resolution stays consistent across phases.</span></div>
-<div class="line"><span class="lineno">  936</span>    InsertDynamicFloor(X, Y, 10.0f, 2);</div>
-<div class="line"><span class="lineno">  937</span>    EXPECT_EQ(GetTestMap()-&gt;GetAreaId(1, X, Y, 11.0f), TEST_AREA_OUTDOOR);</div>
-<div class="line"><span class="lineno">  938</span>    EXPECT_EQ(GetTestMap()-&gt;GetAreaId(2, X, Y, 11.0f), TEST_AREA_OUTDOOR);</div>
-<div class="line"><span class="lineno">  939</span>    EXPECT_FLOAT_EQ(GetTestMap()-&gt;GetGameObjectFloor(1, X, Y, 12.0f), -G3D::finf());</div>
-<div class="line"><span class="lineno">  940</span>    EXPECT_FLOAT_EQ(GetTestMap()-&gt;GetGameObjectFloor(2, X, Y, 12.0f), 10.0f);</div>
-<div class="line"><span class="lineno">  941</span>}</div>
-<div class="ttc" id="aGridTerrainData_8h_html_a5ec110bd30ec47fcd087aaf5d572de28"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a></div><div class="ttdeci">#define MAP_LIQUID_TYPE_WATER</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:38</div></div>
-<div class="ttc" id="aGridTerrainData_8h_html_af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857">LIQUID_MAP_UNDER_WATER</a></div><div class="ttdeci">@ LIQUID_MAP_UNDER_WATER</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:125</div></div>
-<div class="ttc" id="aGridTerrainData_8h_html_af3921b43482dff8fc8b81784265e52f4af4e67ea19276ef09ee06c196ee361e01"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af4e67ea19276ef09ee06c196ee361e01">LIQUID_MAP_IN_WATER</a></div><div class="ttdeci">@ LIQUID_MAP_IN_WATER</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:124</div></div>
-<div class="ttc" id="aGridTerrainData_8h_html_af3921b43482dff8fc8b81784265e52f4af6081f84e48299232ed52bb6a2c8df71"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af6081f84e48299232ed52bb6a2c8df71">LIQUID_MAP_ABOVE_WATER</a></div><div class="ttdeci">@ LIQUID_MAP_ABOVE_WATER</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:122</div></div>
-<div class="ttc" id="astructLiquidData_html"><div class="ttname"><a href="../../da/df8/structLiquidData.html">LiquidData</a></div><div class="ttdef"><b>Definition</b> GridTerrainData.h:129</div></div>
-<div class="ttc" id="astructLiquidData_html_a7c596e921e383bbdbdacbcd4307fe380"><div class="ttname"><a href="../../da/df8/structLiquidData.html#a7c596e921e383bbdbdacbcd4307fe380">LiquidData::Level</a></div><div class="ttdeci">float Level</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:134</div></div>
-<div class="ttc" id="astructLiquidData_html_aa0903ec4233bcfa34494cea5068cd19c"><div class="ttname"><a href="../../da/df8/structLiquidData.html#aa0903ec4233bcfa34494cea5068cd19c">LiquidData::Flags</a></div><div class="ttdeci">uint32 Flags</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:133</div></div>
-<div class="ttc" id="astructLiquidData_html_acb79cdfb4221f158ce9b29127591a8a9"><div class="ttname"><a href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">LiquidData::Status</a></div><div class="ttdeci">LiquidStatus Status</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:136</div></div>
+<div class="line"><span class="lineno">  935</span>    <span class="comment">// Outdoor terrain area &amp; liquid data parity.</span></div>
+<div class="line"><span class="lineno">  936</span>    EXPECT_EQ(GetTestMap()-&gt;GetAreaId(1, X, Y, 2.0f), TEST_AREA_OUTDOOR);</div>
+<div class="line"><span class="lineno">  937</span> </div>
+<div class="line"><span class="lineno">  938</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> underwater = GetTestMap()-&gt;GetLiquidData(1, X, Y, 2.0f, 2.0f, std::nullopt);</div>
+<div class="line"><span class="lineno">  939</span>    EXPECT_EQ(underwater.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857">LIQUID_MAP_UNDER_WATER</a>);</div>
+<div class="line"><span class="lineno">  940</span>    EXPECT_FLOAT_EQ(underwater.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#a7c596e921e383bbdbdacbcd4307fe380">Level</a>, WATER_LEVEL);</div>
+<div class="line"><span class="lineno">  941</span>    EXPECT_NE(underwater.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#aa0903ec4233bcfa34494cea5068cd19c">Flags</a> &amp; <a class="code hl_define" href="../../df/d09/TerrainBuilder_8cpp.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a>, 0u);</div>
+<div class="line"><span class="lineno">  942</span> </div>
+<div class="line"><span class="lineno">  943</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> wading = GetTestMap()-&gt;GetLiquidData(1, X, Y, 5.0f, 2.0f, std::nullopt);</div>
+<div class="line"><span class="lineno">  944</span>    EXPECT_EQ(wading.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af4e67ea19276ef09ee06c196ee361e01">LIQUID_MAP_IN_WATER</a>);</div>
+<div class="line"><span class="lineno">  945</span> </div>
+<div class="line"><span class="lineno">  946</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> above = GetTestMap()-&gt;GetLiquidData(1, X, Y, 8.0f, 2.0f, std::nullopt);</div>
+<div class="line"><span class="lineno">  947</span>    EXPECT_EQ(above.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af6081f84e48299232ed52bb6a2c8df71">LIQUID_MAP_ABOVE_WATER</a>);</div>
+<div class="line"><span class="lineno">  948</span> </div>
+<div class="line"><span class="lineno">  949</span>    <span class="comment">// Dynamic WMO floor in phase 2: area resolution stays consistent across phases.</span></div>
+<div class="line"><span class="lineno">  950</span>    InsertDynamicFloor(X, Y, 10.0f, 2);</div>
+<div class="line"><span class="lineno">  951</span>    EXPECT_EQ(GetTestMap()-&gt;GetAreaId(1, X, Y, 11.0f), TEST_AREA_OUTDOOR);</div>
+<div class="line"><span class="lineno">  952</span>    EXPECT_EQ(GetTestMap()-&gt;GetAreaId(2, X, Y, 11.0f), TEST_AREA_OUTDOOR);</div>
+<div class="line"><span class="lineno">  953</span>    EXPECT_FLOAT_EQ(GetTestMap()-&gt;GetGameObjectFloor(1, X, Y, 12.0f), -G3D::finf());</div>
+<div class="line"><span class="lineno">  954</span>    EXPECT_FLOAT_EQ(GetTestMap()-&gt;GetGameObjectFloor(2, X, Y, 12.0f), 10.0f);</div>
+<div class="line"><span class="lineno">  955</span>}</div>
+<div class="ttc" id="aGridTerrainData_8h_html_af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857">LIQUID_MAP_UNDER_WATER</a></div><div class="ttdeci">@ LIQUID_MAP_UNDER_WATER</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:144</div></div>
+<div class="ttc" id="aGridTerrainData_8h_html_af3921b43482dff8fc8b81784265e52f4af4e67ea19276ef09ee06c196ee361e01"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af4e67ea19276ef09ee06c196ee361e01">LIQUID_MAP_IN_WATER</a></div><div class="ttdeci">@ LIQUID_MAP_IN_WATER</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:143</div></div>
+<div class="ttc" id="aGridTerrainData_8h_html_af3921b43482dff8fc8b81784265e52f4af6081f84e48299232ed52bb6a2c8df71"><div class="ttname"><a href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4af6081f84e48299232ed52bb6a2c8df71">LIQUID_MAP_ABOVE_WATER</a></div><div class="ttdeci">@ LIQUID_MAP_ABOVE_WATER</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:141</div></div>
+<div class="ttc" id="aTerrainBuilder_8cpp_html_a5ec110bd30ec47fcd087aaf5d572de28"><div class="ttname"><a href="../../df/d09/TerrainBuilder_8cpp.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a></div><div class="ttdeci">#define MAP_LIQUID_TYPE_WATER</div><div class="ttdef"><b>Definition</b> TerrainBuilder.cpp:102</div></div>
+<div class="ttc" id="astructLiquidData_html"><div class="ttname"><a href="../../da/df8/structLiquidData.html">LiquidData</a></div><div class="ttdef"><b>Definition</b> GridTerrainData.h:148</div></div>
+<div class="ttc" id="astructLiquidData_html_a7c596e921e383bbdbdacbcd4307fe380"><div class="ttname"><a href="../../da/df8/structLiquidData.html#a7c596e921e383bbdbdacbcd4307fe380">LiquidData::Level</a></div><div class="ttdeci">float Level</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:153</div></div>
+<div class="ttc" id="astructLiquidData_html_aa0903ec4233bcfa34494cea5068cd19c"><div class="ttname"><a href="../../da/df8/structLiquidData.html#aa0903ec4233bcfa34494cea5068cd19c">LiquidData::Flags</a></div><div class="ttdeci">uint32 Flags</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:152</div></div>
+<div class="ttc" id="astructLiquidData_html_acb79cdfb4221f158ce9b29127591a8a9"><div class="ttname"><a href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">LiquidData::Status</a></div><div class="ttdeci">LiquidStatus Status</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:155</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00133">LiquidData::Flags</a>, <a class="el" href="../../#l00134">LiquidData::Level</a>, <a class="el" href="../../#l00122">LIQUID_MAP_ABOVE_WATER</a>, <a class="el" href="../../#l00124">LIQUID_MAP_IN_WATER</a>, <a class="el" href="../../#l00125">LIQUID_MAP_UNDER_WATER</a>, <a class="el" href="../../#l00038">MAP_LIQUID_TYPE_WATER</a>, and <a class="el" href="../../#l00136">LiquidData::Status</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00152">LiquidData::Flags</a>, <a class="el" href="../../#l00153">LiquidData::Level</a>, <a class="el" href="../../#l00141">LIQUID_MAP_ABOVE_WATER</a>, <a class="el" href="../../#l00143">LIQUID_MAP_IN_WATER</a>, <a class="el" href="../../#l00144">LIQUID_MAP_UNDER_WATER</a>, <a class="el" href="../../#l00102">MAP_LIQUID_TYPE_WATER</a>, and <a class="el" href="../../#l00155">LiquidData::Status</a>.</p>
 
 </div>
 </div>
@@ -508,43 +508,43 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  944</span>{</div>
-<div class="line"><span class="lineno">  945</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> X = 100.0f;</div>
-<div class="line"><span class="lineno">  946</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> Y = 100.0f;</div>
-<div class="line"><span class="lineno">  947</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> GROUND = 0.0f;</div>
-<div class="line"><span class="lineno">  948</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> WMO_FLOOR = 10.0f;</div>
-<div class="line"><span class="lineno">  949</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> WMO_LIQUID_LEVEL = 16.0f;</div>
-<div class="line"><span class="lineno">  950</span> </div>
-<div class="line"><span class="lineno">  951</span>    <span class="comment">// Grid has outdoor area with LiquidTypeOverride[WATER] = SLIME, and lower grid water at Z=5.</span></div>
-<div class="line"><span class="lineno">  952</span>    WriteFlatTerrain(X, Y, GROUND, TEST_AREA_OUTDOOR, 5.0f, <a class="code hl_define" href="../../db/dab/GridTerrainData_8h.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a>);</div>
-<div class="line"><span class="lineno">  953</span>    <span class="comment">// Write static WMO interior (mogpFlags 0x2000) with base WATER (entry 1) at Z=16 above floor Z=10</span></div>
-<div class="line"><span class="lineno">  954</span>    <span class="comment">// before constructing a fresh TestMap so MapCollisionData initializes _staticTree from _dataPath.</span></div>
-<div class="line"><span class="lineno">  955</span>    WriteStaticWmoWithLiquidFiles(X, Y, WMO_FLOOR, WMO_LIQUID_LEVEL, TEST_LIQUID_BASE_WATER, 0x2000);</div>
-<div class="line"><span class="lineno">  956</span> </div>
-<div class="line"><span class="lineno">  957</span>    <a class="code hl_class" href="../../da/d58/classVMAP_1_1IVMapMgr.html">VMAP::IVMapMgr</a>* vmapMgr = <a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>();</div>
-<div class="line"><span class="lineno">  958</span>    <span class="keywordtype">bool</span> <span class="keyword">const</span> prevHeightCalc = vmapMgr-&gt;<a class="code hl_function" href="../../da/d58/classVMAP_1_1IVMapMgr.html#a0a3b250f0674709fac851c6e63bedd51">isHeightCalcEnabled</a>();</div>
-<div class="line"><span class="lineno">  959</span>    vmapMgr-&gt;<a class="code hl_function" href="../../da/d58/classVMAP_1_1IVMapMgr.html#a5642a08f1cbd688985314fb821525c95">setEnableHeightCalc</a>(<span class="keyword">true</span>);</div>
-<div class="line"><span class="lineno">  960</span> </div>
-<div class="line"><span class="lineno">  961</span>    <a class="code hl_class" href="../../d2/d17/classTestMap.html">TestMap</a> staticMap;</div>
-<div class="line"><span class="lineno">  962</span>    <a class="code hl_struct" href="../../d4/d6f/structCoordPair.html">GridCoord</a> <span class="keyword">const</span> grid = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a4bbdd5e55a789ab8b861c1205f122b0e">Acore::ComputeGridCoord</a>(X, Y);</div>
-<div class="line"><span class="lineno">  963</span>    <span class="keywordtype">int</span> <span class="keyword">const</span> loadResult = staticMap.<a class="code hl_function" href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">GetMapCollisionData</a>().<a class="code hl_function" href="../../d6/db7/classMapCollisionData.html#a0a9ed3fdca779f0f8681d6685d295e2d">LoadVMapTile</a>(grid.<a class="code hl_variable" href="../../d4/d6f/structCoordPair.html#a101dd71af6a2cba18140aea2e502ef8b">x_coord</a>, grid.<a class="code hl_variable" href="../../d4/d6f/structCoordPair.html#aacae12844cc0c0d70e26b137ad28f700">y_coord</a>);</div>
-<div class="line"><span class="lineno">  964</span>    vmapMgr-&gt;<a class="code hl_function" href="../../da/d58/classVMAP_1_1IVMapMgr.html#a5642a08f1cbd688985314fb821525c95">setEnableHeightCalc</a>(prevHeightCalc);</div>
-<div class="line"><span class="lineno">  965</span>    ASSERT_EQ(loadResult, <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a>);</div>
-<div class="line"><span class="lineno">  966</span> </div>
-<div class="line"><span class="lineno">  967</span>    <span class="comment">// Direct GetAreaId matches what ResolveAreaId computes inside GetLiquidData.</span></div>
-<div class="line"><span class="lineno">  968</span>    EXPECT_EQ(staticMap.<a class="code hl_function" href="../../d7/db0/classMap.html#ada4d5a60c63397b2f3651b3c915b758f">GetAreaId</a>(1, X, Y, 12.0f), TEST_AREA_OUTDOOR);</div>
-<div class="line"><span class="lineno">  969</span> </div>
-<div class="line"><span class="lineno">  970</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> wmoLiq = staticMap.<a class="code hl_function" href="../../d7/db0/classMap.html#a03dd07a686075fa8b5f1b5a9e46eab25">GetLiquidData</a>(1, X, Y, 12.0f, 2.0f, std::nullopt);</div>
-<div class="line"><span class="lineno">  971</span>    EXPECT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857">LIQUID_MAP_UNDER_WATER</a>);</div>
-<div class="line"><span class="lineno">  972</span>    EXPECT_FLOAT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#a7c596e921e383bbdbdacbcd4307fe380">Level</a>, WMO_LIQUID_LEVEL);</div>
-<div class="line"><span class="lineno">  973</span>    EXPECT_FLOAT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#ad84c7763a6253db7ae6117ecc7144f1d">DepthLevel</a>, WMO_FLOOR);</div>
-<div class="line"><span class="lineno">  974</span>    EXPECT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#abfed22cb0e920067c0f86a0083ef4ab6">Entry</a>, TEST_LIQUID_OVERRIDE_SLIME);</div>
-<div class="line"><span class="lineno">  975</span>    EXPECT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#aa0903ec4233bcfa34494cea5068cd19c">Flags</a>, 1u &lt;&lt; TEST_LIQUID_TYPE_SLIME);</div>
-<div class="line"><span class="lineno">  976</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  958</span>{</div>
+<div class="line"><span class="lineno">  959</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> X = 100.0f;</div>
+<div class="line"><span class="lineno">  960</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> Y = 100.0f;</div>
+<div class="line"><span class="lineno">  961</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> GROUND = 0.0f;</div>
+<div class="line"><span class="lineno">  962</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> WMO_FLOOR = 10.0f;</div>
+<div class="line"><span class="lineno">  963</span>    <span class="keyword">constexpr</span> <span class="keywordtype">float</span> WMO_LIQUID_LEVEL = 16.0f;</div>
+<div class="line"><span class="lineno">  964</span> </div>
+<div class="line"><span class="lineno">  965</span>    <span class="comment">// Grid has outdoor area with LiquidTypeOverride[WATER] = SLIME, and lower grid water at Z=5.</span></div>
+<div class="line"><span class="lineno">  966</span>    WriteFlatTerrain(X, Y, GROUND, TEST_AREA_OUTDOOR, 5.0f, <a class="code hl_define" href="../../df/d09/TerrainBuilder_8cpp.html#a5ec110bd30ec47fcd087aaf5d572de28">MAP_LIQUID_TYPE_WATER</a>);</div>
+<div class="line"><span class="lineno">  967</span>    <span class="comment">// Write static WMO interior (mogpFlags 0x2000) with base WATER (entry 1) at Z=16 above floor Z=10</span></div>
+<div class="line"><span class="lineno">  968</span>    <span class="comment">// before constructing a fresh TestMap so MapCollisionData initializes _staticTree from _dataPath.</span></div>
+<div class="line"><span class="lineno">  969</span>    WriteStaticWmoWithLiquidFiles(X, Y, WMO_FLOOR, WMO_LIQUID_LEVEL, TEST_LIQUID_BASE_WATER, 0x2000);</div>
+<div class="line"><span class="lineno">  970</span> </div>
+<div class="line"><span class="lineno">  971</span>    <a class="code hl_class" href="../../da/d58/classVMAP_1_1IVMapMgr.html">VMAP::IVMapMgr</a>* vmapMgr = <a class="code hl_function" href="../../d6/d85/classVMAP_1_1VMapFactory.html#a80f01f24b27dd7a5a795c193d0816624">VMAP::VMapFactory::createOrGetVMapMgr</a>();</div>
+<div class="line"><span class="lineno">  972</span>    <span class="keywordtype">bool</span> <span class="keyword">const</span> prevHeightCalc = vmapMgr-&gt;<a class="code hl_function" href="../../da/d58/classVMAP_1_1IVMapMgr.html#a0a3b250f0674709fac851c6e63bedd51">isHeightCalcEnabled</a>();</div>
+<div class="line"><span class="lineno">  973</span>    vmapMgr-&gt;<a class="code hl_function" href="../../da/d58/classVMAP_1_1IVMapMgr.html#a5642a08f1cbd688985314fb821525c95">setEnableHeightCalc</a>(<span class="keyword">true</span>);</div>
+<div class="line"><span class="lineno">  974</span> </div>
+<div class="line"><span class="lineno">  975</span>    <a class="code hl_class" href="../../d2/d17/classTestMap.html">TestMap</a> staticMap;</div>
+<div class="line"><span class="lineno">  976</span>    <a class="code hl_struct" href="../../d4/d6f/structCoordPair.html">GridCoord</a> <span class="keyword">const</span> grid = <a class="code hl_function" href="../../d3/d0b/namespaceAcore.html#a4bbdd5e55a789ab8b861c1205f122b0e">Acore::ComputeGridCoord</a>(X, Y);</div>
+<div class="line"><span class="lineno">  977</span>    <span class="keywordtype">int</span> <span class="keyword">const</span> loadResult = staticMap.<a class="code hl_function" href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">GetMapCollisionData</a>().<a class="code hl_function" href="../../d6/db7/classMapCollisionData.html#a0a9ed3fdca779f0f8681d6685d295e2d">LoadVMapTile</a>(grid.<a class="code hl_variable" href="../../d4/d6f/structCoordPair.html#a101dd71af6a2cba18140aea2e502ef8b">x_coord</a>, grid.<a class="code hl_variable" href="../../d4/d6f/structCoordPair.html#aacae12844cc0c0d70e26b137ad28f700">y_coord</a>);</div>
+<div class="line"><span class="lineno">  978</span>    vmapMgr-&gt;<a class="code hl_function" href="../../da/d58/classVMAP_1_1IVMapMgr.html#a5642a08f1cbd688985314fb821525c95">setEnableHeightCalc</a>(prevHeightCalc);</div>
+<div class="line"><span class="lineno">  979</span>    ASSERT_EQ(loadResult, <a class="code hl_enumvalue" href="../../dd/d34/namespaceVMAP.html#a70f18a0d29fcdc21e145ab8306987b18a942b44b8a6db80f6d4ab19ebad17192b">VMAP::VMAP_LOAD_RESULT_OK</a>);</div>
+<div class="line"><span class="lineno">  980</span> </div>
+<div class="line"><span class="lineno">  981</span>    <span class="comment">// Direct GetAreaId matches what ResolveAreaId computes inside GetLiquidData.</span></div>
+<div class="line"><span class="lineno">  982</span>    EXPECT_EQ(staticMap.<a class="code hl_function" href="../../d7/db0/classMap.html#ada4d5a60c63397b2f3651b3c915b758f">GetAreaId</a>(1, X, Y, 12.0f), TEST_AREA_OUTDOOR);</div>
+<div class="line"><span class="lineno">  983</span> </div>
+<div class="line"><span class="lineno">  984</span>    <a class="code hl_struct" href="../../da/df8/structLiquidData.html">LiquidData</a> <span class="keyword">const</span> wmoLiq = staticMap.<a class="code hl_function" href="../../d7/db0/classMap.html#a03dd07a686075fa8b5f1b5a9e46eab25">GetLiquidData</a>(1, X, Y, 12.0f, 2.0f, std::nullopt);</div>
+<div class="line"><span class="lineno">  985</span>    EXPECT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#acb79cdfb4221f158ce9b29127591a8a9">Status</a>, <a class="code hl_enumvalue" href="../../db/dab/GridTerrainData_8h.html#af3921b43482dff8fc8b81784265e52f4a05ec44d4ffd65817a9210a88d9f9b857">LIQUID_MAP_UNDER_WATER</a>);</div>
+<div class="line"><span class="lineno">  986</span>    EXPECT_FLOAT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#a7c596e921e383bbdbdacbcd4307fe380">Level</a>, WMO_LIQUID_LEVEL);</div>
+<div class="line"><span class="lineno">  987</span>    EXPECT_FLOAT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#ad84c7763a6253db7ae6117ecc7144f1d">DepthLevel</a>, WMO_FLOOR);</div>
+<div class="line"><span class="lineno">  988</span>    EXPECT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#abfed22cb0e920067c0f86a0083ef4ab6">Entry</a>, TEST_LIQUID_OVERRIDE_SLIME);</div>
+<div class="line"><span class="lineno">  989</span>    EXPECT_EQ(wmoLiq.<a class="code hl_variable" href="../../da/df8/structLiquidData.html#aa0903ec4233bcfa34494cea5068cd19c">Flags</a>, 1u &lt;&lt; TEST_LIQUID_TYPE_SLIME);</div>
+<div class="line"><span class="lineno">  990</span>}</div>
 <div class="ttc" id="aclassMapCollisionData_html_a0a9ed3fdca779f0f8681d6685d295e2d"><div class="ttname"><a href="../../d6/db7/classMapCollisionData.html#a0a9ed3fdca779f0f8681d6685d295e2d">MapCollisionData::LoadVMapTile</a></div><div class="ttdeci">int LoadVMapTile(uint32 tileX, uint32 tileY)</div><div class="ttdef"><b>Definition</b> MapCollisionData.cpp:52</div></div>
-<div class="ttc" id="aclassMap_html_a03dd07a686075fa8b5f1b5a9e46eab25"><div class="ttname"><a href="../../d7/db0/classMap.html#a03dd07a686075fa8b5f1b5a9e46eab25">Map::GetLiquidData</a></div><div class="ttdeci">LiquidData const GetLiquidData(uint32 phaseMask, float x, float y, float z, float collisionHeight, Optional&lt; uint8 &gt; ReqLiquidType)</div><div class="ttdef"><b>Definition</b> Map.cpp:1545</div></div>
-<div class="ttc" id="aclassMap_html_a500da22e186b2a54c13319a501bc6722"><div class="ttname"><a href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">Map::GetMapCollisionData</a></div><div class="ttdeci">MapCollisionData &amp; GetMapCollisionData()</div><div class="ttdef"><b>Definition</b> Map.h:610</div></div>
-<div class="ttc" id="aclassMap_html_ada4d5a60c63397b2f3651b3c915b758f"><div class="ttname"><a href="../../d7/db0/classMap.html#ada4d5a60c63397b2f3651b3c915b758f">Map::GetAreaId</a></div><div class="ttdeci">uint32 GetAreaId(uint32 phaseMask, float x, float y, float z) const</div><div class="ttdef"><b>Definition</b> Map.cpp:1520</div></div>
+<div class="ttc" id="aclassMap_html_a03dd07a686075fa8b5f1b5a9e46eab25"><div class="ttname"><a href="../../d7/db0/classMap.html#a03dd07a686075fa8b5f1b5a9e46eab25">Map::GetLiquidData</a></div><div class="ttdeci">LiquidData const GetLiquidData(uint32 phaseMask, float x, float y, float z, float collisionHeight, Optional&lt; uint8 &gt; ReqLiquidType)</div><div class="ttdef"><b>Definition</b> Map.cpp:1598</div></div>
+<div class="ttc" id="aclassMap_html_a500da22e186b2a54c13319a501bc6722"><div class="ttname"><a href="../../d7/db0/classMap.html#a500da22e186b2a54c13319a501bc6722">Map::GetMapCollisionData</a></div><div class="ttdeci">MapCollisionData &amp; GetMapCollisionData()</div><div class="ttdef"><b>Definition</b> Map.h:615</div></div>
+<div class="ttc" id="aclassMap_html_ada4d5a60c63397b2f3651b3c915b758f"><div class="ttname"><a href="../../d7/db0/classMap.html#ada4d5a60c63397b2f3651b3c915b758f">Map::GetAreaId</a></div><div class="ttdeci">uint32 GetAreaId(uint32 phaseMask, float x, float y, float z) const</div><div class="ttdef"><b>Definition</b> Map.cpp:1573</div></div>
 <div class="ttc" id="aclassTestMap_html"><div class="ttname"><a href="../../d2/d17/classTestMap.html">TestMap</a></div><div class="ttdef"><b>Definition</b> TestMap.h:33</div></div>
 <div class="ttc" id="aclassVMAP_1_1IVMapMgr_html"><div class="ttname"><a href="../../da/d58/classVMAP_1_1IVMapMgr.html">VMAP::IVMapMgr</a></div><div class="ttdef"><b>Definition</b> IVMapMgr.h:83</div></div>
 <div class="ttc" id="aclassVMAP_1_1IVMapMgr_html_a0a3b250f0674709fac851c6e63bedd51"><div class="ttname"><a href="../../da/d58/classVMAP_1_1IVMapMgr.html#a0a3b250f0674709fac851c6e63bedd51">VMAP::IVMapMgr::isHeightCalcEnabled</a></div><div class="ttdeci">bool isHeightCalcEnabled() const</div><div class="ttdef"><b>Definition</b> IVMapMgr.h:112</div></div>
@@ -555,10 +555,10 @@ Functions</h2></td></tr>
 <div class="ttc" id="astructCoordPair_html"><div class="ttname"><a href="../../d4/d6f/structCoordPair.html">CoordPair</a></div><div class="ttdef"><b>Definition</b> GridDefines.h:88</div></div>
 <div class="ttc" id="astructCoordPair_html_a101dd71af6a2cba18140aea2e502ef8b"><div class="ttname"><a href="../../d4/d6f/structCoordPair.html#a101dd71af6a2cba18140aea2e502ef8b">CoordPair::x_coord</a></div><div class="ttdeci">uint32 x_coord</div><div class="ttdef"><b>Definition</b> GridDefines.h:155</div></div>
 <div class="ttc" id="astructCoordPair_html_aacae12844cc0c0d70e26b137ad28f700"><div class="ttname"><a href="../../d4/d6f/structCoordPair.html#aacae12844cc0c0d70e26b137ad28f700">CoordPair::y_coord</a></div><div class="ttdeci">uint32 y_coord</div><div class="ttdef"><b>Definition</b> GridDefines.h:156</div></div>
-<div class="ttc" id="astructLiquidData_html_abfed22cb0e920067c0f86a0083ef4ab6"><div class="ttname"><a href="../../da/df8/structLiquidData.html#abfed22cb0e920067c0f86a0083ef4ab6">LiquidData::Entry</a></div><div class="ttdeci">uint32 Entry</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:132</div></div>
-<div class="ttc" id="astructLiquidData_html_ad84c7763a6253db7ae6117ecc7144f1d"><div class="ttname"><a href="../../da/df8/structLiquidData.html#ad84c7763a6253db7ae6117ecc7144f1d">LiquidData::DepthLevel</a></div><div class="ttdeci">float DepthLevel</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:135</div></div>
+<div class="ttc" id="astructLiquidData_html_abfed22cb0e920067c0f86a0083ef4ab6"><div class="ttname"><a href="../../da/df8/structLiquidData.html#abfed22cb0e920067c0f86a0083ef4ab6">LiquidData::Entry</a></div><div class="ttdeci">uint32 Entry</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:151</div></div>
+<div class="ttc" id="astructLiquidData_html_ad84c7763a6253db7ae6117ecc7144f1d"><div class="ttname"><a href="../../da/df8/structLiquidData.html#ad84c7763a6253db7ae6117ecc7144f1d">LiquidData::DepthLevel</a></div><div class="ttdeci">float DepthLevel</div><div class="ttdef"><b>Definition</b> GridTerrainData.h:154</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00185">Acore::ComputeGridCoord()</a>, <a class="el" href="../../#l00027">VMAP::VMapFactory::createOrGetVMapMgr()</a>, <a class="el" href="../../#l00135">LiquidData::DepthLevel</a>, <a class="el" href="../../#l00132">LiquidData::Entry</a>, <a class="el" href="../../#l00133">LiquidData::Flags</a>, <a class="el" href="../../#l01520">Map::GetAreaId()</a>, <a class="el" href="../../#l01545">Map::GetLiquidData()</a>, <a class="el" href="../../#l00610">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l00112">VMAP::IVMapMgr::isHeightCalcEnabled()</a>, <a class="el" href="../../#l00134">LiquidData::Level</a>, <a class="el" href="../../#l00125">LIQUID_MAP_UNDER_WATER</a>, <a class="el" href="../../#l00052">MapCollisionData::LoadVMapTile()</a>, <a class="el" href="../../#l00038">MAP_LIQUID_TYPE_WATER</a>, <a class="el" href="../../#l00109">VMAP::IVMapMgr::setEnableHeightCalc()</a>, <a class="el" href="../../#l00136">LiquidData::Status</a>, <a class="el" href="../../#l00039">VMAP::VMAP_LOAD_RESULT_OK</a>, <a class="el" href="../../#l00155">CoordPair&lt; LIMIT &gt;::x_coord</a>, and <a class="el" href="../../#l00156">CoordPair&lt; LIMIT &gt;::y_coord</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00185">Acore::ComputeGridCoord()</a>, <a class="el" href="../../#l00027">VMAP::VMapFactory::createOrGetVMapMgr()</a>, <a class="el" href="../../#l00154">LiquidData::DepthLevel</a>, <a class="el" href="../../#l00151">LiquidData::Entry</a>, <a class="el" href="../../#l00152">LiquidData::Flags</a>, <a class="el" href="../../#l01573">Map::GetAreaId()</a>, <a class="el" href="../../#l01598">Map::GetLiquidData()</a>, <a class="el" href="../../#l00615">Map::GetMapCollisionData()</a>, <a class="el" href="../../#l00112">VMAP::IVMapMgr::isHeightCalcEnabled()</a>, <a class="el" href="../../#l00153">LiquidData::Level</a>, <a class="el" href="../../#l00144">LIQUID_MAP_UNDER_WATER</a>, <a class="el" href="../../#l00052">MapCollisionData::LoadVMapTile()</a>, <a class="el" href="../../#l00102">MAP_LIQUID_TYPE_WATER</a>, <a class="el" href="../../#l00109">VMAP::IVMapMgr::setEnableHeightCalc()</a>, <a class="el" href="../../#l00155">LiquidData::Status</a>, <a class="el" href="../../#l00039">VMAP::VMAP_LOAD_RESULT_OK</a>, <a class="el" href="../../#l00155">CoordPair&lt; LIMIT &gt;::x_coord</a>, and <a class="el" href="../../#l00156">CoordPair&lt; LIMIT &gt;::y_coord</a>.</p>
 
 </div>
 </div>
@@ -587,64 +587,64 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  789</span>{</div>
-<div class="line"><span class="lineno">  790</span>    WriteFlatTerrain(100.0f, 100.0f, 0.0f, TEST_AREA_OUTDOOR, std::nullopt);</div>
-<div class="line"><span class="lineno">  791</span>    CountingPlayer* mover = CreateCountingPlayer(301, <span class="stringliteral">&quot;SoloMover&quot;</span>, 100.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  792</span>    CountingPlayer* observer = CreateCountingPlayer(302, <span class="stringliteral">&quot;Observer&quot;</span>, 105.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  793</span>    CountingCreature* charmedMob = CreateCountingCreature(303, 102.0f, 100.0f, 0.0f, 0.0f);</div>
-<div class="line"><span class="lineno">  794</span> </div>
-<div class="line"><span class="lineno">  795</span>    PacketCaptureScript::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
-<div class="line"><span class="lineno">  796</span>    MoveHookProbeScript::Watch(mover);</div>
-<div class="line"><span class="lineno">  797</span> </div>
-<div class="line"><span class="lineno">  798</span>    <span class="comment">// 1. Solo mover with zero visible players: movement still applies and hook fires, but 0 broadcast packets are sent.</span></div>
-<div class="line"><span class="lineno">  799</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt1 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, mover, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(101.0f, 100.0f, 0.0f, 1.0f), 0, 1000);</div>
-<div class="line"><span class="lineno">  800</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt1);</div>
-<div class="line"><span class="lineno">  801</span>    EXPECT_FLOAT_EQ(mover-&gt;GetPositionX(), 101.0f);</div>
-<div class="line"><span class="lineno">  802</span>    EXPECT_EQ(MoveHookProbeScript::CallCount, 1u);</div>
-<div class="line"><span class="lineno">  803</span>    EXPECT_EQ(MoveHookProbeScript::LastOpcode, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>));</div>
-<div class="line"><span class="lineno">  804</span>    EXPECT_TRUE(PacketCaptureScript::Receivers.empty());</div>
-<div class="line"><span class="lineno">  805</span> </div>
-<div class="line"><span class="lineno">  806</span>    <span class="comment">// 2. Observer links visibility to mover: broadcast reaches observer.</span></div>
-<div class="line"><span class="lineno">  807</span>    observer-&gt;GetObjectVisibilityContainer().LinkWorldObjectVisibility(mover);</div>
-<div class="line"><span class="lineno">  808</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt2 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, mover, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(102.0f, 100.0f, 0.0f, 1.5f), 0, 1100);</div>
-<div class="line"><span class="lineno">  809</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt2);</div>
-<div class="line"><span class="lineno">  810</span>    ASSERT_EQ(PacketCaptureScript::Receivers.size(), 1u);</div>
-<div class="line"><span class="lineno">  811</span>    EXPECT_EQ(PacketCaptureScript::Receivers[0], observer);</div>
-<div class="line"><span class="lineno">  812</span> </div>
-<div class="line"><span class="lineno">  813</span>    <span class="comment">// 3. Player controlling a creature with only the controller observing: 0 broadcasts sent.</span></div>
-<div class="line"><span class="lineno">  814</span>    observer-&gt;GetObjectVisibilityContainer().UnlinkWorldObjectVisibility(mover);</div>
-<div class="line"><span class="lineno">  815</span>    PacketCaptureScript::Receivers.clear();</div>
-<div class="line"><span class="lineno">  816</span>    mover-&gt;m_mover = charmedMob;</div>
-<div class="line"><span class="lineno">  817</span>    mover-&gt;GetObjectVisibilityContainer().LinkWorldObjectVisibility(charmedMob);</div>
-<div class="line"><span class="lineno">  818</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt3 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, charmedMob, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(103.0f, 100.0f, 0.0f, 0.5f), 0, 1200);</div>
-<div class="line"><span class="lineno">  819</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt3);</div>
-<div class="line"><span class="lineno">  820</span>    EXPECT_FLOAT_EQ(charmedMob-&gt;GetPositionX(), 103.0f);</div>
-<div class="line"><span class="lineno">  821</span>    EXPECT_TRUE(PacketCaptureScript::Receivers.empty());</div>
-<div class="line"><span class="lineno">  822</span> </div>
-<div class="line"><span class="lineno">  823</span>    <span class="comment">// Add a second observer to the controlled creature: observer receives broadcast (controller still skipped).</span></div>
-<div class="line"><span class="lineno">  824</span>    observer-&gt;GetObjectVisibilityContainer().LinkWorldObjectVisibility(charmedMob);</div>
-<div class="line"><span class="lineno">  825</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt4 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, charmedMob, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(104.0f, 100.0f, 0.0f, 0.5f), 0, 1300);</div>
-<div class="line"><span class="lineno">  826</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt4);</div>
-<div class="line"><span class="lineno">  827</span>    ASSERT_EQ(PacketCaptureScript::Receivers.size(), 1u);</div>
-<div class="line"><span class="lineno">  828</span>    EXPECT_EQ(PacketCaptureScript::Receivers[0], observer);</div>
-<div class="line"><span class="lineno">  829</span> </div>
-<div class="line"><span class="lineno">  830</span>    mover-&gt;GetObjectVisibilityContainer().UnlinkWorldObjectVisibility(charmedMob);</div>
-<div class="line"><span class="lineno">  831</span>    observer-&gt;GetObjectVisibilityContainer().UnlinkWorldObjectVisibility(charmedMob);</div>
-<div class="line"><span class="lineno">  832</span> </div>
-<div class="line"><span class="lineno">  833</span>    <span class="comment">// 4. Mind Control (mover is another Player != _player, 0 third-party observers): victim player MUST receive packet.</span></div>
-<div class="line"><span class="lineno">  834</span>    PacketCaptureScript::Receivers.clear();</div>
-<div class="line"><span class="lineno">  835</span>    mover-&gt;m_mover = observer;</div>
-<div class="line"><span class="lineno">  836</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt5 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, observer, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(106.0f, 100.0f, 0.0f, 0.2f), 0, 1400);</div>
-<div class="line"><span class="lineno">  837</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt5);</div>
-<div class="line"><span class="lineno">  838</span>    ASSERT_EQ(PacketCaptureScript::Receivers.size(), 1u);</div>
-<div class="line"><span class="lineno">  839</span>    EXPECT_EQ(PacketCaptureScript::Receivers[0], observer);</div>
-<div class="line"><span class="lineno">  840</span> </div>
-<div class="line"><span class="lineno">  841</span>    mover-&gt;m_mover = mover;</div>
-<div class="line"><span class="lineno">  842</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  803</span>{</div>
+<div class="line"><span class="lineno">  804</span>    WriteFlatTerrain(100.0f, 100.0f, 0.0f, TEST_AREA_OUTDOOR, std::nullopt);</div>
+<div class="line"><span class="lineno">  805</span>    CountingPlayer* mover = CreateCountingPlayer(301, <span class="stringliteral">&quot;SoloMover&quot;</span>, 100.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  806</span>    CountingPlayer* observer = CreateCountingPlayer(302, <span class="stringliteral">&quot;Observer&quot;</span>, 105.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  807</span>    CountingCreature* charmedMob = CreateCountingCreature(303, 102.0f, 100.0f, 0.0f, 0.0f);</div>
+<div class="line"><span class="lineno">  808</span> </div>
+<div class="line"><span class="lineno">  809</span>    PacketCaptureScript::Watch(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>);</div>
+<div class="line"><span class="lineno">  810</span>    MoveHookProbeScript::Watch(mover);</div>
+<div class="line"><span class="lineno">  811</span> </div>
+<div class="line"><span class="lineno">  812</span>    <span class="comment">// 1. Solo mover with zero visible players: movement still applies and hook fires, but 0 broadcast packets are sent.</span></div>
+<div class="line"><span class="lineno">  813</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt1 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, mover, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(101.0f, 100.0f, 0.0f, 1.0f), 0, 1000);</div>
+<div class="line"><span class="lineno">  814</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt1);</div>
+<div class="line"><span class="lineno">  815</span>    EXPECT_FLOAT_EQ(mover-&gt;GetPositionX(), 101.0f);</div>
+<div class="line"><span class="lineno">  816</span>    EXPECT_EQ(MoveHookProbeScript::CallCount, 1u);</div>
+<div class="line"><span class="lineno">  817</span>    EXPECT_EQ(MoveHookProbeScript::LastOpcode, <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>));</div>
+<div class="line"><span class="lineno">  818</span>    EXPECT_TRUE(PacketCaptureScript::Receivers.empty());</div>
+<div class="line"><span class="lineno">  819</span> </div>
+<div class="line"><span class="lineno">  820</span>    <span class="comment">// 2. Observer links visibility to mover: broadcast reaches observer.</span></div>
+<div class="line"><span class="lineno">  821</span>    observer-&gt;GetObjectVisibilityContainer().LinkWorldObjectVisibility(mover);</div>
+<div class="line"><span class="lineno">  822</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt2 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, mover, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(102.0f, 100.0f, 0.0f, 1.5f), 0, 1100);</div>
+<div class="line"><span class="lineno">  823</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt2);</div>
+<div class="line"><span class="lineno">  824</span>    ASSERT_EQ(PacketCaptureScript::Receivers.size(), 1u);</div>
+<div class="line"><span class="lineno">  825</span>    EXPECT_EQ(PacketCaptureScript::Receivers[0], observer);</div>
+<div class="line"><span class="lineno">  826</span> </div>
+<div class="line"><span class="lineno">  827</span>    <span class="comment">// 3. Player controlling a creature with only the controller observing: 0 broadcasts sent.</span></div>
+<div class="line"><span class="lineno">  828</span>    observer-&gt;GetObjectVisibilityContainer().UnlinkWorldObjectVisibility(mover);</div>
+<div class="line"><span class="lineno">  829</span>    PacketCaptureScript::Receivers.clear();</div>
+<div class="line"><span class="lineno">  830</span>    mover-&gt;m_mover = charmedMob;</div>
+<div class="line"><span class="lineno">  831</span>    mover-&gt;GetObjectVisibilityContainer().LinkWorldObjectVisibility(charmedMob);</div>
+<div class="line"><span class="lineno">  832</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt3 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, charmedMob, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(103.0f, 100.0f, 0.0f, 0.5f), 0, 1200);</div>
+<div class="line"><span class="lineno">  833</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt3);</div>
+<div class="line"><span class="lineno">  834</span>    EXPECT_FLOAT_EQ(charmedMob-&gt;GetPositionX(), 103.0f);</div>
+<div class="line"><span class="lineno">  835</span>    EXPECT_TRUE(PacketCaptureScript::Receivers.empty());</div>
+<div class="line"><span class="lineno">  836</span> </div>
+<div class="line"><span class="lineno">  837</span>    <span class="comment">// Add a second observer to the controlled creature: observer receives broadcast (controller still skipped).</span></div>
+<div class="line"><span class="lineno">  838</span>    observer-&gt;GetObjectVisibilityContainer().LinkWorldObjectVisibility(charmedMob);</div>
+<div class="line"><span class="lineno">  839</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt4 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, charmedMob, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(104.0f, 100.0f, 0.0f, 0.5f), 0, 1300);</div>
+<div class="line"><span class="lineno">  840</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt4);</div>
+<div class="line"><span class="lineno">  841</span>    ASSERT_EQ(PacketCaptureScript::Receivers.size(), 1u);</div>
+<div class="line"><span class="lineno">  842</span>    EXPECT_EQ(PacketCaptureScript::Receivers[0], observer);</div>
+<div class="line"><span class="lineno">  843</span> </div>
+<div class="line"><span class="lineno">  844</span>    mover-&gt;GetObjectVisibilityContainer().UnlinkWorldObjectVisibility(charmedMob);</div>
+<div class="line"><span class="lineno">  845</span>    observer-&gt;GetObjectVisibilityContainer().UnlinkWorldObjectVisibility(charmedMob);</div>
+<div class="line"><span class="lineno">  846</span> </div>
+<div class="line"><span class="lineno">  847</span>    <span class="comment">// 4. Mind Control (mover is another Player != _player, 0 third-party observers): victim player MUST receive packet.</span></div>
+<div class="line"><span class="lineno">  848</span>    PacketCaptureScript::Receivers.clear();</div>
+<div class="line"><span class="lineno">  849</span>    mover-&gt;m_mover = observer;</div>
+<div class="line"><span class="lineno">  850</span>    <a class="code hl_class" href="../../d9/d3d/classWorldPacket.html">WorldPacket</a> pkt5 = BuildMovementPacket(<a class="code hl_enumvalue" href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a>, observer, <a class="code hl_struct" href="../../d0/df4/structPosition.html">Position</a>(106.0f, 100.0f, 0.0f, 0.2f), 0, 1400);</div>
+<div class="line"><span class="lineno">  851</span>    mover-&gt;GetSession()-&gt;HandleMovementOpcodes(pkt5);</div>
+<div class="line"><span class="lineno">  852</span>    ASSERT_EQ(PacketCaptureScript::Receivers.size(), 1u);</div>
+<div class="line"><span class="lineno">  853</span>    EXPECT_EQ(PacketCaptureScript::Receivers[0], observer);</div>
+<div class="line"><span class="lineno">  854</span> </div>
+<div class="line"><span class="lineno">  855</span>    mover-&gt;m_mover = mover;</div>
+<div class="line"><span class="lineno">  856</span>}</div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aclassWorldPacket_html"><div class="ttname"><a href="../../d9/d3d/classWorldPacket.html">WorldPacket</a></div><div class="ttdef"><b>Definition</b> WorldPacket.h:26</div></div>
 <div class="ttc" id="agroup__u2w_html_gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20"><div class="ttname"><a href="../../d2/dec/group__u2w.html#gga1073b6abb3a749f18bf1633020879e9ba9b4fe8dee3cf088fb688c615ae900d20">MSG_MOVE_HEARTBEAT</a></div><div class="ttdeci">@ MSG_MOVE_HEARTBEAT</div><div class="ttdef"><b>Definition</b> Opcodes.h:268</div></div>
-<div class="ttc" id="astructPosition_html"><div class="ttname"><a href="../../d0/df4/structPosition.html">Position</a></div><div class="ttdef"><b>Definition</b> Position.h:27</div></div>
+<div class="ttc" id="astructPosition_html"><div class="ttname"><a href="../../d0/df4/structPosition.html">Position</a></div><div class="ttdef"><b>Definition</b> Position.h:28</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00268">MSG_MOVE_HEARTBEAT</a>.</p>
 
@@ -675,47 +675,47 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  746</span>{</div>
-<div class="line"><span class="lineno">  747</span>    WriteFlatTerrain(100.0f, 100.0f, 0.0f, TEST_AREA_OUTDOOR, std::nullopt);</div>
-<div class="line"><span class="lineno">  748</span>    CountingPlayer* player = CreateCountingPlayer(201, <span class="stringliteral">&quot;RotPlayer&quot;</span>, 100.0f, 100.0f, 0.0f, 0.5f);</div>
-<div class="line"><span class="lineno">  749</span>    AreaExploreProbeScript::Watch(player);</div>
-<div class="line"><span class="lineno">  750</span> </div>
-<div class="line"><span class="lineno">  751</span>    <span class="comment">// Pure rotation via Map::PlayerRelocation skips UpdatePositionData() but updates orientation.</span></div>
-<div class="line"><span class="lineno">  752</span>    GetTestMap()-&gt;PlayerRelocation(player, 100.0f, 100.0f, 0.0f, 2.1f);</div>
-<div class="line"><span class="lineno">  753</span>    EXPECT_FLOAT_EQ(player-&gt;GetOrientation(), 2.1f);</div>
-<div class="line"><span class="lineno">  754</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 0u);</div>
-<div class="line"><span class="lineno">  755</span> </div>
-<div class="line"><span class="lineno">  756</span>    <span class="comment">// Pure rotation via Player::UpdatePosition skips CheckAreaExploreAndOutdoor().</span></div>
-<div class="line"><span class="lineno">  757</span>    EXPECT_TRUE(player-&gt;UpdatePosition(100.0f, 100.0f, 0.0f, 3.0f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  758</span>    EXPECT_FLOAT_EQ(player-&gt;GetOrientation(), 3.0f);</div>
-<div class="line"><span class="lineno">  759</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 0u);</div>
-<div class="line"><span class="lineno">  760</span>    EXPECT_EQ(AreaExploreProbeScript::CallCount, 0u);</div>
-<div class="line"><span class="lineno">  761</span> </div>
-<div class="line"><span class="lineno">  762</span>    <span class="comment">// Phase change must not eagerly force a pending terrain derive during SetPhaseMask,</span></div>
-<div class="line"><span class="lineno">  763</span>    <span class="comment">// yet a subsequent pure-rotation PlayerRelocation still refreshes terrain data.</span></div>
-<div class="line"><span class="lineno">  764</span>    player-&gt;SetPhaseMask(2, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  765</span>    EXPECT_FALSE(player-&gt;IsPositionDataUpdatePending());</div>
-<div class="line"><span class="lineno">  766</span>    EXPECT_EQ(player-&gt;GetLastPositionDataPhaseMask(), 1u);</div>
-<div class="line"><span class="lineno">  767</span>    GetTestMap()-&gt;PlayerRelocation(player, 100.0f, 100.0f, 0.0f, 1.2f);</div>
-<div class="line"><span class="lineno">  768</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 1u);</div>
-<div class="line"><span class="lineno">  769</span>    EXPECT_EQ(player-&gt;GetLastPositionDataPhaseMask(), 2u);</div>
-<div class="line"><span class="lineno">  770</span> </div>
-<div class="line"><span class="lineno">  771</span>    <span class="comment">// Phase change followed by pure-rotation Player::UpdatePosition refreshes both terrain and exploration.</span></div>
-<div class="line"><span class="lineno">  772</span>    player-&gt;SetPhaseMask(4, <span class="keyword">false</span>);</div>
-<div class="line"><span class="lineno">  773</span>    EXPECT_TRUE(player-&gt;UpdatePosition(100.0f, 100.0f, 0.0f, 1.8f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  774</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 2u);</div>
-<div class="line"><span class="lineno">  775</span>    EXPECT_EQ(player-&gt;GetLastPositionDataPhaseMask(), 4u);</div>
-<div class="line"><span class="lineno">  776</span>    EXPECT_EQ(AreaExploreProbeScript::CallCount, 1u);</div>
-<div class="line"><span class="lineno">  777</span> </div>
-<div class="line"><span class="lineno">  778</span>    <span class="comment">// XYZ translation via PlayerRelocation triggers UpdatePositionData().</span></div>
-<div class="line"><span class="lineno">  779</span>    GetTestMap()-&gt;PlayerRelocation(player, 101.5f, 100.0f, 0.0f, 1.2f);</div>
-<div class="line"><span class="lineno">  780</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 3u);</div>
-<div class="line"><span class="lineno">  781</span> </div>
-<div class="line"><span class="lineno">  782</span>    <span class="comment">// XYZ translation via Player::UpdatePosition triggers both UpdatePositionData() and CheckAreaExploreAndOutdoor().</span></div>
-<div class="line"><span class="lineno">  783</span>    EXPECT_TRUE(player-&gt;UpdatePosition(103.0f, 100.0f, 0.0f, 1.2f, <span class="keyword">false</span>));</div>
-<div class="line"><span class="lineno">  784</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 4u);</div>
-<div class="line"><span class="lineno">  785</span>    EXPECT_EQ(AreaExploreProbeScript::CallCount, 2u);</div>
-<div class="line"><span class="lineno">  786</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  760</span>{</div>
+<div class="line"><span class="lineno">  761</span>    WriteFlatTerrain(100.0f, 100.0f, 0.0f, TEST_AREA_OUTDOOR, std::nullopt);</div>
+<div class="line"><span class="lineno">  762</span>    CountingPlayer* player = CreateCountingPlayer(201, <span class="stringliteral">&quot;RotPlayer&quot;</span>, 100.0f, 100.0f, 0.0f, 0.5f);</div>
+<div class="line"><span class="lineno">  763</span>    AreaExploreProbeScript::Watch(player);</div>
+<div class="line"><span class="lineno">  764</span> </div>
+<div class="line"><span class="lineno">  765</span>    <span class="comment">// Pure rotation via Map::PlayerRelocation skips UpdatePositionData() but updates orientation.</span></div>
+<div class="line"><span class="lineno">  766</span>    GetTestMap()-&gt;PlayerRelocation(player, 100.0f, 100.0f, 0.0f, 2.1f);</div>
+<div class="line"><span class="lineno">  767</span>    EXPECT_FLOAT_EQ(player-&gt;GetOrientation(), 2.1f);</div>
+<div class="line"><span class="lineno">  768</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 0u);</div>
+<div class="line"><span class="lineno">  769</span> </div>
+<div class="line"><span class="lineno">  770</span>    <span class="comment">// Pure rotation via Player::UpdatePosition skips CheckAreaExploreAndOutdoor().</span></div>
+<div class="line"><span class="lineno">  771</span>    EXPECT_TRUE(player-&gt;UpdatePosition(100.0f, 100.0f, 0.0f, 3.0f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  772</span>    EXPECT_FLOAT_EQ(player-&gt;GetOrientation(), 3.0f);</div>
+<div class="line"><span class="lineno">  773</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 0u);</div>
+<div class="line"><span class="lineno">  774</span>    EXPECT_EQ(AreaExploreProbeScript::CallCount, 0u);</div>
+<div class="line"><span class="lineno">  775</span> </div>
+<div class="line"><span class="lineno">  776</span>    <span class="comment">// Phase change must not eagerly force a pending terrain derive during SetPhaseMask,</span></div>
+<div class="line"><span class="lineno">  777</span>    <span class="comment">// yet a subsequent pure-rotation PlayerRelocation still refreshes terrain data.</span></div>
+<div class="line"><span class="lineno">  778</span>    player-&gt;SetPhaseMask(2, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  779</span>    EXPECT_FALSE(player-&gt;IsPositionDataUpdatePending());</div>
+<div class="line"><span class="lineno">  780</span>    EXPECT_EQ(player-&gt;GetLastPositionDataPhaseMask(), 1u);</div>
+<div class="line"><span class="lineno">  781</span>    GetTestMap()-&gt;PlayerRelocation(player, 100.0f, 100.0f, 0.0f, 1.2f);</div>
+<div class="line"><span class="lineno">  782</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 1u);</div>
+<div class="line"><span class="lineno">  783</span>    EXPECT_EQ(player-&gt;GetLastPositionDataPhaseMask(), 2u);</div>
+<div class="line"><span class="lineno">  784</span> </div>
+<div class="line"><span class="lineno">  785</span>    <span class="comment">// Phase change followed by pure-rotation Player::UpdatePosition refreshes both terrain and exploration.</span></div>
+<div class="line"><span class="lineno">  786</span>    player-&gt;SetPhaseMask(4, <span class="keyword">false</span>);</div>
+<div class="line"><span class="lineno">  787</span>    EXPECT_TRUE(player-&gt;UpdatePosition(100.0f, 100.0f, 0.0f, 1.8f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  788</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 2u);</div>
+<div class="line"><span class="lineno">  789</span>    EXPECT_EQ(player-&gt;GetLastPositionDataPhaseMask(), 4u);</div>
+<div class="line"><span class="lineno">  790</span>    EXPECT_EQ(AreaExploreProbeScript::CallCount, 1u);</div>
+<div class="line"><span class="lineno">  791</span> </div>
+<div class="line"><span class="lineno">  792</span>    <span class="comment">// XYZ translation via PlayerRelocation triggers UpdatePositionData().</span></div>
+<div class="line"><span class="lineno">  793</span>    GetTestMap()-&gt;PlayerRelocation(player, 101.5f, 100.0f, 0.0f, 1.2f);</div>
+<div class="line"><span class="lineno">  794</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 3u);</div>
+<div class="line"><span class="lineno">  795</span> </div>
+<div class="line"><span class="lineno">  796</span>    <span class="comment">// XYZ translation via Player::UpdatePosition triggers both UpdatePositionData() and CheckAreaExploreAndOutdoor().</span></div>
+<div class="line"><span class="lineno">  797</span>    EXPECT_TRUE(player-&gt;UpdatePosition(103.0f, 100.0f, 0.0f, 1.2f, <span class="keyword">false</span>));</div>
+<div class="line"><span class="lineno">  798</span>    EXPECT_EQ(player-&gt;PositionDataUpdateCount, 4u);</div>
+<div class="line"><span class="lineno">  799</span>    EXPECT_EQ(AreaExploreProbeScript::CallCount, 2u);</div>
+<div class="line"><span class="lineno">  800</span>}</div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -725,7 +725,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_8f096f42f179db04da5af9aebd0ca7a7.html">Movement</a></li><li class="navelem"><a class="el" href="../../d1/d78/RelocationVmapTrimTest_8cpp.html">RelocationVmapTrimTest.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

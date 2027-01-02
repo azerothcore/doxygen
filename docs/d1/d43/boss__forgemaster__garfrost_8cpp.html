@@ -121,6 +121,7 @@ $(document).ready(function(){initNavTree('d1/d43/boss__forgemaster__garfrost_8cp
 <code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SharedDefines.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellAuras.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellMgr.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellScriptLoader.h</a>&quot;</code><br />
@@ -241,12 +242,12 @@ Variables</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4" name="ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4"></a>EQUIP_ID_SWORD&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f" name="ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f"></a>EQUIP_ID_MACE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   43</span>{</div>
-<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4">EQUIP_ID_SWORD</a>                  = 49345,</div>
-<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f">EQUIP_ID_MACE</a>                   = 49344,</div>
-<div class="line"><span class="lineno">   46</span>};</div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4">EQUIP_ID_SWORD</a></div><div class="ttdeci">@ EQUIP_ID_SWORD</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:44</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f">EQUIP_ID_MACE</a></div><div class="ttdeci">@ EQUIP_ID_MACE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:45</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   44</span>{</div>
+<div class="line"><span class="lineno">   45</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4">EQUIP_ID_SWORD</a>                  = 49345,</div>
+<div class="line"><span class="lineno">   46</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f">EQUIP_ID_MACE</a>                   = 49344,</div>
+<div class="line"><span class="lineno">   47</span>};</div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bca1f70e04a5bf31c2db2dab09485d107d4">EQUIP_ID_SWORD</a></div><div class="ttdeci">@ EQUIP_ID_SWORD</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:45</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#ab54b6488a522ae9b5f65cdd7f02708bcac5bb4cab7e2d37bb3b76b6e16a3cfd9f">EQUIP_ID_MACE</a></div><div class="ttdeci">@ EQUIP_ID_MACE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:46</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -267,16 +268,16 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa" name="af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa"></a>EVENT_SPELL_CHILLING_WAVE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af" name="af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af"></a>EVENT_SPELL_DEEP_FREEZE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   72</span>{</div>
-<div class="line"><span class="lineno">   73</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a35ad242b95f475c2bfd5d4417e5e34aa">EVENT_SPELL_THROW_SARONITE</a>  = 1,</div>
-<div class="line"><span class="lineno">   74</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a89b5c9ac6d6ac054281c5063911d6e3a">EVENT_JUMP</a>,</div>
-<div class="line"><span class="lineno">   75</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa">EVENT_SPELL_CHILLING_WAVE</a>,</div>
-<div class="line"><span class="lineno">   76</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af">EVENT_SPELL_DEEP_FREEZE</a>,</div>
-<div class="line"><span class="lineno">   77</span>};</div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1a35ad242b95f475c2bfd5d4417e5e34aa"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a35ad242b95f475c2bfd5d4417e5e34aa">EVENT_SPELL_THROW_SARONITE</a></div><div class="ttdeci">@ EVENT_SPELL_THROW_SARONITE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:73</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1a89b5c9ac6d6ac054281c5063911d6e3a"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a89b5c9ac6d6ac054281c5063911d6e3a">EVENT_JUMP</a></div><div class="ttdeci">@ EVENT_JUMP</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:74</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa">EVENT_SPELL_CHILLING_WAVE</a></div><div class="ttdeci">@ EVENT_SPELL_CHILLING_WAVE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:75</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af">EVENT_SPELL_DEEP_FREEZE</a></div><div class="ttdeci">@ EVENT_SPELL_DEEP_FREEZE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:76</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   73</span>{</div>
+<div class="line"><span class="lineno">   74</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a35ad242b95f475c2bfd5d4417e5e34aa">EVENT_SPELL_THROW_SARONITE</a>  = 1,</div>
+<div class="line"><span class="lineno">   75</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a89b5c9ac6d6ac054281c5063911d6e3a">EVENT_JUMP</a>,</div>
+<div class="line"><span class="lineno">   76</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa">EVENT_SPELL_CHILLING_WAVE</a>,</div>
+<div class="line"><span class="lineno">   77</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af">EVENT_SPELL_DEEP_FREEZE</a>,</div>
+<div class="line"><span class="lineno">   78</span>};</div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1a35ad242b95f475c2bfd5d4417e5e34aa"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a35ad242b95f475c2bfd5d4417e5e34aa">EVENT_SPELL_THROW_SARONITE</a></div><div class="ttdeci">@ EVENT_SPELL_THROW_SARONITE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:74</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1a89b5c9ac6d6ac054281c5063911d6e3a"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1a89b5c9ac6d6ac054281c5063911d6e3a">EVENT_JUMP</a></div><div class="ttdeci">@ EVENT_JUMP</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:75</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1ae03a5a6ad34d7d55a4a3c0d9093da9aa">EVENT_SPELL_CHILLING_WAVE</a></div><div class="ttdeci">@ EVENT_SPELL_CHILLING_WAVE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:76</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#af60e00b78607064c5be6aa9397ea49c1af4a5247af158bbe73f8f35bc5dab97af">EVENT_SPELL_DEEP_FREEZE</a></div><div class="ttdeci">@ EVENT_SPELL_DEEP_FREEZE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:77</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -294,10 +295,10 @@ Variables</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1" name="a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1"></a>GO_SARONITE_ROCK&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   49</span>{</div>
-<div class="line"><span class="lineno">   50</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1">GO_SARONITE_ROCK</a>                = 196485,</div>
-<div class="line"><span class="lineno">   51</span>};</div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1">GO_SARONITE_ROCK</a></div><div class="ttdeci">@ GO_SARONITE_ROCK</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:50</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   50</span>{</div>
+<div class="line"><span class="lineno">   51</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1">GO_SARONITE_ROCK</a>                = 196485,</div>
+<div class="line"><span class="lineno">   52</span>};</div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a11b4fe9f4efc221e06a058a1b6650e3da2ac001856e01c362c049523348770be1">GO_SARONITE_ROCK</a></div><div class="ttdeci">@ GO_SARONITE_ROCK</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:51</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -315,10 +316,10 @@ Variables</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae" name="a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae"></a>POINT_FORGE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   87</span>{</div>
-<div class="line"><span class="lineno">   88</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae">POINT_FORGE</a>                     = 0,</div>
-<div class="line"><span class="lineno">   89</span>};</div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae">POINT_FORGE</a></div><div class="ttdeci">@ POINT_FORGE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:88</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   88</span>{</div>
+<div class="line"><span class="lineno">   89</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae">POINT_FORGE</a>                     = 0,</div>
+<div class="line"><span class="lineno">   90</span>};</div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a7833023af5dd1196e6ec1567d0102cfda74363cf91b5bc7af169cf381bdffe4ae">POINT_FORGE</a></div><div class="ttdeci">@ POINT_FORGE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:89</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -338,14 +339,14 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a" name="a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a"></a>PHASE_FORGE_BLADE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3" name="a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3"></a>PHASE_FORGE_MACE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   80</span>{</div>
-<div class="line"><span class="lineno">   81</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a010c34255c53692507f4cf089853cd05">PHASE_ONE</a>,</div>
-<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a">PHASE_FORGE_BLADE</a>,</div>
-<div class="line"><span class="lineno">   83</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3">PHASE_FORGE_MACE</a>,</div>
-<div class="line"><span class="lineno">   84</span>};</div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5d32d09cde4f13ec4fb05a824d3e3219a010c34255c53692507f4cf089853cd05"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a010c34255c53692507f4cf089853cd05">PHASE_ONE</a></div><div class="ttdeci">@ PHASE_ONE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:81</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3">PHASE_FORGE_MACE</a></div><div class="ttdeci">@ PHASE_FORGE_MACE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:83</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a">PHASE_FORGE_BLADE</a></div><div class="ttdeci">@ PHASE_FORGE_BLADE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:82</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   81</span>{</div>
+<div class="line"><span class="lineno">   82</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a010c34255c53692507f4cf089853cd05">PHASE_ONE</a>,</div>
+<div class="line"><span class="lineno">   83</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a">PHASE_FORGE_BLADE</a>,</div>
+<div class="line"><span class="lineno">   84</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3">PHASE_FORGE_MACE</a>,</div>
+<div class="line"><span class="lineno">   85</span>};</div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5d32d09cde4f13ec4fb05a824d3e3219a010c34255c53692507f4cf089853cd05"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a010c34255c53692507f4cf089853cd05">PHASE_ONE</a></div><div class="ttdeci">@ PHASE_ONE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:82</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219a03fe0c5423ab07068a6b914afcf521b3">PHASE_FORGE_MACE</a></div><div class="ttdeci">@ PHASE_FORGE_MACE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:84</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5d32d09cde4f13ec4fb05a824d3e3219af3dfbef4a58bd77f43dec2dca34a9f6a">PHASE_FORGE_BLADE</a></div><div class="ttdeci">@ PHASE_FORGE_BLADE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:83</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -371,28 +372,28 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b" name="a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b"></a>SPELL_FORGE_MACE&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe" name="a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe"></a>SPELL_SARONITE_TRIGGERED&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   57</span>{</div>
-<div class="line"><span class="lineno">   58</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298cacfbb84c268887505646fb54930d478cd">SPELL_PERMAFROST</a>                = 70326,</div>
-<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca3211bfc9351280ebb90a3e91cea687d3">SPELL_PERMAFROST_DEBUFF</a>         = 70336,</div>
-<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ffd8cc12eee29e4c420d2cc2aee2a65">SPELL_THROW_SARONITE</a>            = 68788,</div>
-<div class="line"><span class="lineno">   61</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca626925ba86f88514659778da36ed7122">SPELL_THUNDERING_STOMP</a>          = 68771,</div>
-<div class="line"><span class="lineno">   62</span> </div>
-<div class="line"><span class="lineno">   63</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298caf55c40c1126f624e66da03e04bedf710">SPELL_CHILLING_WAVE</a>             = 68778,</div>
-<div class="line"><span class="lineno">   64</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ad333a081eae70806d4223e5e28e790">SPELL_DEEP_FREEZE</a>               = 70381,</div>
-<div class="line"><span class="lineno">   65</span> </div>
-<div class="line"><span class="lineno">   66</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca59d86e726bedc4ce4c4dba4e387f6b83">SPELL_FORGE_BLADE</a>               = 68774,</div>
-<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b">SPELL_FORGE_MACE</a>                = 68785,</div>
-<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe">SPELL_SARONITE_TRIGGERED</a>        = 68789,</div>
-<div class="line"><span class="lineno">   69</span>};</div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca0ad333a081eae70806d4223e5e28e790"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ad333a081eae70806d4223e5e28e790">SPELL_DEEP_FREEZE</a></div><div class="ttdeci">@ SPELL_DEEP_FREEZE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:64</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca0ffd8cc12eee29e4c420d2cc2aee2a65"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ffd8cc12eee29e4c420d2cc2aee2a65">SPELL_THROW_SARONITE</a></div><div class="ttdeci">@ SPELL_THROW_SARONITE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:60</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe">SPELL_SARONITE_TRIGGERED</a></div><div class="ttdeci">@ SPELL_SARONITE_TRIGGERED</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:68</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca3211bfc9351280ebb90a3e91cea687d3"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca3211bfc9351280ebb90a3e91cea687d3">SPELL_PERMAFROST_DEBUFF</a></div><div class="ttdeci">@ SPELL_PERMAFROST_DEBUFF</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:59</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca59d86e726bedc4ce4c4dba4e387f6b83"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca59d86e726bedc4ce4c4dba4e387f6b83">SPELL_FORGE_BLADE</a></div><div class="ttdeci">@ SPELL_FORGE_BLADE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:66</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca626925ba86f88514659778da36ed7122"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca626925ba86f88514659778da36ed7122">SPELL_THUNDERING_STOMP</a></div><div class="ttdeci">@ SPELL_THUNDERING_STOMP</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:61</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b">SPELL_FORGE_MACE</a></div><div class="ttdeci">@ SPELL_FORGE_MACE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:67</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298cacfbb84c268887505646fb54930d478cd"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298cacfbb84c268887505646fb54930d478cd">SPELL_PERMAFROST</a></div><div class="ttdeci">@ SPELL_PERMAFROST</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:58</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298caf55c40c1126f624e66da03e04bedf710"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298caf55c40c1126f624e66da03e04bedf710">SPELL_CHILLING_WAVE</a></div><div class="ttdeci">@ SPELL_CHILLING_WAVE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:63</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   58</span>{</div>
+<div class="line"><span class="lineno">   59</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298cacfbb84c268887505646fb54930d478cd">SPELL_PERMAFROST</a>                = 70326,</div>
+<div class="line"><span class="lineno">   60</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca3211bfc9351280ebb90a3e91cea687d3">SPELL_PERMAFROST_DEBUFF</a>         = 70336,</div>
+<div class="line"><span class="lineno">   61</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ffd8cc12eee29e4c420d2cc2aee2a65">SPELL_THROW_SARONITE</a>            = 68788,</div>
+<div class="line"><span class="lineno">   62</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca626925ba86f88514659778da36ed7122">SPELL_THUNDERING_STOMP</a>          = 68771,</div>
+<div class="line"><span class="lineno">   63</span> </div>
+<div class="line"><span class="lineno">   64</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298caf55c40c1126f624e66da03e04bedf710">SPELL_CHILLING_WAVE</a>             = 68778,</div>
+<div class="line"><span class="lineno">   65</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ad333a081eae70806d4223e5e28e790">SPELL_DEEP_FREEZE</a>               = 70381,</div>
+<div class="line"><span class="lineno">   66</span> </div>
+<div class="line"><span class="lineno">   67</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca59d86e726bedc4ce4c4dba4e387f6b83">SPELL_FORGE_BLADE</a>               = 68774,</div>
+<div class="line"><span class="lineno">   68</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b">SPELL_FORGE_MACE</a>                = 68785,</div>
+<div class="line"><span class="lineno">   69</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe">SPELL_SARONITE_TRIGGERED</a>        = 68789,</div>
+<div class="line"><span class="lineno">   70</span>};</div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca0ad333a081eae70806d4223e5e28e790"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ad333a081eae70806d4223e5e28e790">SPELL_DEEP_FREEZE</a></div><div class="ttdeci">@ SPELL_DEEP_FREEZE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:65</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca0ffd8cc12eee29e4c420d2cc2aee2a65"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca0ffd8cc12eee29e4c420d2cc2aee2a65">SPELL_THROW_SARONITE</a></div><div class="ttdeci">@ SPELL_THROW_SARONITE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:61</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca30bc45eee85e6cef3a10bb9809ebafbe">SPELL_SARONITE_TRIGGERED</a></div><div class="ttdeci">@ SPELL_SARONITE_TRIGGERED</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:69</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca3211bfc9351280ebb90a3e91cea687d3"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca3211bfc9351280ebb90a3e91cea687d3">SPELL_PERMAFROST_DEBUFF</a></div><div class="ttdeci">@ SPELL_PERMAFROST_DEBUFF</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:60</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca59d86e726bedc4ce4c4dba4e387f6b83"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca59d86e726bedc4ce4c4dba4e387f6b83">SPELL_FORGE_BLADE</a></div><div class="ttdeci">@ SPELL_FORGE_BLADE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:67</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca626925ba86f88514659778da36ed7122"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca626925ba86f88514659778da36ed7122">SPELL_THUNDERING_STOMP</a></div><div class="ttdeci">@ SPELL_THUNDERING_STOMP</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:62</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298ca78acdd51e0bf1c2da41f8646bb15b25b">SPELL_FORGE_MACE</a></div><div class="ttdeci">@ SPELL_FORGE_MACE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:68</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298cacfbb84c268887505646fb54930d478cd"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298cacfbb84c268887505646fb54930d478cd">SPELL_PERMAFROST</a></div><div class="ttdeci">@ SPELL_PERMAFROST</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:59</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a5bd342133be8c2137b831460acc9298caf55c40c1126f624e66da03e04bedf710"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a5bd342133be8c2137b831460acc9298caf55c40c1126f624e66da03e04bedf710">SPELL_CHILLING_WAVE</a></div><div class="ttdeci">@ SPELL_CHILLING_WAVE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:64</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -417,24 +418,24 @@ Variables</h2></td></tr>
 <tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa" name="a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa"></a>WHISPER_BOULDER&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a" name="a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a"></a>EMOTE_DEEP_FREEZE&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   31</span>{</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                       = 0,</div>
-<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3aa48d42e04ee42d349d3487ce5f7be473">SAY_HP_66</a>                       = 1,</div>
-<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac96987113694bf32a1fa95195a075f21">SAY_HP_33</a>                       = 2,</div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                       = 3,</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                        = 4,</div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a6676ce4df3cbaf2dbd5d48bc8e3e51f4">SAY_BOULDER_HIT</a>                 = 5,</div>
-<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa">WHISPER_BOULDER</a>                 = 6,</div>
-<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a">EMOTE_DEEP_FREEZE</a>               = 7,</div>
-<div class="line"><span class="lineno">   40</span>};</div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:35</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:32</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a">EMOTE_DEEP_FREEZE</a></div><div class="ttdeci">@ EMOTE_DEEP_FREEZE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:39</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a6676ce4df3cbaf2dbd5d48bc8e3e51f4"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a6676ce4df3cbaf2dbd5d48bc8e3e51f4">SAY_BOULDER_HIT</a></div><div class="ttdeci">@ SAY_BOULDER_HIT</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:37</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:36</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3aa48d42e04ee42d349d3487ce5f7be473"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3aa48d42e04ee42d349d3487ce5f7be473">SAY_HP_66</a></div><div class="ttdeci">@ SAY_HP_66</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:33</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa">WHISPER_BOULDER</a></div><div class="ttdeci">@ WHISPER_BOULDER</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:38</div></div>
-<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3ac96987113694bf32a1fa95195a075f21"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac96987113694bf32a1fa95195a075f21">SAY_HP_33</a></div><div class="ttdeci">@ SAY_HP_33</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:34</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   32</span>{</div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a>                       = 0,</div>
+<div class="line"><span class="lineno">   34</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3aa48d42e04ee42d349d3487ce5f7be473">SAY_HP_66</a>                       = 1,</div>
+<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac96987113694bf32a1fa95195a075f21">SAY_HP_33</a>                       = 2,</div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a>                       = 3,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a>                        = 4,</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a6676ce4df3cbaf2dbd5d48bc8e3e51f4">SAY_BOULDER_HIT</a>                 = 5,</div>
+<div class="line"><span class="lineno">   39</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa">WHISPER_BOULDER</a>                 = 6,</div>
+<div class="line"><span class="lineno">   40</span>    <a class="code hl_enumvalue" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a">EMOTE_DEEP_FREEZE</a>               = 7,</div>
+<div class="line"><span class="lineno">   41</span>};</div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a04c962d9b6aaafde54ff92a54369135e">SAY_DEATH</a></div><div class="ttdeci">@ SAY_DEATH</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:36</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a47c752fff069f3e55065795eef2a9bfe">SAY_AGGRO</a></div><div class="ttdeci">@ SAY_AGGRO</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:33</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a5ce372f2ee634829f0d34b36214d0a1a">EMOTE_DEEP_FREEZE</a></div><div class="ttdeci">@ EMOTE_DEEP_FREEZE</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:40</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a6676ce4df3cbaf2dbd5d48bc8e3e51f4"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a6676ce4df3cbaf2dbd5d48bc8e3e51f4">SAY_BOULDER_HIT</a></div><div class="ttdeci">@ SAY_BOULDER_HIT</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:38</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3a9e64f6e600dd42567d18006912811f75">SAY_SLAY</a></div><div class="ttdeci">@ SAY_SLAY</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:37</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3aa48d42e04ee42d349d3487ce5f7be473"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3aa48d42e04ee42d349d3487ce5f7be473">SAY_HP_66</a></div><div class="ttdeci">@ SAY_HP_66</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:34</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac877005e0002f394eadc183a6fe073fa">WHISPER_BOULDER</a></div><div class="ttdeci">@ WHISPER_BOULDER</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:39</div></div>
+<div class="ttc" id="aboss__forgemaster__garfrost_8cpp_html_a34a1b224b8db54cacd01d75b910f04e3ac96987113694bf32a1fa95195a075f21"><div class="ttname"><a href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html#a34a1b224b8db54cacd01d75b910f04e3ac96987113694bf32a1fa95195a075f21">SAY_HP_33</a></div><div class="ttdeci">@ SAY_HP_33</div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:35</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -453,14 +454,14 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  383</span>{</div>
-<div class="line"><span class="lineno">  384</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../dc/d67/classboss__garfrost.html">boss_garfrost</a>();</div>
-<div class="line"><span class="lineno">  385</span> </div>
-<div class="line"><span class="lineno">  386</span>    <a class="code hl_define" href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d1/de9/classspell__garfrost__permafrost.html">spell_garfrost_permafrost</a>);</div>
-<div class="line"><span class="lineno">  387</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  384</span>{</div>
+<div class="line"><span class="lineno">  385</span>    <span class="keyword">new</span> <a class="code hl_class" href="../../dc/d67/classboss__garfrost.html">boss_garfrost</a>();</div>
+<div class="line"><span class="lineno">  386</span> </div>
+<div class="line"><span class="lineno">  387</span>    <a class="code hl_define" href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d1/de9/classspell__garfrost__permafrost.html">spell_garfrost_permafrost</a>);</div>
+<div class="line"><span class="lineno">  388</span>}</div>
 <div class="ttc" id="aSpellScriptLoader_8h_html_ae221e5976ab29ba14fec3b073a03670f"><div class="ttname"><a href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a></div><div class="ttdeci">#define RegisterSpellScript(spell_script)</div><div class="ttdef"><b>Definition</b> SpellScriptLoader.h:88</div></div>
-<div class="ttc" id="aclassboss__garfrost_html"><div class="ttname"><a href="../../dc/d67/classboss__garfrost.html">boss_garfrost</a></div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:92</div></div>
-<div class="ttc" id="aclassspell__garfrost__permafrost_html"><div class="ttname"><a href="../../d1/de9/classspell__garfrost__permafrost.html">spell_garfrost_permafrost</a></div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:316</div></div>
+<div class="ttc" id="aclassboss__garfrost_html"><div class="ttname"><a href="../../dc/d67/classboss__garfrost.html">boss_garfrost</a></div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:93</div></div>
+<div class="ttc" id="aclassspell__garfrost__permafrost_html"><div class="ttname"><a href="../../d1/de9/classspell__garfrost__permafrost.html">spell_garfrost_permafrost</a></div><div class="ttdef"><b>Definition</b> boss_forgemaster_garfrost.cpp:317</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00088">RegisterSpellScript</a>.</p>
 
@@ -480,9 +481,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   53</span>{722.5643f, -234.1615f, 527.182f, 2.16421f};</div>
+<div class="fragment"><div class="line"><span class="lineno">   54</span>{722.5643f, -234.1615f, 527.182f, 2.16421f};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00218">boss_garfrost::boss_garfrostAI::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00219">boss_garfrost::boss_garfrostAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -497,9 +498,9 @@ Variables</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">   54</span>{639.257f, -210.1198f, 529.015f, 0.523599f};</div>
+<div class="fragment"><div class="line"><span class="lineno">   55</span>{639.257f, -210.1198f, 529.015f, 0.523599f};</div>
 </div><!-- fragment -->
-<p class="reference">Referenced by <a class="el" href="../../#l00218">boss_garfrost::boss_garfrostAI::UpdateAI()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="../../#l00219">boss_garfrost::boss_garfrostAI::UpdateAI()</a>.</p>
 
 </div>
 </div>
@@ -509,7 +510,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_81f27dfa25f27c55a8e8044b1a11fbfb.html">Northrend</a></li><li class="navelem"><a class="el" href="../../dir_b9fdea5361312dcaf0b39717af8c62fd.html">FrozenHalls</a></li><li class="navelem"><a class="el" href="../../dir_2cf920b86eaa90086c9e49d169beb484.html">PitOfSaron</a></li><li class="navelem"><a class="el" href="../../d1/d43/boss__forgemaster__garfrost_8cpp.html">boss_forgemaster_garfrost.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:47 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:03 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

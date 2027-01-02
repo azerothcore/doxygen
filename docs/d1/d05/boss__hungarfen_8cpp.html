@@ -116,6 +116,7 @@ $(document).ready(function(){initNavTree('d1/d05/boss__hungarfen_8cpp.html','../
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CreatureScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">ScriptedCreature.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">SpellInfo.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellScript.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellScriptLoader.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">TaskScheduler.h</a>&quot;</code><br />
@@ -182,12 +183,12 @@ Functions</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02" name="a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02"></a>MAX_GROW_REPEAT&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe" name="a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe"></a>EMOTE_ROARS&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   41</span>{</div>
-<div class="line"><span class="lineno">   42</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02">MAX_GROW_REPEAT</a>         = 9,</div>
-<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe">EMOTE_ROARS</a>             = 0</div>
-<div class="line"><span class="lineno">   44</span>};</div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02">MAX_GROW_REPEAT</a></div><div class="ttdeci">@ MAX_GROW_REPEAT</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:42</div></div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe">EMOTE_ROARS</a></div><div class="ttdeci">@ EMOTE_ROARS</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:43</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   42</span>{</div>
+<div class="line"><span class="lineno">   43</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02">MAX_GROW_REPEAT</a>         = 9,</div>
+<div class="line"><span class="lineno">   44</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe">EMOTE_ROARS</a>             = 0</div>
+<div class="line"><span class="lineno">   45</span>};</div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a251459002d580c101a2ac01f2c210a02">MAX_GROW_REPEAT</a></div><div class="ttdeci">@ MAX_GROW_REPEAT</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:43</div></div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a3329d9d369a4ae5cfa5d8eac33a0c0c6a764b96dc7a7da66653bb64c0ad5defbe">EMOTE_ROARS</a></div><div class="ttdeci">@ EMOTE_ROARS</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:44</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -211,25 +212,25 @@ Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200" name="a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200"></a>SPELL_GROW&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd" name="a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd"></a>SPELL_SPORE_CLOUD&#160;</td><td class="fielddoc"></td></tr>
 </table>
-<div class="fragment"><div class="line"><span class="lineno">   27</span>{</div>
-<div class="line"><span class="lineno">   28</span>    <span class="comment">// Hungarfen</span></div>
-<div class="line"><span class="lineno">   29</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae1fca587ef59608b8787a0edd1352bf2">SPELL_SPAWN_MUSHROOMS</a>   = 31692,</div>
-<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca05ee789e74503194583dadef679df29b">SPELL_DESPAWN_MUSHROOMS</a> = 34874,</div>
-<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca7842723f67d732ab46112d1c4e85ed49">SPELL_FOUL_SPORES</a>       = 31673,</div>
-<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae121c2c82639ba94abc007c3171f8de0">SPELL_ACID_GEYSER</a>       = 38739,</div>
-<div class="line"><span class="lineno">   33</span> </div>
-<div class="line"><span class="lineno">   34</span>    <span class="comment">// Underbog Mushroom</span></div>
-<div class="line"><span class="lineno">   35</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca049e0d56c3f30d8991dde2beae302c4f">SPELL_SHRINK</a>            = 31691,</div>
-<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200">SPELL_GROW</a>              = 31698,</div>
-<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd">SPELL_SPORE_CLOUD</a>       = 34168</div>
-<div class="line"><span class="lineno">   38</span>};</div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca049e0d56c3f30d8991dde2beae302c4f"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca049e0d56c3f30d8991dde2beae302c4f">SPELL_SHRINK</a></div><div class="ttdeci">@ SPELL_SHRINK</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:35</div></div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca05ee789e74503194583dadef679df29b"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca05ee789e74503194583dadef679df29b">SPELL_DESPAWN_MUSHROOMS</a></div><div class="ttdeci">@ SPELL_DESPAWN_MUSHROOMS</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:30</div></div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca7842723f67d732ab46112d1c4e85ed49"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca7842723f67d732ab46112d1c4e85ed49">SPELL_FOUL_SPORES</a></div><div class="ttdeci">@ SPELL_FOUL_SPORES</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:31</div></div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd">SPELL_SPORE_CLOUD</a></div><div class="ttdeci">@ SPELL_SPORE_CLOUD</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:37</div></div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298cae121c2c82639ba94abc007c3171f8de0"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae121c2c82639ba94abc007c3171f8de0">SPELL_ACID_GEYSER</a></div><div class="ttdeci">@ SPELL_ACID_GEYSER</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:32</div></div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298cae1fca587ef59608b8787a0edd1352bf2"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae1fca587ef59608b8787a0edd1352bf2">SPELL_SPAWN_MUSHROOMS</a></div><div class="ttdeci">@ SPELL_SPAWN_MUSHROOMS</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:29</div></div>
-<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200">SPELL_GROW</a></div><div class="ttdeci">@ SPELL_GROW</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:36</div></div>
+<div class="fragment"><div class="line"><span class="lineno">   28</span>{</div>
+<div class="line"><span class="lineno">   29</span>    <span class="comment">// Hungarfen</span></div>
+<div class="line"><span class="lineno">   30</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae1fca587ef59608b8787a0edd1352bf2">SPELL_SPAWN_MUSHROOMS</a>   = 31692,</div>
+<div class="line"><span class="lineno">   31</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca05ee789e74503194583dadef679df29b">SPELL_DESPAWN_MUSHROOMS</a> = 34874,</div>
+<div class="line"><span class="lineno">   32</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca7842723f67d732ab46112d1c4e85ed49">SPELL_FOUL_SPORES</a>       = 31673,</div>
+<div class="line"><span class="lineno">   33</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae121c2c82639ba94abc007c3171f8de0">SPELL_ACID_GEYSER</a>       = 38739,</div>
+<div class="line"><span class="lineno">   34</span> </div>
+<div class="line"><span class="lineno">   35</span>    <span class="comment">// Underbog Mushroom</span></div>
+<div class="line"><span class="lineno">   36</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca049e0d56c3f30d8991dde2beae302c4f">SPELL_SHRINK</a>            = 31691,</div>
+<div class="line"><span class="lineno">   37</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200">SPELL_GROW</a>              = 31698,</div>
+<div class="line"><span class="lineno">   38</span>    <a class="code hl_enumvalue" href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd">SPELL_SPORE_CLOUD</a>       = 34168</div>
+<div class="line"><span class="lineno">   39</span>};</div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca049e0d56c3f30d8991dde2beae302c4f"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca049e0d56c3f30d8991dde2beae302c4f">SPELL_SHRINK</a></div><div class="ttdeci">@ SPELL_SHRINK</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:36</div></div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca05ee789e74503194583dadef679df29b"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca05ee789e74503194583dadef679df29b">SPELL_DESPAWN_MUSHROOMS</a></div><div class="ttdeci">@ SPELL_DESPAWN_MUSHROOMS</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:31</div></div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca7842723f67d732ab46112d1c4e85ed49"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca7842723f67d732ab46112d1c4e85ed49">SPELL_FOUL_SPORES</a></div><div class="ttdeci">@ SPELL_FOUL_SPORES</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:32</div></div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298ca9f4dfde67db6a7d13270104df0650afd">SPELL_SPORE_CLOUD</a></div><div class="ttdeci">@ SPELL_SPORE_CLOUD</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:38</div></div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298cae121c2c82639ba94abc007c3171f8de0"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae121c2c82639ba94abc007c3171f8de0">SPELL_ACID_GEYSER</a></div><div class="ttdeci">@ SPELL_ACID_GEYSER</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:33</div></div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298cae1fca587ef59608b8787a0edd1352bf2"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298cae1fca587ef59608b8787a0edd1352bf2">SPELL_SPAWN_MUSHROOMS</a></div><div class="ttdeci">@ SPELL_SPAWN_MUSHROOMS</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:30</div></div>
+<div class="ttc" id="aboss__hungarfen_8cpp_html_a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200"><div class="ttname"><a href="../../d1/d05/boss__hungarfen_8cpp.html#a5bd342133be8c2137b831460acc9298caec85cc617ef32ec7ad6edfa8a467f200">SPELL_GROW</a></div><div class="ttdeci">@ SPELL_GROW</div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:37</div></div>
 </div><!-- fragment -->
 </div>
 </div>
@@ -248,17 +249,17 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  186</span>{</div>
-<div class="line"><span class="lineno">  187</span>    <a class="code hl_define" href="../../df/db7/the__underbog_8h.html#afcd42fc90cff2a3292b19b2ea80bdd38">RegisterUnderbogCreatureAI</a>(<a class="code hl_struct" href="../../d3/d83/structboss__hungarfen.html">boss_hungarfen</a>);</div>
-<div class="line"><span class="lineno">  188</span>    <a class="code hl_define" href="../../df/db7/the__underbog_8h.html#afcd42fc90cff2a3292b19b2ea80bdd38">RegisterUnderbogCreatureAI</a>(<a class="code hl_struct" href="../../d8/df6/structnpc__underbog__mushroom.html">npc_underbog_mushroom</a>);</div>
-<div class="line"><span class="lineno">  189</span>    <a class="code hl_define" href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../dc/d5f/classspell__spore__cloud.html">spell_spore_cloud</a>);</div>
-<div class="line"><span class="lineno">  190</span>    <a class="code hl_define" href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d7/d94/classspell__despawn__underbog__mushrooms.html">spell_despawn_underbog_mushrooms</a>);</div>
-<div class="line"><span class="lineno">  191</span>}</div>
+<div class="fragment"><div class="line"><span class="lineno">  187</span>{</div>
+<div class="line"><span class="lineno">  188</span>    <a class="code hl_define" href="../../df/db7/the__underbog_8h.html#afcd42fc90cff2a3292b19b2ea80bdd38">RegisterUnderbogCreatureAI</a>(<a class="code hl_struct" href="../../d3/d83/structboss__hungarfen.html">boss_hungarfen</a>);</div>
+<div class="line"><span class="lineno">  189</span>    <a class="code hl_define" href="../../df/db7/the__underbog_8h.html#afcd42fc90cff2a3292b19b2ea80bdd38">RegisterUnderbogCreatureAI</a>(<a class="code hl_struct" href="../../d8/df6/structnpc__underbog__mushroom.html">npc_underbog_mushroom</a>);</div>
+<div class="line"><span class="lineno">  190</span>    <a class="code hl_define" href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../dc/d5f/classspell__spore__cloud.html">spell_spore_cloud</a>);</div>
+<div class="line"><span class="lineno">  191</span>    <a class="code hl_define" href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a>(<a class="code hl_class" href="../../d7/d94/classspell__despawn__underbog__mushrooms.html">spell_despawn_underbog_mushrooms</a>);</div>
+<div class="line"><span class="lineno">  192</span>}</div>
 <div class="ttc" id="aSpellScriptLoader_8h_html_ae221e5976ab29ba14fec3b073a03670f"><div class="ttname"><a href="../../d1/d2d/SpellScriptLoader_8h.html#ae221e5976ab29ba14fec3b073a03670f">RegisterSpellScript</a></div><div class="ttdeci">#define RegisterSpellScript(spell_script)</div><div class="ttdef"><b>Definition</b> SpellScriptLoader.h:88</div></div>
-<div class="ttc" id="aclassspell__despawn__underbog__mushrooms_html"><div class="ttname"><a href="../../d7/d94/classspell__despawn__underbog__mushrooms.html">spell_despawn_underbog_mushrooms</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:168</div></div>
-<div class="ttc" id="aclassspell__spore__cloud_html"><div class="ttname"><a href="../../dc/d5f/classspell__spore__cloud.html">spell_spore_cloud</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:144</div></div>
-<div class="ttc" id="astructboss__hungarfen_html"><div class="ttname"><a href="../../d3/d83/structboss__hungarfen.html">boss_hungarfen</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:47</div></div>
-<div class="ttc" id="astructnpc__underbog__mushroom_html"><div class="ttname"><a href="../../d8/df6/structnpc__underbog__mushroom.html">npc_underbog_mushroom</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:108</div></div>
+<div class="ttc" id="aclassspell__despawn__underbog__mushrooms_html"><div class="ttname"><a href="../../d7/d94/classspell__despawn__underbog__mushrooms.html">spell_despawn_underbog_mushrooms</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:169</div></div>
+<div class="ttc" id="aclassspell__spore__cloud_html"><div class="ttname"><a href="../../dc/d5f/classspell__spore__cloud.html">spell_spore_cloud</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:145</div></div>
+<div class="ttc" id="astructboss__hungarfen_html"><div class="ttname"><a href="../../d3/d83/structboss__hungarfen.html">boss_hungarfen</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:48</div></div>
+<div class="ttc" id="astructnpc__underbog__mushroom_html"><div class="ttname"><a href="../../d8/df6/structnpc__underbog__mushroom.html">npc_underbog_mushroom</a></div><div class="ttdef"><b>Definition</b> boss_hungarfen.cpp:109</div></div>
 <div class="ttc" id="athe__underbog_8h_html_afcd42fc90cff2a3292b19b2ea80bdd38"><div class="ttname"><a href="../../df/db7/the__underbog_8h.html#afcd42fc90cff2a3292b19b2ea80bdd38">RegisterUnderbogCreatureAI</a></div><div class="ttdeci">#define RegisterUnderbogCreatureAI(ai_name)</div><div class="ttdef"><b>Definition</b> the_underbog.h:48</div></div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="../../#l00088">RegisterSpellScript</a>, and <a class="el" href="../../#l00048">RegisterUnderbogCreatureAI</a>.</p>
@@ -273,7 +274,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_cfd62069f43c6d31c3f6e771507ef478.html">server</a></li><li class="navelem"><a class="el" href="../../dir_c606529abee686f44b65a2777767c446.html">scripts</a></li><li class="navelem"><a class="el" href="../../dir_aa56e8ce1c3e0d32a59f1a16b86dbc72.html">Outland</a></li><li class="navelem"><a class="el" href="../../dir_22de0d38c781b430619603c756a2179f.html">CoilfangReservoir</a></li><li class="navelem"><a class="el" href="../../dir_0357f93aab1892c02aa89cc280efb408.html">underbog</a></li><li class="navelem"><a class="el" href="../../d1/d05/boss__hungarfen_8cpp.html">boss_hungarfen.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:48 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:04 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>

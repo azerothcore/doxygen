@@ -113,6 +113,7 @@ $(document).ready(function(){initNavTree('d7/d84/PlayerSaveOptimizationTest_8cpp
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="../../">CharacterDatabase.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">DatabaseEnv.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">Define.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">GameTime.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Mail.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Player.h</a>&quot;</code><br />
@@ -121,6 +122,7 @@ $(document).ready(function(){initNavTree('d7/d84/PlayerSaveOptimizationTest_8cpp
 <code>#include &quot;<a class="el" href="../../">PreparedStatement.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">SpellHistory.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">Transaction.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="../../">UpdateFields.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldConfig.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">WorldSession.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="../../">IntegrationTestFixture.h</a>&quot;</code><br />
@@ -128,6 +130,7 @@ $(document).ready(function(){initNavTree('d7/d84/PlayerSaveOptimizationTest_8cpp
 <code>#include &quot;gmock/gmock.h&quot;</code><br />
 <code>#include &quot;gtest/gtest.h&quot;</code><br />
 <code>#include &lt;chrono&gt;</code><br />
+<code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;cstdint&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
 <code>#include &lt;sstream&gt;</code><br />
@@ -177,66 +180,66 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  304</span>{</div>
-<div class="line"><span class="lineno">  305</span>    <span class="comment">// Loaded valid entry point without mutations must not rewrite on save</span></div>
-<div class="line"><span class="lineno">  306</span>    ProbePlayer-&gt;SetEntryPointRawForTest(<a class="code hl_class" href="../../de/df5/classWorldLocation.html">WorldLocation</a>(0, 1.0f, 2.0f, 3.0f, 0.5f), 0, 0, 0);</div>
-<div class="line"><span class="lineno">  307</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans0 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  308</span>    ProbePlayer-&gt;CallSaveEntryPoint(trans0);</div>
-<div class="line"><span class="lineno">  309</span>    EXPECT_TRUE(trans0-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  310</span> </div>
-<div class="line"><span class="lineno">  311</span>    <span class="comment">// SetEntryPoint marks dirty; a failed commit preserves dirty state for retry</span></div>
-<div class="line"><span class="lineno">  312</span>    ProbePlayer-&gt;SetEntryPoint();</div>
-<div class="line"><span class="lineno">  313</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans1 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  314</span>    ProbePlayer-&gt;CallSaveEntryPoint(trans1);</div>
-<div class="line"><span class="lineno">  315</span>    EXPECT_EQ(StatementIndicesOf(trans1),</div>
-<div class="line"><span class="lineno">  316</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
-<div class="line"><span class="lineno">  317</span>    EXPECT_FALSE(CommitTransactionForTest(trans1, 1062));</div>
-<div class="line"><span class="lineno">  318</span> </div>
-<div class="line"><span class="lineno">  319</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRetry = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  320</span>    ProbePlayer-&gt;CallSaveEntryPoint(transRetry);</div>
-<div class="line"><span class="lineno">  321</span>    EXPECT_EQ(StatementIndicesOf(transRetry),</div>
-<div class="line"><span class="lineno">  322</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
-<div class="line"><span class="lineno">  323</span> </div>
-<div class="line"><span class="lineno">  324</span>    <span class="comment">// Mutation during an in-flight save remains dirty after the earlier save commits</span></div>
-<div class="line"><span class="lineno">  325</span>    ProbePlayer-&gt;SetEntryPoint();</div>
-<div class="line"><span class="lineno">  326</span>    EXPECT_TRUE(CommitTransactionForTest(transRetry));</div>
-<div class="line"><span class="lineno">  327</span> </div>
-<div class="line"><span class="lineno">  328</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transAfterMut = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  329</span>    ProbePlayer-&gt;CallSaveEntryPoint(transAfterMut);</div>
-<div class="line"><span class="lineno">  330</span>    EXPECT_EQ(StatementIndicesOf(transAfterMut),</div>
-<div class="line"><span class="lineno">  331</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
-<div class="line"><span class="lineno">  332</span>    EXPECT_TRUE(CommitTransactionForTest(transAfterMut));</div>
-<div class="line"><span class="lineno">  333</span> </div>
-<div class="line"><span class="lineno">  334</span>    <span class="comment">// Second save without changes is skipped</span></div>
-<div class="line"><span class="lineno">  335</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans2 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  336</span>    ProbePlayer-&gt;CallSaveEntryPoint(trans2);</div>
-<div class="line"><span class="lineno">  337</span>    EXPECT_TRUE(trans2-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  338</span> </div>
-<div class="line"><span class="lineno">  339</span>    <span class="comment">// Out-of-order commits (older commits after newer) must trigger a rewrite on the next save</span></div>
-<div class="line"><span class="lineno">  340</span>    ProbePlayer-&gt;SetEntryPoint();</div>
-<div class="line"><span class="lineno">  341</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transOld = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  342</span>    ProbePlayer-&gt;CallSaveEntryPoint(transOld);</div>
-<div class="line"><span class="lineno">  343</span> </div>
-<div class="line"><span class="lineno">  344</span>    ProbePlayer-&gt;SetEntryPoint();</div>
-<div class="line"><span class="lineno">  345</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transNew = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  346</span>    ProbePlayer-&gt;CallSaveEntryPoint(transNew);</div>
-<div class="line"><span class="lineno">  347</span> </div>
-<div class="line"><span class="lineno">  348</span>    EXPECT_TRUE(CommitTransactionForTest(transNew));</div>
-<div class="line"><span class="lineno">  349</span>    EXPECT_TRUE(CommitTransactionForTest(transOld));</div>
+<div class="fragment"><div class="line"><span class="lineno">  307</span>{</div>
+<div class="line"><span class="lineno">  308</span>    <span class="comment">// Loaded valid entry point without mutations must not rewrite on save</span></div>
+<div class="line"><span class="lineno">  309</span>    ProbePlayer-&gt;SetEntryPointRawForTest(<a class="code hl_class" href="../../de/df5/classWorldLocation.html">WorldLocation</a>(0, 1.0f, 2.0f, 3.0f, 0.5f), 0, 0, 0);</div>
+<div class="line"><span class="lineno">  310</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans0 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  311</span>    ProbePlayer-&gt;CallSaveEntryPoint(trans0);</div>
+<div class="line"><span class="lineno">  312</span>    EXPECT_TRUE(trans0-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  313</span> </div>
+<div class="line"><span class="lineno">  314</span>    <span class="comment">// SetEntryPoint marks dirty; a failed commit preserves dirty state for retry</span></div>
+<div class="line"><span class="lineno">  315</span>    ProbePlayer-&gt;SetEntryPoint();</div>
+<div class="line"><span class="lineno">  316</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans1 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  317</span>    ProbePlayer-&gt;CallSaveEntryPoint(trans1);</div>
+<div class="line"><span class="lineno">  318</span>    EXPECT_EQ(StatementIndicesOf(trans1),</div>
+<div class="line"><span class="lineno">  319</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
+<div class="line"><span class="lineno">  320</span>    EXPECT_FALSE(CommitTransactionForTest(trans1, 1062));</div>
+<div class="line"><span class="lineno">  321</span> </div>
+<div class="line"><span class="lineno">  322</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRetry = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  323</span>    ProbePlayer-&gt;CallSaveEntryPoint(transRetry);</div>
+<div class="line"><span class="lineno">  324</span>    EXPECT_EQ(StatementIndicesOf(transRetry),</div>
+<div class="line"><span class="lineno">  325</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
+<div class="line"><span class="lineno">  326</span> </div>
+<div class="line"><span class="lineno">  327</span>    <span class="comment">// Mutation during an in-flight save remains dirty after the earlier save commits</span></div>
+<div class="line"><span class="lineno">  328</span>    ProbePlayer-&gt;SetEntryPoint();</div>
+<div class="line"><span class="lineno">  329</span>    EXPECT_TRUE(CommitTransactionForTest(transRetry));</div>
+<div class="line"><span class="lineno">  330</span> </div>
+<div class="line"><span class="lineno">  331</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transAfterMut = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  332</span>    ProbePlayer-&gt;CallSaveEntryPoint(transAfterMut);</div>
+<div class="line"><span class="lineno">  333</span>    EXPECT_EQ(StatementIndicesOf(transAfterMut),</div>
+<div class="line"><span class="lineno">  334</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
+<div class="line"><span class="lineno">  335</span>    EXPECT_TRUE(CommitTransactionForTest(transAfterMut));</div>
+<div class="line"><span class="lineno">  336</span> </div>
+<div class="line"><span class="lineno">  337</span>    <span class="comment">// Second save without changes is skipped</span></div>
+<div class="line"><span class="lineno">  338</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans2 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  339</span>    ProbePlayer-&gt;CallSaveEntryPoint(trans2);</div>
+<div class="line"><span class="lineno">  340</span>    EXPECT_TRUE(trans2-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>    <span class="comment">// Out-of-order commits (older commits after newer) must trigger a rewrite on the next save</span></div>
+<div class="line"><span class="lineno">  343</span>    ProbePlayer-&gt;SetEntryPoint();</div>
+<div class="line"><span class="lineno">  344</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transOld = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  345</span>    ProbePlayer-&gt;CallSaveEntryPoint(transOld);</div>
+<div class="line"><span class="lineno">  346</span> </div>
+<div class="line"><span class="lineno">  347</span>    ProbePlayer-&gt;SetEntryPoint();</div>
+<div class="line"><span class="lineno">  348</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transNew = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  349</span>    ProbePlayer-&gt;CallSaveEntryPoint(transNew);</div>
 <div class="line"><span class="lineno">  350</span> </div>
-<div class="line"><span class="lineno">  351</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRewrite = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  352</span>    ProbePlayer-&gt;CallSaveEntryPoint(transRewrite);</div>
-<div class="line"><span class="lineno">  353</span>    EXPECT_EQ(StatementIndicesOf(transRewrite),</div>
-<div class="line"><span class="lineno">  354</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
-<div class="line"><span class="lineno">  355</span>    EXPECT_TRUE(CommitTransactionForTest(transRewrite));</div>
-<div class="line"><span class="lineno">  356</span>}</div>
-<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a></div><div class="ttdeci">@ CHAR_INS_PLAYER_ENTRY_POINT</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:241</div></div>
-<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a></div><div class="ttdeci">@ CHAR_DEL_PLAYER_ENTRY_POINT</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:242</div></div>
-<div class="ttc" id="aDatabaseEnvFwd_8h_html_a96bac9a371212c6bab7a9448214666c0"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a></div><div class="ttdeci">SQLTransaction&lt; CharacterDatabaseConnection &gt; CharacterDatabaseTransaction</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:69</div></div>
+<div class="line"><span class="lineno">  351</span>    EXPECT_TRUE(CommitTransactionForTest(transNew));</div>
+<div class="line"><span class="lineno">  352</span>    EXPECT_TRUE(CommitTransactionForTest(transOld));</div>
+<div class="line"><span class="lineno">  353</span> </div>
+<div class="line"><span class="lineno">  354</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRewrite = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  355</span>    ProbePlayer-&gt;CallSaveEntryPoint(transRewrite);</div>
+<div class="line"><span class="lineno">  356</span>    EXPECT_EQ(StatementIndicesOf(transRewrite),</div>
+<div class="line"><span class="lineno">  357</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a> }));</div>
+<div class="line"><span class="lineno">  358</span>    EXPECT_TRUE(CommitTransactionForTest(transRewrite));</div>
+<div class="line"><span class="lineno">  359</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a4ef99090c80fc51468d44dc7aaa6b42b">CHAR_INS_PLAYER_ENTRY_POINT</a></div><div class="ttdeci">@ CHAR_INS_PLAYER_ENTRY_POINT</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:233</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7aae4566b5e45595f4132f26e666e79511">CHAR_DEL_PLAYER_ENTRY_POINT</a></div><div class="ttdeci">@ CHAR_DEL_PLAYER_ENTRY_POINT</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:234</div></div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_a96bac9a371212c6bab7a9448214666c0"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a></div><div class="ttdeci">SQLTransaction&lt; CharacterDatabaseConnection &gt; CharacterDatabaseTransaction</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:70</div></div>
 <div class="ttc" id="aDatabaseEnv_8cpp_html_a7e7534bc66d79434bd280b77cb124eec"><div class="ttname"><a href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a></div><div class="ttdeci">DatabaseWorkerPool&lt; CharacterDatabaseConnection &gt; CharacterDatabase</div><div class="ttdoc">Accessor to the character database.</div><div class="ttdef"><b>Definition</b> DatabaseEnv.cpp:21</div></div>
-<div class="ttc" id="aclassWorldLocation_html"><div class="ttname"><a href="../../de/df5/classWorldLocation.html">WorldLocation</a></div><div class="ttdef"><b>Definition</b> Position.h:256</div></div>
+<div class="ttc" id="aclassWorldLocation_html"><div class="ttname"><a href="../../de/df5/classWorldLocation.html">WorldLocation</a></div><div class="ttdef"><b>Definition</b> Position.h:257</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00242">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="el" href="../../#l00241">CHAR_INS_PLAYER_ENTRY_POINT</a>, and <a class="el" href="../../#l00021">CharacterDatabase</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00234">CHAR_DEL_PLAYER_ENTRY_POINT</a>, <a class="el" href="../../#l00233">CHAR_INS_PLAYER_ENTRY_POINT</a>, and <a class="el" href="../../#l00021">CharacterDatabase</a>.</p>
 
 </div>
 </div>
@@ -265,91 +268,91 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  359</span>{</div>
-<div class="line"><span class="lineno">  360</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9aae01e43352b5b919a55aed11c1bf1258">CONFIG_PLAYER_SETTINGS_ENABLED</a>)).WillByDefault(::testing::Return(<span class="keyword">true</span>));</div>
-<div class="line"><span class="lineno">  361</span> </div>
-<div class="line"><span class="lineno">  362</span>    <span class="comment">// Serialization byte-for-byte parity with legacy ostringstream output</span></div>
-<div class="line"><span class="lineno">  363</span>    EXPECT_EQ(<a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a>({}), <span class="stringliteral">&quot;&quot;</span>);</div>
-<div class="line"><span class="lineno">  364</span>    EXPECT_EQ(<a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a>({ <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(0) }), <span class="stringliteral">&quot;0 &quot;</span>);</div>
-<div class="line"><span class="lineno">  365</span>    EXPECT_EQ(</div>
-<div class="line"><span class="lineno">  366</span>        <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a>(</div>
-<div class="line"><span class="lineno">  367</span>            { <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(7), <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(0), <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(4294967295u) }),</div>
-<div class="line"><span class="lineno">  368</span>        <span class="stringliteral">&quot;7 0 4294967295 &quot;</span>);</div>
-<div class="line"><span class="lineno">  369</span> </div>
-<div class="line"><span class="lineno">  370</span>    <span class="comment">// No settings modified -&gt; clean save</span></div>
-<div class="line"><span class="lineno">  371</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans0 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  372</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans0);</div>
-<div class="line"><span class="lineno">  373</span>    EXPECT_TRUE(trans0-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  374</span> </div>
-<div class="line"><span class="lineno">  375</span>    <span class="comment">// Updating a setting marks only that source dirty; failed commit keeps it dirty</span></div>
-<div class="line"><span class="lineno">  376</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_a&quot;</span>, 0, 5);</div>
-<div class="line"><span class="lineno">  377</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 9);</div>
-<div class="line"><span class="lineno">  378</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans1 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  379</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans1);</div>
-<div class="line"><span class="lineno">  380</span>    EXPECT_EQ(StatementIndicesOf(trans1),</div>
-<div class="line"><span class="lineno">  381</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a> }));</div>
-<div class="line"><span class="lineno">  382</span>    EXPECT_FALSE(CommitTransactionForTest(trans1, 1062));</div>
-<div class="line"><span class="lineno">  383</span> </div>
-<div class="line"><span class="lineno">  384</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRetry = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  385</span>    ProbePlayer-&gt;CallSavePlayerSettings(transRetry);</div>
-<div class="line"><span class="lineno">  386</span>    EXPECT_EQ(StatementIndicesOf(transRetry),</div>
-<div class="line"><span class="lineno">  387</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a> }));</div>
-<div class="line"><span class="lineno">  388</span> </div>
-<div class="line"><span class="lineno">  389</span>    <span class="comment">// Mutate src_b while transRetry is in flight; src_a becomes clean on commit while src_b stays dirty</span></div>
-<div class="line"><span class="lineno">  390</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 11);</div>
-<div class="line"><span class="lineno">  391</span>    EXPECT_TRUE(CommitTransactionForTest(transRetry));</div>
-<div class="line"><span class="lineno">  392</span> </div>
-<div class="line"><span class="lineno">  393</span>    <span class="comment">// Re-writing src_a with the same value leaves src_a clean; only src_b is saved</span></div>
-<div class="line"><span class="lineno">  394</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_a&quot;</span>, 0, 5);</div>
-<div class="line"><span class="lineno">  395</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans3 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  396</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans3);</div>
-<div class="line"><span class="lineno">  397</span>    std::vector&lt;PreparedStatementBase const*&gt; stmts3 = PreparedStatementsOf(trans3);</div>
-<div class="line"><span class="lineno">  398</span>    ASSERT_EQ(stmts3.size(), 1u);</div>
-<div class="line"><span class="lineno">  399</span>    EXPECT_EQ(stmts3[0]-&gt;GetIndex(), <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>));</div>
-<div class="line"><span class="lineno">  400</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmts3[0]-&gt;GetParameters()[1].data), <span class="stringliteral">&quot;src_b&quot;</span>);</div>
-<div class="line"><span class="lineno">  401</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmts3[0]-&gt;GetParameters()[2].data), <span class="stringliteral">&quot;0 11 &quot;</span>);</div>
-<div class="line"><span class="lineno">  402</span>    EXPECT_TRUE(CommitTransactionForTest(trans3));</div>
-<div class="line"><span class="lineno">  403</span> </div>
-<div class="line"><span class="lineno">  404</span>    <span class="comment">// After commit, subsequent save emits nothing (while retaining tracking entry)</span></div>
-<div class="line"><span class="lineno">  405</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans4 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  406</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans4);</div>
-<div class="line"><span class="lineno">  407</span>    EXPECT_TRUE(trans4-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  408</span> </div>
-<div class="line"><span class="lineno">  409</span>    <span class="comment">// Out-of-order commits (older commits after newer and after a clean save) must trigger a rewrite</span></div>
-<div class="line"><span class="lineno">  410</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 12);</div>
-<div class="line"><span class="lineno">  411</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transOld = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  412</span>    ProbePlayer-&gt;CallSavePlayerSettings(transOld);</div>
-<div class="line"><span class="lineno">  413</span> </div>
-<div class="line"><span class="lineno">  414</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 13);</div>
-<div class="line"><span class="lineno">  415</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transNew = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  416</span>    ProbePlayer-&gt;CallSavePlayerSettings(transNew);</div>
-<div class="line"><span class="lineno">  417</span> </div>
-<div class="line"><span class="lineno">  418</span>    EXPECT_TRUE(CommitTransactionForTest(transNew));</div>
-<div class="line"><span class="lineno">  419</span> </div>
-<div class="line"><span class="lineno">  420</span>    <span class="comment">// A clean save while transOld is still in flight must NOT erase the tracking entry</span></div>
-<div class="line"><span class="lineno">  421</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transCleanMid = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  422</span>    ProbePlayer-&gt;CallSavePlayerSettings(transCleanMid);</div>
-<div class="line"><span class="lineno">  423</span>    EXPECT_TRUE(transCleanMid-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  424</span> </div>
-<div class="line"><span class="lineno">  425</span>    <span class="comment">// Now transOld commits late, overwriting DB with value 12; next save must rewrite value 13</span></div>
-<div class="line"><span class="lineno">  426</span>    EXPECT_TRUE(CommitTransactionForTest(transOld));</div>
+<div class="fragment"><div class="line"><span class="lineno">  362</span>{</div>
+<div class="line"><span class="lineno">  363</span>    ON_CALL(*GetWorldMock(), getBoolConfig(<a class="code hl_enumvalue" href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9aae01e43352b5b919a55aed11c1bf1258">CONFIG_PLAYER_SETTINGS_ENABLED</a>)).WillByDefault(::testing::Return(<span class="keyword">true</span>));</div>
+<div class="line"><span class="lineno">  364</span> </div>
+<div class="line"><span class="lineno">  365</span>    <span class="comment">// Serialization byte-for-byte parity with legacy ostringstream output</span></div>
+<div class="line"><span class="lineno">  366</span>    EXPECT_EQ(<a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a>({}), <span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  367</span>    EXPECT_EQ(<a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a>({ <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(0) }), <span class="stringliteral">&quot;0 &quot;</span>);</div>
+<div class="line"><span class="lineno">  368</span>    EXPECT_EQ(</div>
+<div class="line"><span class="lineno">  369</span>        <a class="code hl_function" href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a>(</div>
+<div class="line"><span class="lineno">  370</span>            { <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(7), <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(0), <a class="code hl_struct" href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a>(4294967295u) }),</div>
+<div class="line"><span class="lineno">  371</span>        <span class="stringliteral">&quot;7 0 4294967295 &quot;</span>);</div>
+<div class="line"><span class="lineno">  372</span> </div>
+<div class="line"><span class="lineno">  373</span>    <span class="comment">// No settings modified -&gt; clean save</span></div>
+<div class="line"><span class="lineno">  374</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans0 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  375</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans0);</div>
+<div class="line"><span class="lineno">  376</span>    EXPECT_TRUE(trans0-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  377</span> </div>
+<div class="line"><span class="lineno">  378</span>    <span class="comment">// Updating a setting marks only that source dirty; failed commit keeps it dirty</span></div>
+<div class="line"><span class="lineno">  379</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_a&quot;</span>, 0, 5);</div>
+<div class="line"><span class="lineno">  380</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 9);</div>
+<div class="line"><span class="lineno">  381</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans1 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  382</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans1);</div>
+<div class="line"><span class="lineno">  383</span>    EXPECT_EQ(StatementIndicesOf(trans1),</div>
+<div class="line"><span class="lineno">  384</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a> }));</div>
+<div class="line"><span class="lineno">  385</span>    EXPECT_FALSE(CommitTransactionForTest(trans1, 1062));</div>
+<div class="line"><span class="lineno">  386</span> </div>
+<div class="line"><span class="lineno">  387</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRetry = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  388</span>    ProbePlayer-&gt;CallSavePlayerSettings(transRetry);</div>
+<div class="line"><span class="lineno">  389</span>    EXPECT_EQ(StatementIndicesOf(transRetry),</div>
+<div class="line"><span class="lineno">  390</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a> }));</div>
+<div class="line"><span class="lineno">  391</span> </div>
+<div class="line"><span class="lineno">  392</span>    <span class="comment">// Mutate src_b while transRetry is in flight; src_a becomes clean on commit while src_b stays dirty</span></div>
+<div class="line"><span class="lineno">  393</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 11);</div>
+<div class="line"><span class="lineno">  394</span>    EXPECT_TRUE(CommitTransactionForTest(transRetry));</div>
+<div class="line"><span class="lineno">  395</span> </div>
+<div class="line"><span class="lineno">  396</span>    <span class="comment">// Re-writing src_a with the same value leaves src_a clean; only src_b is saved</span></div>
+<div class="line"><span class="lineno">  397</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_a&quot;</span>, 0, 5);</div>
+<div class="line"><span class="lineno">  398</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans3 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  399</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans3);</div>
+<div class="line"><span class="lineno">  400</span>    std::vector&lt;PreparedStatementBase const*&gt; stmts3 = PreparedStatementsOf(trans3);</div>
+<div class="line"><span class="lineno">  401</span>    ASSERT_EQ(stmts3.size(), 1u);</div>
+<div class="line"><span class="lineno">  402</span>    EXPECT_EQ(stmts3[0]-&gt;GetIndex(), <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>));</div>
+<div class="line"><span class="lineno">  403</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmts3[0]-&gt;GetParameters()[1].data), <span class="stringliteral">&quot;src_b&quot;</span>);</div>
+<div class="line"><span class="lineno">  404</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmts3[0]-&gt;GetParameters()[2].data), <span class="stringliteral">&quot;0 11 &quot;</span>);</div>
+<div class="line"><span class="lineno">  405</span>    EXPECT_TRUE(CommitTransactionForTest(trans3));</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>    <span class="comment">// After commit, subsequent save emits nothing (while retaining tracking entry)</span></div>
+<div class="line"><span class="lineno">  408</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans4 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  409</span>    ProbePlayer-&gt;CallSavePlayerSettings(trans4);</div>
+<div class="line"><span class="lineno">  410</span>    EXPECT_TRUE(trans4-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  411</span> </div>
+<div class="line"><span class="lineno">  412</span>    <span class="comment">// Out-of-order commits (older commits after newer and after a clean save) must trigger a rewrite</span></div>
+<div class="line"><span class="lineno">  413</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 12);</div>
+<div class="line"><span class="lineno">  414</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transOld = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  415</span>    ProbePlayer-&gt;CallSavePlayerSettings(transOld);</div>
+<div class="line"><span class="lineno">  416</span> </div>
+<div class="line"><span class="lineno">  417</span>    ProbePlayer-&gt;UpdatePlayerSetting(<span class="stringliteral">&quot;src_b&quot;</span>, 1, 13);</div>
+<div class="line"><span class="lineno">  418</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transNew = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  419</span>    ProbePlayer-&gt;CallSavePlayerSettings(transNew);</div>
+<div class="line"><span class="lineno">  420</span> </div>
+<div class="line"><span class="lineno">  421</span>    EXPECT_TRUE(CommitTransactionForTest(transNew));</div>
+<div class="line"><span class="lineno">  422</span> </div>
+<div class="line"><span class="lineno">  423</span>    <span class="comment">// A clean save while transOld is still in flight must NOT erase the tracking entry</span></div>
+<div class="line"><span class="lineno">  424</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transCleanMid = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  425</span>    ProbePlayer-&gt;CallSavePlayerSettings(transCleanMid);</div>
+<div class="line"><span class="lineno">  426</span>    EXPECT_TRUE(transCleanMid-&gt;GetQueriesForTest().empty());</div>
 <div class="line"><span class="lineno">  427</span> </div>
-<div class="line"><span class="lineno">  428</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRewrite = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  429</span>    ProbePlayer-&gt;CallSavePlayerSettings(transRewrite);</div>
-<div class="line"><span class="lineno">  430</span>    std::vector&lt;PreparedStatementBase const*&gt; stmtsRewrite = PreparedStatementsOf(transRewrite);</div>
-<div class="line"><span class="lineno">  431</span>    ASSERT_EQ(stmtsRewrite.size(), 1u);</div>
-<div class="line"><span class="lineno">  432</span>    EXPECT_EQ(stmtsRewrite[0]-&gt;GetIndex(), <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>));</div>
-<div class="line"><span class="lineno">  433</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmtsRewrite[0]-&gt;GetParameters()[1].data), <span class="stringliteral">&quot;src_b&quot;</span>);</div>
-<div class="line"><span class="lineno">  434</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmtsRewrite[0]-&gt;GetParameters()[2].data), <span class="stringliteral">&quot;0 13 &quot;</span>);</div>
-<div class="line"><span class="lineno">  435</span>    EXPECT_TRUE(CommitTransactionForTest(transRewrite));</div>
-<div class="line"><span class="lineno">  436</span>}</div>
-<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a></div><div class="ttdeci">@ CHAR_REP_CHAR_SETTINGS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:549</div></div>
+<div class="line"><span class="lineno">  428</span>    <span class="comment">// Now transOld commits late, overwriting DB with value 12; next save must rewrite value 13</span></div>
+<div class="line"><span class="lineno">  429</span>    EXPECT_TRUE(CommitTransactionForTest(transOld));</div>
+<div class="line"><span class="lineno">  430</span> </div>
+<div class="line"><span class="lineno">  431</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRewrite = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  432</span>    ProbePlayer-&gt;CallSavePlayerSettings(transRewrite);</div>
+<div class="line"><span class="lineno">  433</span>    std::vector&lt;PreparedStatementBase const*&gt; stmtsRewrite = PreparedStatementsOf(transRewrite);</div>
+<div class="line"><span class="lineno">  434</span>    ASSERT_EQ(stmtsRewrite.size(), 1u);</div>
+<div class="line"><span class="lineno">  435</span>    EXPECT_EQ(stmtsRewrite[0]-&gt;GetIndex(), <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a>));</div>
+<div class="line"><span class="lineno">  436</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmtsRewrite[0]-&gt;GetParameters()[1].data), <span class="stringliteral">&quot;src_b&quot;</span>);</div>
+<div class="line"><span class="lineno">  437</span>    EXPECT_EQ(std::get&lt;std::string&gt;(stmtsRewrite[0]-&gt;GetParameters()[2].data), <span class="stringliteral">&quot;0 13 &quot;</span>);</div>
+<div class="line"><span class="lineno">  438</span>    EXPECT_TRUE(CommitTransactionForTest(transRewrite));</div>
+<div class="line"><span class="lineno">  439</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a0ab5f8934f7b51c9b64a20e368a1377f">CHAR_REP_CHAR_SETTINGS</a></div><div class="ttdeci">@ CHAR_REP_CHAR_SETTINGS</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:537</div></div>
 <div class="ttc" id="aDefine_8h_html_a22f78cc9780bf32aff91ae17c3101c8d"><div class="ttname"><a href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a></div><div class="ttdeci">std::uint32_t uint32</div><div class="ttdef"><b>Definition</b> Define.h:107</div></div>
 <div class="ttc" id="aWorldConfig_8h_html_a88504c1888a70ac799d9af2a143530d9aae01e43352b5b919a55aed11c1bf1258"><div class="ttname"><a href="../../da/d02/WorldConfig_8h.html#a88504c1888a70ac799d9af2a143530d9aae01e43352b5b919a55aed11c1bf1258">CONFIG_PLAYER_SETTINGS_ENABLED</a></div><div class="ttdeci">@ CONFIG_PLAYER_SETTINGS_ENABLED</div><div class="ttdef"><b>Definition</b> WorldConfig.h:135</div></div>
 <div class="ttc" id="anamespacePlayerSettingsStore_html_a2e2d73056f0c30ed8b22419fed1c3d6a"><div class="ttname"><a href="../../da/dd0/namespacePlayerSettingsStore.html#a2e2d73056f0c30ed8b22419fed1c3d6a">PlayerSettingsStore::SerializeSettingsData</a></div><div class="ttdeci">std::string SerializeSettingsData(PlayerSettingVector const &amp;settings)</div><div class="ttdef"><b>Definition</b> PlayerSettings.cpp:56</div></div>
 <div class="ttc" id="astructPlayerSetting_html"><div class="ttname"><a href="../../d8/dcc/structPlayerSetting.html">PlayerSetting</a></div><div class="ttdef"><b>Definition</b> PlayerSettings.h:49</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00549">CHAR_REP_CHAR_SETTINGS</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00135">CONFIG_PLAYER_SETTINGS_ENABLED</a>, and <a class="el" href="../../#l00056">PlayerSettingsStore::SerializeSettingsData()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00537">CHAR_REP_CHAR_SETTINGS</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00135">CONFIG_PLAYER_SETTINGS_ENABLED</a>, and <a class="el" href="../../#l00056">PlayerSettingsStore::SerializeSettingsData()</a>.</p>
 
 </div>
 </div>
@@ -378,73 +381,80 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  439</span>{</div>
-<div class="line"><span class="lineno">  440</span>    <a class="code hl_class" href="../../d5/d76/classPlayerTaxi.html">PlayerTaxi</a>&amp; taxi = ProbePlayer-&gt;GetTaxiForTest();</div>
-<div class="line"><span class="lineno">  441</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(2);</div>
-<div class="line"><span class="lineno">  442</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(23);</div>
-<div class="line"><span class="lineno">  443</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(213);</div>
-<div class="line"><span class="lineno">  444</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a2be37f977bdf5dc787e1923b4d1ed12e">SetFlightMasterFactionTemplateId</a>(12);</div>
-<div class="line"><span class="lineno">  445</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">AddTaxiDestination</a>(2);</div>
-<div class="line"><span class="lineno">  446</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">AddTaxiDestination</a>(23);</div>
-<div class="line"><span class="lineno">  447</span> </div>
-<div class="line"><span class="lineno">  448</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3">PLAYER_EXPLORED_ZONES_1</a> + 0, 0x00000001u);</div>
-<div class="line"><span class="lineno">  449</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3">PLAYER_EXPLORED_ZONES_1</a> + 127, 0xFFFFFFFFu);</div>
-<div class="line"><span class="lineno">  450</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ab03ade509459f44b324a728b42af409c">PLAYER_VISIBLE_ITEM_1_ENTRYID</a>, 12345u);</div>
-<div class="line"><span class="lineno">  451</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6e098e40a50ef933257cf0306605c383">PLAYER__FIELD_KNOWN_TITLES</a>, 0x55AAu);</div>
-<div class="line"><span class="lineno">  452</span> </div>
-<div class="line"><span class="lineno">  453</span>    <span class="comment">// Build expected strings using legacy ostringstream logic</span></div>
-<div class="line"><span class="lineno">  454</span>    std::ostringstream expectedTaximask;</div>
-<div class="line"><span class="lineno">  455</span>    expectedTaximask &lt;&lt; taxi;</div>
-<div class="line"><span class="lineno">  456</span> </div>
-<div class="line"><span class="lineno">  457</span>    std::ostringstream expectedExplored;</div>
-<div class="line"><span class="lineno">  458</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_define" href="../../da/dbf/Player_8h.html#adc637ac719fdefb939a974c01dc7c838">PLAYER_EXPLORED_ZONES_SIZE</a>; ++i)</div>
-<div class="line"><span class="lineno">  459</span>        expectedExplored &lt;&lt; ProbePlayer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3">PLAYER_EXPLORED_ZONES_1</a> + i) &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
-<div class="line"><span class="lineno">  460</span> </div>
-<div class="line"><span class="lineno">  461</span>    std::ostringstream expectedEquip;</div>
-<div class="line"><span class="lineno">  462</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa730f8fcebbadad4d0b2dadc86d8431d9">EQUIPMENT_SLOT_END</a> * 2; ++i)</div>
-<div class="line"><span class="lineno">  463</span>        expectedEquip &lt;&lt; ProbePlayer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ab03ade509459f44b324a728b42af409c">PLAYER_VISIBLE_ITEM_1_ENTRYID</a> + i) &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
-<div class="line"><span class="lineno">  464</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a409cf3d00f62b16d53633aed142536dc">INVENTORY_SLOT_BAG_START</a>; i &lt; <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a522331bc28cdac31f9a89bb65afdb32a">INVENTORY_SLOT_BAG_END</a>; ++i)</div>
-<div class="line"><span class="lineno">  465</span>        expectedEquip &lt;&lt; <span class="stringliteral">&quot;0 0 &quot;</span>;</div>
-<div class="line"><span class="lineno">  466</span> </div>
-<div class="line"><span class="lineno">  467</span>    std::ostringstream expectedTitles;</div>
-<div class="line"><span class="lineno">  468</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_define" href="../../da/dbf/Player_8h.html#a27be2b1db357a257e8ddbc7a7de14402">KNOWN_TITLES_SIZE</a> * 2; ++i)</div>
-<div class="line"><span class="lineno">  469</span>        expectedTitles &lt;&lt; ProbePlayer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6e098e40a50ef933257cf0306605c383">PLAYER__FIELD_KNOWN_TITLES</a> + i) &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
+<div class="fragment"><div class="line"><span class="lineno">  442</span>{</div>
+<div class="line"><span class="lineno">  443</span>    <a class="code hl_class" href="../../d5/d76/classPlayerTaxi.html">PlayerTaxi</a>&amp; taxi = ProbePlayer-&gt;GetTaxiForTest();</div>
+<div class="line"><span class="lineno">  444</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(2);</div>
+<div class="line"><span class="lineno">  445</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(23);</div>
+<div class="line"><span class="lineno">  446</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">SetTaximaskNode</a>(213);</div>
+<div class="line"><span class="lineno">  447</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a2be37f977bdf5dc787e1923b4d1ed12e">SetFlightMasterFactionTemplateId</a>(12);</div>
+<div class="line"><span class="lineno">  448</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">AddTaxiDestination</a>(2);</div>
+<div class="line"><span class="lineno">  449</span>    taxi.<a class="code hl_function" href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">AddTaxiDestination</a>(23);</div>
+<div class="line"><span class="lineno">  450</span> </div>
+<div class="line"><span class="lineno">  451</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3">PLAYER_EXPLORED_ZONES_1</a> + 0, 0x00000001u);</div>
+<div class="line"><span class="lineno">  452</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3">PLAYER_EXPLORED_ZONES_1</a> + 127, 0xFFFFFFFFu);</div>
+<div class="line"><span class="lineno">  453</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ab03ade509459f44b324a728b42af409c">PLAYER_VISIBLE_ITEM_1_ENTRYID</a>, 12345u);</div>
+<div class="line"><span class="lineno">  454</span>    ProbePlayer-&gt;SetInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a7c77babca17795b8279db88d4aa055a5">PLAYER_VISIBLE_ITEM_16_ENTRYID</a>, -23456); <span class="comment">// broken weapon, saved as 23456</span></div>
+<div class="line"><span class="lineno">  455</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a45b539b199367429e717b99815bae730">PLAYER_VISIBLE_ITEM_16_ENCHANTMENT</a>, 0x80000001u); <span class="comment">// packed, saved unchanged</span></div>
+<div class="line"><span class="lineno">  456</span>    ProbePlayer-&gt;SetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6e098e40a50ef933257cf0306605c383">PLAYER__FIELD_KNOWN_TITLES</a>, 0x55AAu);</div>
+<div class="line"><span class="lineno">  457</span> </div>
+<div class="line"><span class="lineno">  458</span>    <span class="comment">// Build expected strings using legacy ostringstream logic</span></div>
+<div class="line"><span class="lineno">  459</span>    std::ostringstream expectedTaximask;</div>
+<div class="line"><span class="lineno">  460</span>    expectedTaximask &lt;&lt; taxi;</div>
+<div class="line"><span class="lineno">  461</span> </div>
+<div class="line"><span class="lineno">  462</span>    std::ostringstream expectedExplored;</div>
+<div class="line"><span class="lineno">  463</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_define" href="../../da/dbf/Player_8h.html#adc637ac719fdefb939a974c01dc7c838">PLAYER_EXPLORED_ZONES_SIZE</a>; ++i)</div>
+<div class="line"><span class="lineno">  464</span>        expectedExplored &lt;&lt; ProbePlayer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3">PLAYER_EXPLORED_ZONES_1</a> + i) &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
+<div class="line"><span class="lineno">  465</span> </div>
+<div class="line"><span class="lineno">  466</span>    std::ostringstream expectedEquip;</div>
+<div class="line"><span class="lineno">  467</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa730f8fcebbadad4d0b2dadc86d8431d9">EQUIPMENT_SLOT_END</a>; ++i)</div>
+<div class="line"><span class="lineno">  468</span>        expectedEquip &lt;&lt; std::abs(ProbePlayer-&gt;GetInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ab03ade509459f44b324a728b42af409c">PLAYER_VISIBLE_ITEM_1_ENTRYID</a> + i * 2)) &lt;&lt; <span class="charliteral">&#39; &#39;</span></div>
+<div class="line"><span class="lineno">  469</span>                      &lt;&lt; ProbePlayer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a414504f804ecb20471f607f0e89994fb">PLAYER_VISIBLE_ITEM_1_ENCHANTMENT</a> + i * 2) &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
 <div class="line"><span class="lineno">  470</span> </div>
-<div class="line"><span class="lineno">  471</span>    EXPECT_EQ(taxi.SaveTaxiDestinationsToString(), <span class="stringliteral">&quot;12 2 23 &quot;</span>);</div>
-<div class="line"><span class="lineno">  472</span> </div>
-<div class="line"><span class="lineno">  473</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  474</span>    ProbePlayer-&gt;CallSaveCharacter(<span class="keyword">false</span>, trans);</div>
-<div class="line"><span class="lineno">  475</span> </div>
-<div class="line"><span class="lineno">  476</span>    std::vector&lt;PreparedStatementBase const*&gt; stmts = PreparedStatementsOf(trans);</div>
-<div class="line"><span class="lineno">  477</span>    ASSERT_EQ(stmts.size(), 1u);</div>
-<div class="line"><span class="lineno">  478</span>    EXPECT_EQ(stmts[0]-&gt;GetIndex(), <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad003c251eb046dd0310a6c68cb82972e">CHAR_UPD_CHARACTER</a>));</div>
+<div class="line"><span class="lineno">  471</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a409cf3d00f62b16d53633aed142536dc">INVENTORY_SLOT_BAG_START</a>; i &lt; <a class="code hl_enumvalue" href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a522331bc28cdac31f9a89bb65afdb32a">INVENTORY_SLOT_BAG_END</a>; ++i)</div>
+<div class="line"><span class="lineno">  472</span>        expectedEquip &lt;&lt; <span class="stringliteral">&quot;0 0 &quot;</span>;</div>
+<div class="line"><span class="lineno">  473</span> </div>
+<div class="line"><span class="lineno">  474</span>    std::ostringstream expectedTitles;</div>
+<div class="line"><span class="lineno">  475</span>    <span class="keywordflow">for</span> (<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> i = 0; i &lt; <a class="code hl_define" href="../../da/dbf/Player_8h.html#a27be2b1db357a257e8ddbc7a7de14402">KNOWN_TITLES_SIZE</a> * 2; ++i)</div>
+<div class="line"><span class="lineno">  476</span>        expectedTitles &lt;&lt; ProbePlayer-&gt;GetUInt32Value(<a class="code hl_enumvalue" href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6e098e40a50ef933257cf0306605c383">PLAYER__FIELD_KNOWN_TITLES</a> + i) &lt;&lt; <span class="charliteral">&#39; &#39;</span>;</div>
+<div class="line"><span class="lineno">  477</span> </div>
+<div class="line"><span class="lineno">  478</span>    EXPECT_EQ(taxi.SaveTaxiDestinationsToString(), <span class="stringliteral">&quot;12 2 23 &quot;</span>);</div>
 <div class="line"><span class="lineno">  479</span> </div>
-<div class="line"><span class="lineno">  480</span>    <span class="keyword">auto</span> <span class="keyword">const</span>&amp; params = stmts[0]-&gt;GetParameters();</div>
-<div class="line"><span class="lineno">  481</span>    <span class="comment">// Collect all string parameters emitted by CHAR_UPD_CHARACTER in order:</span></div>
-<div class="line"><span class="lineno">  482</span>    <span class="comment">// name, taximask, taxi_path, exploredZones, equipmentCache, knownTitles</span></div>
-<div class="line"><span class="lineno">  483</span>    std::vector&lt;std::string&gt; stringParams;</div>
-<div class="line"><span class="lineno">  484</span>    <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d1/d2a/structPreparedStatementData.html">PreparedStatementData</a> <span class="keyword">const</span>&amp; param : params)</div>
-<div class="line"><span class="lineno">  485</span>    {</div>
-<div class="line"><span class="lineno">  486</span>        <span class="keywordflow">if</span> (std::holds_alternative&lt;std::string&gt;(param.data))</div>
-<div class="line"><span class="lineno">  487</span>            stringParams.push_back(std::get&lt;std::string&gt;(param.data));</div>
-<div class="line"><span class="lineno">  488</span>    }</div>
-<div class="line"><span class="lineno">  489</span> </div>
-<div class="line"><span class="lineno">  490</span>    ASSERT_EQ(stringParams.size(), 6u);</div>
-<div class="line"><span class="lineno">  491</span>    EXPECT_EQ(stringParams[0], <span class="stringliteral">&quot;SaveOpt&quot;</span>);</div>
-<div class="line"><span class="lineno">  492</span>    EXPECT_EQ(stringParams[1], expectedTaximask.str());</div>
-<div class="line"><span class="lineno">  493</span>    EXPECT_EQ(stringParams[2], <span class="stringliteral">&quot;12 2 23 &quot;</span>);</div>
-<div class="line"><span class="lineno">  494</span>    EXPECT_EQ(stringParams[3], expectedExplored.str());</div>
-<div class="line"><span class="lineno">  495</span>    EXPECT_EQ(stringParams[4], expectedEquip.str());</div>
-<div class="line"><span class="lineno">  496</span>    EXPECT_EQ(stringParams[5], expectedTitles.str());</div>
-<div class="line"><span class="lineno">  497</span>}</div>
-<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7ad003c251eb046dd0310a6c68cb82972e"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad003c251eb046dd0310a6c68cb82972e">CHAR_UPD_CHARACTER</a></div><div class="ttdeci">@ CHAR_UPD_CHARACTER</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:276</div></div>
-<div class="ttc" id="aPlayer_8h_html_a27be2b1db357a257e8ddbc7a7de14402"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a27be2b1db357a257e8ddbc7a7de14402">KNOWN_TITLES_SIZE</a></div><div class="ttdeci">#define KNOWN_TITLES_SIZE</div><div class="ttdef"><b>Definition</b> Player.h:548</div></div>
-<div class="ttc" id="aPlayer_8h_html_a7adbf9c1ce11a5e5f7661abba7c544f6a409cf3d00f62b16d53633aed142536dc"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a409cf3d00f62b16d53633aed142536dc">INVENTORY_SLOT_BAG_START</a></div><div class="ttdeci">@ INVENTORY_SLOT_BAG_START</div><div class="ttdef"><b>Definition</b> Player.h:697</div></div>
-<div class="ttc" id="aPlayer_8h_html_a7adbf9c1ce11a5e5f7661abba7c544f6a522331bc28cdac31f9a89bb65afdb32a"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a522331bc28cdac31f9a89bb65afdb32a">INVENTORY_SLOT_BAG_END</a></div><div class="ttdeci">@ INVENTORY_SLOT_BAG_END</div><div class="ttdef"><b>Definition</b> Player.h:698</div></div>
-<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa730f8fcebbadad4d0b2dadc86d8431d9"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa730f8fcebbadad4d0b2dadc86d8431d9">EQUIPMENT_SLOT_END</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_END</div><div class="ttdef"><b>Definition</b> Player.h:692</div></div>
+<div class="line"><span class="lineno">  480</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  481</span>    ProbePlayer-&gt;CallSaveCharacter(<span class="keyword">false</span>, trans);</div>
+<div class="line"><span class="lineno">  482</span> </div>
+<div class="line"><span class="lineno">  483</span>    std::vector&lt;PreparedStatementBase const*&gt; stmts = PreparedStatementsOf(trans);</div>
+<div class="line"><span class="lineno">  484</span>    ASSERT_EQ(stmts.size(), 1u);</div>
+<div class="line"><span class="lineno">  485</span>    EXPECT_EQ(stmts[0]-&gt;GetIndex(), <span class="keyword">static_cast&lt;</span><a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a><span class="keyword">&gt;</span>(<a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad003c251eb046dd0310a6c68cb82972e">CHAR_UPD_CHARACTER</a>));</div>
+<div class="line"><span class="lineno">  486</span> </div>
+<div class="line"><span class="lineno">  487</span>    <span class="keyword">auto</span> <span class="keyword">const</span>&amp; params = stmts[0]-&gt;GetParameters();</div>
+<div class="line"><span class="lineno">  488</span>    <span class="comment">// Collect all string parameters emitted by CHAR_UPD_CHARACTER in order:</span></div>
+<div class="line"><span class="lineno">  489</span>    <span class="comment">// name, taximask, taxi_path, exploredZones, equipmentCache, knownTitles</span></div>
+<div class="line"><span class="lineno">  490</span>    std::vector&lt;std::string&gt; stringParams;</div>
+<div class="line"><span class="lineno">  491</span>    <span class="keywordflow">for</span> (<a class="code hl_struct" href="../../d1/d2a/structPreparedStatementData.html">PreparedStatementData</a> <span class="keyword">const</span>&amp; param : params)</div>
+<div class="line"><span class="lineno">  492</span>    {</div>
+<div class="line"><span class="lineno">  493</span>        <span class="keywordflow">if</span> (std::holds_alternative&lt;std::string&gt;(param.data))</div>
+<div class="line"><span class="lineno">  494</span>            stringParams.push_back(std::get&lt;std::string&gt;(param.data));</div>
+<div class="line"><span class="lineno">  495</span>    }</div>
+<div class="line"><span class="lineno">  496</span> </div>
+<div class="line"><span class="lineno">  497</span>    ASSERT_EQ(stringParams.size(), 6u);</div>
+<div class="line"><span class="lineno">  498</span>    EXPECT_EQ(stringParams[0], <span class="stringliteral">&quot;SaveOpt&quot;</span>);</div>
+<div class="line"><span class="lineno">  499</span>    EXPECT_EQ(stringParams[1], expectedTaximask.str());</div>
+<div class="line"><span class="lineno">  500</span>    EXPECT_EQ(stringParams[2], <span class="stringliteral">&quot;12 2 23 &quot;</span>);</div>
+<div class="line"><span class="lineno">  501</span>    EXPECT_EQ(stringParams[3], expectedExplored.str());</div>
+<div class="line"><span class="lineno">  502</span>    EXPECT_EQ(stringParams[4], expectedEquip.str());</div>
+<div class="line"><span class="lineno">  503</span>    EXPECT_EQ(stringParams[5], expectedTitles.str());</div>
+<div class="line"><span class="lineno">  504</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7ad003c251eb046dd0310a6c68cb82972e"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad003c251eb046dd0310a6c68cb82972e">CHAR_UPD_CHARACTER</a></div><div class="ttdeci">@ CHAR_UPD_CHARACTER</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:268</div></div>
+<div class="ttc" id="aPlayer_8h_html_a27be2b1db357a257e8ddbc7a7de14402"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a27be2b1db357a257e8ddbc7a7de14402">KNOWN_TITLES_SIZE</a></div><div class="ttdeci">#define KNOWN_TITLES_SIZE</div><div class="ttdef"><b>Definition</b> Player.h:549</div></div>
+<div class="ttc" id="aPlayer_8h_html_a7adbf9c1ce11a5e5f7661abba7c544f6a409cf3d00f62b16d53633aed142536dc"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a409cf3d00f62b16d53633aed142536dc">INVENTORY_SLOT_BAG_START</a></div><div class="ttdeci">@ INVENTORY_SLOT_BAG_START</div><div class="ttdef"><b>Definition</b> Player.h:698</div></div>
+<div class="ttc" id="aPlayer_8h_html_a7adbf9c1ce11a5e5f7661abba7c544f6a522331bc28cdac31f9a89bb65afdb32a"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a7adbf9c1ce11a5e5f7661abba7c544f6a522331bc28cdac31f9a89bb65afdb32a">INVENTORY_SLOT_BAG_END</a></div><div class="ttdeci">@ INVENTORY_SLOT_BAG_END</div><div class="ttdef"><b>Definition</b> Player.h:699</div></div>
+<div class="ttc" id="aPlayer_8h_html_a93b8041f948d575ef2d23746324a37afa730f8fcebbadad4d0b2dadc86d8431d9"><div class="ttname"><a href="../../da/dbf/Player_8h.html#a93b8041f948d575ef2d23746324a37afa730f8fcebbadad4d0b2dadc86d8431d9">EQUIPMENT_SLOT_END</a></div><div class="ttdeci">@ EQUIPMENT_SLOT_END</div><div class="ttdef"><b>Definition</b> Player.h:693</div></div>
 <div class="ttc" id="aPlayer_8h_html_adc637ac719fdefb939a974c01dc7c838"><div class="ttname"><a href="../../da/dbf/Player_8h.html#adc637ac719fdefb939a974c01dc7c838">PLAYER_EXPLORED_ZONES_SIZE</a></div><div class="ttdeci">#define PLAYER_EXPLORED_ZONES_SIZE</div><div class="ttdef"><b>Definition</b> Player.h:94</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a414504f804ecb20471f607f0e89994fb"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a414504f804ecb20471f607f0e89994fb">PLAYER_VISIBLE_ITEM_1_ENCHANTMENT</a></div><div class="ttdeci">@ PLAYER_VISIBLE_ITEM_1_ENCHANTMENT</div><div class="ttdef"><b>Definition</b> UpdateFields.h:287</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a4300b4c04026380554f09e7de22940a3">PLAYER_EXPLORED_ZONES_1</a></div><div class="ttdeci">@ PLAYER_EXPLORED_ZONES_1</div><div class="ttdef"><b>Definition</b> UpdateFields.h:357</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a45b539b199367429e717b99815bae730"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a45b539b199367429e717b99815bae730">PLAYER_VISIBLE_ITEM_16_ENCHANTMENT</a></div><div class="ttdeci">@ PLAYER_VISIBLE_ITEM_16_ENCHANTMENT</div><div class="ttdef"><b>Definition</b> UpdateFields.h:317</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a6e098e40a50ef933257cf0306605c383"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a6e098e40a50ef933257cf0306605c383">PLAYER__FIELD_KNOWN_TITLES</a></div><div class="ttdeci">@ PLAYER__FIELD_KNOWN_TITLES</div><div class="ttdef"><b>Definition</b> UpdateFields.h:335</div></div>
+<div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881a7c77babca17795b8279db88d4aa055a5"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881a7c77babca17795b8279db88d4aa055a5">PLAYER_VISIBLE_ITEM_16_ENTRYID</a></div><div class="ttdeci">@ PLAYER_VISIBLE_ITEM_16_ENTRYID</div><div class="ttdef"><b>Definition</b> UpdateFields.h:316</div></div>
 <div class="ttc" id="aUpdateFields_8h_html_a0e42dc606678c9df7884e1aad621e881ab03ade509459f44b324a728b42af409c"><div class="ttname"><a href="../../df/d21/UpdateFields_8h.html#a0e42dc606678c9df7884e1aad621e881ab03ade509459f44b324a728b42af409c">PLAYER_VISIBLE_ITEM_1_ENTRYID</a></div><div class="ttdeci">@ PLAYER_VISIBLE_ITEM_1_ENTRYID</div><div class="ttdef"><b>Definition</b> UpdateFields.h:286</div></div>
 <div class="ttc" id="aclassPlayerTaxi_html"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html">PlayerTaxi</a></div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:31</div></div>
 <div class="ttc" id="aclassPlayerTaxi_html_a1ecef7f42bb7197ce7c6ca35c7010ec3"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a1ecef7f42bb7197ce7c6ca35c7010ec3">PlayerTaxi::AddTaxiDestination</a></div><div class="ttdeci">void AddTaxiDestination(uint32 dest)</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:74</div></div>
@@ -452,7 +462,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassPlayerTaxi_html_a34a9653fbdc2b4a7c86a990fcc080e64"><div class="ttname"><a href="../../d5/d76/classPlayerTaxi.html#a34a9653fbdc2b4a7c86a990fcc080e64">PlayerTaxi::SetTaximaskNode</a></div><div class="ttdeci">bool SetTaximaskNode(uint32 nodeidx)</div><div class="ttdef"><b>Definition</b> PlayerTaxi.h:50</div></div>
 <div class="ttc" id="astructPreparedStatementData_html"><div class="ttname"><a href="../../d1/d2a/structPreparedStatementData.html">PreparedStatementData</a></div><div class="ttdef"><b>Definition</b> PreparedStatement.h:42</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00074">PlayerTaxi::AddTaxiDestination()</a>, <a class="el" href="../../#l00276">CHAR_UPD_CHARACTER</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00692">EQUIPMENT_SLOT_END</a>, <a class="el" href="../../#l00698">INVENTORY_SLOT_BAG_END</a>, <a class="el" href="../../#l00697">INVENTORY_SLOT_BAG_START</a>, <a class="el" href="../../#l00548">KNOWN_TITLES_SIZE</a>, <a class="el" href="../../#l00335">PLAYER__FIELD_KNOWN_TITLES</a>, <a class="el" href="../../#l00357">PLAYER_EXPLORED_ZONES_1</a>, <a class="el" href="../../#l00094">PLAYER_EXPLORED_ZONES_SIZE</a>, <a class="el" href="../../#l00286">PLAYER_VISIBLE_ITEM_1_ENTRYID</a>, <a class="el" href="../../#l00199">PlayerTaxi::SaveTaxiDestinationsToString()</a>, <a class="el" href="../../#l00090">PlayerTaxi::SetFlightMasterFactionTemplateId()</a>, and <a class="el" href="../../#l00050">PlayerTaxi::SetTaximaskNode()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00074">PlayerTaxi::AddTaxiDestination()</a>, <a class="el" href="../../#l00268">CHAR_UPD_CHARACTER</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00693">EQUIPMENT_SLOT_END</a>, <a class="el" href="../../#l00699">INVENTORY_SLOT_BAG_END</a>, <a class="el" href="../../#l00698">INVENTORY_SLOT_BAG_START</a>, <a class="el" href="../../#l00549">KNOWN_TITLES_SIZE</a>, <a class="el" href="../../#l00335">PLAYER__FIELD_KNOWN_TITLES</a>, <a class="el" href="../../#l00357">PLAYER_EXPLORED_ZONES_1</a>, <a class="el" href="../../#l00094">PLAYER_EXPLORED_ZONES_SIZE</a>, <a class="el" href="../../#l00317">PLAYER_VISIBLE_ITEM_16_ENCHANTMENT</a>, <a class="el" href="../../#l00316">PLAYER_VISIBLE_ITEM_16_ENTRYID</a>, <a class="el" href="../../#l00287">PLAYER_VISIBLE_ITEM_1_ENCHANTMENT</a>, <a class="el" href="../../#l00286">PLAYER_VISIBLE_ITEM_1_ENTRYID</a>, <a class="el" href="../../#l00199">PlayerTaxi::SaveTaxiDestinationsToString()</a>, <a class="el" href="../../#l00090">PlayerTaxi::SetFlightMasterFactionTemplateId()</a>, and <a class="el" href="../../#l00050">PlayerTaxi::SetTaximaskNode()</a>.</p>
 
 </div>
 </div>
@@ -481,35 +491,35 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  167</span>{</div>
-<div class="line"><span class="lineno">  168</span>    <span class="keyword">auto</span> makeMail = [](<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> id, <a class="code hl_enumeration" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20">MailState</a> state)</div>
-<div class="line"><span class="lineno">  169</span>    {</div>
-<div class="line"><span class="lineno">  170</span>        <a class="code hl_struct" href="../../d0/d12/structMail.html">Mail</a>* mail = <span class="keyword">new</span> <a class="code hl_struct" href="../../d0/d12/structMail.html">Mail</a>{};</div>
-<div class="line"><span class="lineno">  171</span>        mail-&gt;<a class="code hl_variable" href="../../d0/d12/structMail.html#a3ee287f59b36f3154cd977a1e92c4d47">messageID</a> = id;</div>
-<div class="line"><span class="lineno">  172</span>        mail-&gt;<a class="code hl_variable" href="../../d0/d12/structMail.html#ae81b243e0ef55683b282e8bfae1d7a42">state</a> = state;</div>
-<div class="line"><span class="lineno">  173</span>        <span class="keywordflow">return</span> mail;</div>
-<div class="line"><span class="lineno">  174</span>    };</div>
-<div class="line"><span class="lineno">  175</span> </div>
-<div class="line"><span class="lineno">  176</span>    ProbePlayer-&gt;AddMailForTest(makeMail(1, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
-<div class="line"><span class="lineno">  177</span>    ProbePlayer-&gt;AddMailForTest(makeMail(2, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20ae16408762dbf072dd193ffe6b3097047">MAIL_STATE_UNCHANGED</a>));</div>
-<div class="line"><span class="lineno">  178</span>    ProbePlayer-&gt;AddMailForTest(makeMail(3, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
-<div class="line"><span class="lineno">  179</span>    ProbePlayer-&gt;AddMailForTest(makeMail(4, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
-<div class="line"><span class="lineno">  180</span>    ProbePlayer-&gt;AddMailForTest(makeMail(5, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20aac816c9be99273eb826bf89eda08f1bb">MAIL_STATE_CHANGED</a>));</div>
-<div class="line"><span class="lineno">  181</span>    ProbePlayer-&gt;AddMailForTest(makeMail(6, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20ae16408762dbf072dd193ffe6b3097047">MAIL_STATE_UNCHANGED</a>));</div>
-<div class="line"><span class="lineno">  182</span>    ProbePlayer-&gt;AddMailForTest(makeMail(7, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
-<div class="line"><span class="lineno">  183</span> </div>
-<div class="line"><span class="lineno">  184</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  185</span>    ProbePlayer-&gt;CallSaveMail(trans);</div>
+<div class="fragment"><div class="line"><span class="lineno">  170</span>{</div>
+<div class="line"><span class="lineno">  171</span>    <span class="keyword">auto</span> makeMail = [](<a class="code hl_typedef" href="../../da/d97/Define_8h.html#a22f78cc9780bf32aff91ae17c3101c8d">uint32</a> id, <a class="code hl_enumeration" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20">MailState</a> state)</div>
+<div class="line"><span class="lineno">  172</span>    {</div>
+<div class="line"><span class="lineno">  173</span>        <a class="code hl_struct" href="../../d0/d12/structMail.html">Mail</a>* mail = <span class="keyword">new</span> <a class="code hl_struct" href="../../d0/d12/structMail.html">Mail</a>{};</div>
+<div class="line"><span class="lineno">  174</span>        mail-&gt;<a class="code hl_variable" href="../../d0/d12/structMail.html#a3ee287f59b36f3154cd977a1e92c4d47">messageID</a> = id;</div>
+<div class="line"><span class="lineno">  175</span>        mail-&gt;<a class="code hl_variable" href="../../d0/d12/structMail.html#ae81b243e0ef55683b282e8bfae1d7a42">state</a> = state;</div>
+<div class="line"><span class="lineno">  176</span>        <span class="keywordflow">return</span> mail;</div>
+<div class="line"><span class="lineno">  177</span>    };</div>
+<div class="line"><span class="lineno">  178</span> </div>
+<div class="line"><span class="lineno">  179</span>    ProbePlayer-&gt;AddMailForTest(makeMail(1, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
+<div class="line"><span class="lineno">  180</span>    ProbePlayer-&gt;AddMailForTest(makeMail(2, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20ae16408762dbf072dd193ffe6b3097047">MAIL_STATE_UNCHANGED</a>));</div>
+<div class="line"><span class="lineno">  181</span>    ProbePlayer-&gt;AddMailForTest(makeMail(3, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
+<div class="line"><span class="lineno">  182</span>    ProbePlayer-&gt;AddMailForTest(makeMail(4, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
+<div class="line"><span class="lineno">  183</span>    ProbePlayer-&gt;AddMailForTest(makeMail(5, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20aac816c9be99273eb826bf89eda08f1bb">MAIL_STATE_CHANGED</a>));</div>
+<div class="line"><span class="lineno">  184</span>    ProbePlayer-&gt;AddMailForTest(makeMail(6, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20ae16408762dbf072dd193ffe6b3097047">MAIL_STATE_UNCHANGED</a>));</div>
+<div class="line"><span class="lineno">  185</span>    ProbePlayer-&gt;AddMailForTest(makeMail(7, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a>));</div>
 <div class="line"><span class="lineno">  186</span> </div>
-<div class="line"><span class="lineno">  187</span>    EXPECT_FALSE(ProbePlayer-&gt;IsMailsUpdatedForTest());</div>
-<div class="line"><span class="lineno">  188</span> </div>
-<div class="line"><span class="lineno">  189</span>    <a class="code hl_typedef" href="../../da/dbf/Player_8h.html#a05aa9870aaa54b93e1cded06d75e9c01">PlayerMails</a> <span class="keyword">const</span>&amp; remaining = ProbePlayer-&gt;GetMailsForTest();</div>
-<div class="line"><span class="lineno">  190</span>    ASSERT_EQ(remaining.size(), 3u);</div>
-<div class="line"><span class="lineno">  191</span>    EXPECT_EQ(remaining[0]-&gt;messageID, 2u);</div>
-<div class="line"><span class="lineno">  192</span>    EXPECT_EQ(remaining[1]-&gt;messageID, 5u);</div>
-<div class="line"><span class="lineno">  193</span>    EXPECT_EQ(remaining[1]-&gt;state, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20ae16408762dbf072dd193ffe6b3097047">MAIL_STATE_UNCHANGED</a>);</div>
-<div class="line"><span class="lineno">  194</span>    EXPECT_EQ(remaining[2]-&gt;messageID, 6u);</div>
-<div class="line"><span class="lineno">  195</span>}</div>
+<div class="line"><span class="lineno">  187</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  188</span>    ProbePlayer-&gt;CallSaveMail(trans);</div>
+<div class="line"><span class="lineno">  189</span> </div>
+<div class="line"><span class="lineno">  190</span>    EXPECT_FALSE(ProbePlayer-&gt;IsMailsUpdatedForTest());</div>
+<div class="line"><span class="lineno">  191</span> </div>
+<div class="line"><span class="lineno">  192</span>    <a class="code hl_typedef" href="../../da/dbf/Player_8h.html#a05aa9870aaa54b93e1cded06d75e9c01">PlayerMails</a> <span class="keyword">const</span>&amp; remaining = ProbePlayer-&gt;GetMailsForTest();</div>
+<div class="line"><span class="lineno">  193</span>    ASSERT_EQ(remaining.size(), 3u);</div>
+<div class="line"><span class="lineno">  194</span>    EXPECT_EQ(remaining[0]-&gt;messageID, 2u);</div>
+<div class="line"><span class="lineno">  195</span>    EXPECT_EQ(remaining[1]-&gt;messageID, 5u);</div>
+<div class="line"><span class="lineno">  196</span>    EXPECT_EQ(remaining[1]-&gt;state, <a class="code hl_enumvalue" href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20ae16408762dbf072dd193ffe6b3097047">MAIL_STATE_UNCHANGED</a>);</div>
+<div class="line"><span class="lineno">  197</span>    EXPECT_EQ(remaining[2]-&gt;messageID, 6u);</div>
+<div class="line"><span class="lineno">  198</span>}</div>
 <div class="ttc" id="aMail_8h_html_a38d587a785c6fa4c4342574233684a20"><div class="ttname"><a href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20">MailState</a></div><div class="ttdeci">MailState</div><div class="ttdef"><b>Definition</b> Mail.h:67</div></div>
 <div class="ttc" id="aMail_8h_html_a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a"><div class="ttname"><a href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20a3645936325ffbfb6858bcbb312b9072a">MAIL_STATE_DELETED</a></div><div class="ttdeci">@ MAIL_STATE_DELETED</div><div class="ttdef"><b>Definition</b> Mail.h:70</div></div>
 <div class="ttc" id="aMail_8h_html_a38d587a785c6fa4c4342574233684a20aac816c9be99273eb826bf89eda08f1bb"><div class="ttname"><a href="../../da/d4f/Mail_8h.html#a38d587a785c6fa4c4342574233684a20aac816c9be99273eb826bf89eda08f1bb">MAIL_STATE_CHANGED</a></div><div class="ttdeci">@ MAIL_STATE_CHANGED</div><div class="ttdef"><b>Definition</b> Mail.h:69</div></div>
@@ -548,114 +558,114 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<div class="fragment"><div class="line"><span class="lineno">  198</span>{</div>
-<div class="line"><span class="lineno">  199</span>    <a class="code hl_class" href="../../de/d60/classSpellHistory.html">SpellHistory</a>* history = ProbePlayer-&gt;GetSpellHistory();</div>
-<div class="line"><span class="lineno">  200</span> </div>
-<div class="line"><span class="lineno">  201</span>    <span class="comment">// Fresh SpellHistory is clean</span></div>
-<div class="line"><span class="lineno">  202</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans0 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  203</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans0);</div>
-<div class="line"><span class="lineno">  204</span>    EXPECT_TRUE(trans0-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  205</span> </div>
-<div class="line"><span class="lineno">  206</span>    <span class="comment">// AddCooldown marks dirty</span></div>
-<div class="line"><span class="lineno">  207</span>    <span class="keyword">auto</span> <span class="keyword">const</span> futureEnd = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>() + 60s;</div>
-<div class="line"><span class="lineno">  208</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(133, 0, futureEnd, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
-<div class="line"><span class="lineno">  209</span> </div>
-<div class="line"><span class="lineno">  210</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans1 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  211</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans1);</div>
-<div class="line"><span class="lineno">  212</span>    EXPECT_EQ(StatementIndicesOf(trans1),</div>
-<div class="line"><span class="lineno">  213</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  214</span> </div>
-<div class="line"><span class="lineno">  215</span>    <span class="comment">// A failed commit must preserve dirty state so the next save retries</span></div>
-<div class="line"><span class="lineno">  216</span>    EXPECT_FALSE(CommitTransactionForTest(trans1, 1062));</div>
-<div class="line"><span class="lineno">  217</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRetry = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  218</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transRetry);</div>
-<div class="line"><span class="lineno">  219</span>    EXPECT_EQ(StatementIndicesOf(transRetry),</div>
-<div class="line"><span class="lineno">  220</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  221</span>    EXPECT_TRUE(CommitTransactionForTest(transRetry));</div>
-<div class="line"><span class="lineno">  222</span> </div>
-<div class="line"><span class="lineno">  223</span>    <span class="comment">// After a successful commit, saving again without mutations skips DELETE + INSERT</span></div>
-<div class="line"><span class="lineno">  224</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans2 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  225</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans2);</div>
-<div class="line"><span class="lineno">  226</span>    EXPECT_TRUE(trans2-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  227</span> </div>
-<div class="line"><span class="lineno">  228</span>    <span class="comment">// A mutation during an in-flight save must stay dirty after the earlier save commits</span></div>
-<div class="line"><span class="lineno">  229</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ad143a536b64c2fd0f9ac2fcf9f4abf4b">ModifyCooldown</a>(133, -5000);</div>
-<div class="line"><span class="lineno">  230</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transInFlight = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  231</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transInFlight);</div>
-<div class="line"><span class="lineno">  232</span>    EXPECT_EQ(StatementIndicesOf(transInFlight),</div>
-<div class="line"><span class="lineno">  233</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  234</span> </div>
-<div class="line"><span class="lineno">  235</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ad143a536b64c2fd0f9ac2fcf9f4abf4b">ModifyCooldown</a>(133, -2000);</div>
-<div class="line"><span class="lineno">  236</span>    EXPECT_TRUE(CommitTransactionForTest(transInFlight));</div>
+<div class="fragment"><div class="line"><span class="lineno">  201</span>{</div>
+<div class="line"><span class="lineno">  202</span>    <a class="code hl_class" href="../../de/d60/classSpellHistory.html">SpellHistory</a>* history = ProbePlayer-&gt;GetSpellHistory();</div>
+<div class="line"><span class="lineno">  203</span> </div>
+<div class="line"><span class="lineno">  204</span>    <span class="comment">// Fresh SpellHistory is clean</span></div>
+<div class="line"><span class="lineno">  205</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans0 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  206</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans0);</div>
+<div class="line"><span class="lineno">  207</span>    EXPECT_TRUE(trans0-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  208</span> </div>
+<div class="line"><span class="lineno">  209</span>    <span class="comment">// AddCooldown marks dirty</span></div>
+<div class="line"><span class="lineno">  210</span>    <span class="keyword">auto</span> <span class="keyword">const</span> futureEnd = <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>() + 60s;</div>
+<div class="line"><span class="lineno">  211</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(133, 0, futureEnd, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
+<div class="line"><span class="lineno">  212</span> </div>
+<div class="line"><span class="lineno">  213</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans1 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  214</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans1);</div>
+<div class="line"><span class="lineno">  215</span>    EXPECT_EQ(StatementIndicesOf(trans1),</div>
+<div class="line"><span class="lineno">  216</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
+<div class="line"><span class="lineno">  217</span> </div>
+<div class="line"><span class="lineno">  218</span>    <span class="comment">// A failed commit must preserve dirty state so the next save retries</span></div>
+<div class="line"><span class="lineno">  219</span>    EXPECT_FALSE(CommitTransactionForTest(trans1, 1062));</div>
+<div class="line"><span class="lineno">  220</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRetry = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  221</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transRetry);</div>
+<div class="line"><span class="lineno">  222</span>    EXPECT_EQ(StatementIndicesOf(transRetry),</div>
+<div class="line"><span class="lineno">  223</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
+<div class="line"><span class="lineno">  224</span>    EXPECT_TRUE(CommitTransactionForTest(transRetry));</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>    <span class="comment">// After a successful commit, saving again without mutations skips DELETE + INSERT</span></div>
+<div class="line"><span class="lineno">  227</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans2 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  228</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans2);</div>
+<div class="line"><span class="lineno">  229</span>    EXPECT_TRUE(trans2-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  230</span> </div>
+<div class="line"><span class="lineno">  231</span>    <span class="comment">// A mutation during an in-flight save must stay dirty after the earlier save commits</span></div>
+<div class="line"><span class="lineno">  232</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ad143a536b64c2fd0f9ac2fcf9f4abf4b">ModifyCooldown</a>(133, -5000);</div>
+<div class="line"><span class="lineno">  233</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transInFlight = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  234</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transInFlight);</div>
+<div class="line"><span class="lineno">  235</span>    EXPECT_EQ(StatementIndicesOf(transInFlight),</div>
+<div class="line"><span class="lineno">  236</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
 <div class="line"><span class="lineno">  237</span> </div>
-<div class="line"><span class="lineno">  238</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans3 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  239</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans3);</div>
-<div class="line"><span class="lineno">  240</span>    EXPECT_EQ(StatementIndicesOf(trans3),</div>
-<div class="line"><span class="lineno">  241</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  242</span>    EXPECT_TRUE(CommitTransactionForTest(trans3));</div>
-<div class="line"><span class="lineno">  243</span> </div>
-<div class="line"><span class="lineno">  244</span>    <span class="comment">// ResetCooldown marks dirty and writes DELETE only</span></div>
-<div class="line"><span class="lineno">  245</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a4f0024451a0ec1abe8183ecb860e65d6">ResetCooldown</a>(133);</div>
-<div class="line"><span class="lineno">  246</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans4 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  247</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans4);</div>
-<div class="line"><span class="lineno">  248</span>    EXPECT_EQ(StatementIndicesOf(trans4), (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  249</span>    EXPECT_TRUE(CommitTransactionForTest(trans4));</div>
-<div class="line"><span class="lineno">  250</span> </div>
-<div class="line"><span class="lineno">  251</span>    <span class="comment">// ResetAllCooldowns on empty storage stays clean</span></div>
-<div class="line"><span class="lineno">  252</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a7ab55e84e85608d8bab4cb2db72bff22">ResetAllCooldowns</a>();</div>
-<div class="line"><span class="lineno">  253</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans5 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  254</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans5);</div>
-<div class="line"><span class="lineno">  255</span>    EXPECT_TRUE(trans5-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  256</span> </div>
-<div class="line"><span class="lineno">  257</span>    <span class="comment">// Expiration via Update() marks dirty</span></div>
-<div class="line"><span class="lineno">  258</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(134, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>() - 1s, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
-<div class="line"><span class="lineno">  259</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans6 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  260</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans6);</div>
-<div class="line"><span class="lineno">  261</span>    EXPECT_FALSE(trans6-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  262</span>    EXPECT_TRUE(CommitTransactionForTest(trans6));</div>
-<div class="line"><span class="lineno">  263</span> </div>
-<div class="line"><span class="lineno">  264</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#acfb1c49acb1df49df7a170dadae167b9">Update</a>();</div>
-<div class="line"><span class="lineno">  265</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans7 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  266</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans7);</div>
-<div class="line"><span class="lineno">  267</span>    EXPECT_EQ(StatementIndicesOf(trans7), (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  268</span>    EXPECT_TRUE(CommitTransactionForTest(trans7));</div>
-<div class="line"><span class="lineno">  269</span> </div>
-<div class="line"><span class="lineno">  270</span>    <span class="comment">// LoadFromDB with empty result must preserve dirty state from cooldowns added earlier during load</span></div>
-<div class="line"><span class="lineno">  271</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(135, 0, futureEnd, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
-<div class="line"><span class="lineno">  272</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a136af37688189f8fd256d20500888115">LoadFromDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a>(<span class="keyword">nullptr</span>));</div>
-<div class="line"><span class="lineno">  273</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans8 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  274</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans8);</div>
-<div class="line"><span class="lineno">  275</span>    EXPECT_EQ(StatementIndicesOf(trans8),</div>
-<div class="line"><span class="lineno">  276</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  277</span>    EXPECT_TRUE(CommitTransactionForTest(trans8));</div>
-<div class="line"><span class="lineno">  278</span> </div>
-<div class="line"><span class="lineno">  279</span>    <span class="comment">// Out-of-order commits (older transaction commits after newer) leave stale rows in DB,</span></div>
-<div class="line"><span class="lineno">  280</span>    <span class="comment">// so savedGen reverts to the older generation and the next save must rewrite current state</span></div>
-<div class="line"><span class="lineno">  281</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(136, 0, futureEnd, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
-<div class="line"><span class="lineno">  282</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transOld = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  283</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transOld);</div>
-<div class="line"><span class="lineno">  284</span> </div>
-<div class="line"><span class="lineno">  285</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ad143a536b64c2fd0f9ac2fcf9f4abf4b">ModifyCooldown</a>(136, -1000);</div>
-<div class="line"><span class="lineno">  286</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transNew = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  287</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transNew);</div>
-<div class="line"><span class="lineno">  288</span> </div>
-<div class="line"><span class="lineno">  289</span>    EXPECT_TRUE(CommitTransactionForTest(transNew));</div>
-<div class="line"><span class="lineno">  290</span>    EXPECT_TRUE(CommitTransactionForTest(transOld));</div>
+<div class="line"><span class="lineno">  238</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ad143a536b64c2fd0f9ac2fcf9f4abf4b">ModifyCooldown</a>(133, -2000);</div>
+<div class="line"><span class="lineno">  239</span>    EXPECT_TRUE(CommitTransactionForTest(transInFlight));</div>
+<div class="line"><span class="lineno">  240</span> </div>
+<div class="line"><span class="lineno">  241</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans3 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  242</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans3);</div>
+<div class="line"><span class="lineno">  243</span>    EXPECT_EQ(StatementIndicesOf(trans3),</div>
+<div class="line"><span class="lineno">  244</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
+<div class="line"><span class="lineno">  245</span>    EXPECT_TRUE(CommitTransactionForTest(trans3));</div>
+<div class="line"><span class="lineno">  246</span> </div>
+<div class="line"><span class="lineno">  247</span>    <span class="comment">// ResetCooldown marks dirty and writes DELETE only</span></div>
+<div class="line"><span class="lineno">  248</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a4f0024451a0ec1abe8183ecb860e65d6">ResetCooldown</a>(133);</div>
+<div class="line"><span class="lineno">  249</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans4 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  250</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans4);</div>
+<div class="line"><span class="lineno">  251</span>    EXPECT_EQ(StatementIndicesOf(trans4), (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a> }));</div>
+<div class="line"><span class="lineno">  252</span>    EXPECT_TRUE(CommitTransactionForTest(trans4));</div>
+<div class="line"><span class="lineno">  253</span> </div>
+<div class="line"><span class="lineno">  254</span>    <span class="comment">// ResetAllCooldowns on empty storage stays clean</span></div>
+<div class="line"><span class="lineno">  255</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a7ab55e84e85608d8bab4cb2db72bff22">ResetAllCooldowns</a>();</div>
+<div class="line"><span class="lineno">  256</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans5 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  257</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans5);</div>
+<div class="line"><span class="lineno">  258</span>    EXPECT_TRUE(trans5-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  259</span> </div>
+<div class="line"><span class="lineno">  260</span>    <span class="comment">// Expiration via Update() marks dirty</span></div>
+<div class="line"><span class="lineno">  261</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(134, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>() - 1s, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
+<div class="line"><span class="lineno">  262</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans6 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  263</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans6);</div>
+<div class="line"><span class="lineno">  264</span>    EXPECT_FALSE(trans6-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  265</span>    EXPECT_TRUE(CommitTransactionForTest(trans6));</div>
+<div class="line"><span class="lineno">  266</span> </div>
+<div class="line"><span class="lineno">  267</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#acfb1c49acb1df49df7a170dadae167b9">Update</a>();</div>
+<div class="line"><span class="lineno">  268</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans7 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  269</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans7);</div>
+<div class="line"><span class="lineno">  270</span>    EXPECT_EQ(StatementIndicesOf(trans7), (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a> }));</div>
+<div class="line"><span class="lineno">  271</span>    EXPECT_TRUE(CommitTransactionForTest(trans7));</div>
+<div class="line"><span class="lineno">  272</span> </div>
+<div class="line"><span class="lineno">  273</span>    <span class="comment">// LoadFromDB with empty result must preserve dirty state from cooldowns added earlier during load</span></div>
+<div class="line"><span class="lineno">  274</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(135, 0, futureEnd, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
+<div class="line"><span class="lineno">  275</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a136af37688189f8fd256d20500888115">LoadFromDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(<a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a>(<span class="keyword">nullptr</span>));</div>
+<div class="line"><span class="lineno">  276</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> trans8 = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  277</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(trans8);</div>
+<div class="line"><span class="lineno">  278</span>    EXPECT_EQ(StatementIndicesOf(trans8),</div>
+<div class="line"><span class="lineno">  279</span>        (std::vector&lt;uint32&gt;{ <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
+<div class="line"><span class="lineno">  280</span>    EXPECT_TRUE(CommitTransactionForTest(trans8));</div>
+<div class="line"><span class="lineno">  281</span> </div>
+<div class="line"><span class="lineno">  282</span>    <span class="comment">// Out-of-order commits (older transaction commits after newer) leave stale rows in DB,</span></div>
+<div class="line"><span class="lineno">  283</span>    <span class="comment">// so savedGen reverts to the older generation and the next save must rewrite current state</span></div>
+<div class="line"><span class="lineno">  284</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">AddCooldown</a>(136, 0, futureEnd, 0, <a class="code hl_function" href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a>());</div>
+<div class="line"><span class="lineno">  285</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transOld = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  286</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transOld);</div>
+<div class="line"><span class="lineno">  287</span> </div>
+<div class="line"><span class="lineno">  288</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#ad143a536b64c2fd0f9ac2fcf9f4abf4b">ModifyCooldown</a>(136, -1000);</div>
+<div class="line"><span class="lineno">  289</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transNew = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  290</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transNew);</div>
 <div class="line"><span class="lineno">  291</span> </div>
-<div class="line"><span class="lineno">  292</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRewrite = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  293</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transRewrite);</div>
-<div class="line"><span class="lineno">  294</span>    EXPECT_EQ(StatementIndicesOf(transRewrite), (std::vector&lt;uint32&gt;{</div>
-<div class="line"><span class="lineno">  295</span>        <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
-<div class="line"><span class="lineno">  296</span>    EXPECT_TRUE(CommitTransactionForTest(transRewrite));</div>
-<div class="line"><span class="lineno">  297</span> </div>
-<div class="line"><span class="lineno">  298</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transClean = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
-<div class="line"><span class="lineno">  299</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transClean);</div>
-<div class="line"><span class="lineno">  300</span>    EXPECT_TRUE(transClean-&gt;GetQueriesForTest().empty());</div>
-<div class="line"><span class="lineno">  301</span>}</div>
-<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a></div><div class="ttdeci">@ CHAR_INS_CHAR_SPELL_COOLDOWN</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:414</div></div>
-<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a></div><div class="ttdeci">@ CHAR_DEL_CHAR_SPELL_COOLDOWN</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:413</div></div>
-<div class="ttc" id="aDatabaseEnvFwd_8h_html_ac6110b8d867b5f84f677555d07037acb"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; PreparedResultSet &gt; PreparedQueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:45</div></div>
-<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1065</div></div>
+<div class="line"><span class="lineno">  292</span>    EXPECT_TRUE(CommitTransactionForTest(transNew));</div>
+<div class="line"><span class="lineno">  293</span>    EXPECT_TRUE(CommitTransactionForTest(transOld));</div>
+<div class="line"><span class="lineno">  294</span> </div>
+<div class="line"><span class="lineno">  295</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transRewrite = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  296</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transRewrite);</div>
+<div class="line"><span class="lineno">  297</span>    EXPECT_EQ(StatementIndicesOf(transRewrite), (std::vector&lt;uint32&gt;{</div>
+<div class="line"><span class="lineno">  298</span>        <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a>, <a class="code hl_enumvalue" href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a> }));</div>
+<div class="line"><span class="lineno">  299</span>    EXPECT_TRUE(CommitTransactionForTest(transRewrite));</div>
+<div class="line"><span class="lineno">  300</span> </div>
+<div class="line"><span class="lineno">  301</span>    <a class="code hl_typedef" href="../../d0/d5e/DatabaseEnvFwd_8h.html#a96bac9a371212c6bab7a9448214666c0">CharacterDatabaseTransaction</a> transClean = <a class="code hl_variable" href="../../d5/d5b/DatabaseEnv_8cpp.html#a7e7534bc66d79434bd280b77cb124eec">CharacterDatabase</a>.BeginTransaction();</div>
+<div class="line"><span class="lineno">  302</span>    history-&gt;<a class="code hl_function" href="../../de/d60/classSpellHistory.html#a5364151f4ec7505bf8c2511dfc0aaa7a">SaveToDB</a>&lt;<a class="code hl_class" href="../../d2/d4b/classPlayer.html">Player</a>&gt;(transClean);</div>
+<div class="line"><span class="lineno">  303</span>    EXPECT_TRUE(transClean-&gt;GetQueriesForTest().empty());</div>
+<div class="line"><span class="lineno">  304</span>}</div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7a835b5de54ce44bfccf4f27f334fff4be">CHAR_INS_CHAR_SPELL_COOLDOWN</a></div><div class="ttdeci">@ CHAR_INS_CHAR_SPELL_COOLDOWN</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:403</div></div>
+<div class="ttc" id="aCharacterDatabase_8h_html_a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc"><div class="ttname"><a href="../../de/da5/CharacterDatabase_8h.html#a76116b4fa282d8e35bf8f8e940b5cba7ad761d498799c702b37d1a71fdd6f3cdc">CHAR_DEL_CHAR_SPELL_COOLDOWN</a></div><div class="ttdeci">@ CHAR_DEL_CHAR_SPELL_COOLDOWN</div><div class="ttdef"><b>Definition</b> CharacterDatabase.h:402</div></div>
+<div class="ttc" id="aDatabaseEnvFwd_8h_html_ac6110b8d867b5f84f677555d07037acb"><div class="ttname"><a href="../../d0/d5e/DatabaseEnvFwd_8h.html#ac6110b8d867b5f84f677555d07037acb">PreparedQueryResult</a></div><div class="ttdeci">std::shared_ptr&lt; PreparedResultSet &gt; PreparedQueryResult</div><div class="ttdef"><b>Definition</b> DatabaseEnvFwd.h:46</div></div>
+<div class="ttc" id="aclassPlayer_html"><div class="ttname"><a href="../../d2/d4b/classPlayer.html">Player</a></div><div class="ttdef"><b>Definition</b> Player.h:1066</div></div>
 <div class="ttc" id="aclassSpellHistory_html"><div class="ttname"><a href="../../de/d60/classSpellHistory.html">SpellHistory</a></div><div class="ttdef"><b>Definition</b> SpellHistory.h:40</div></div>
 <div class="ttc" id="aclassSpellHistory_html_a136af37688189f8fd256d20500888115"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a136af37688189f8fd256d20500888115">SpellHistory::LoadFromDB</a></div><div class="ttdeci">void LoadFromDB(PreparedQueryResult cooldownsResult)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:135</div></div>
 <div class="ttc" id="aclassSpellHistory_html_a34d447db295f9b081adb202c3522430b"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#a34d447db295f9b081adb202c3522430b">SpellHistory::AddCooldown</a></div><div class="ttdeci">void AddCooldown(uint32 spellId, uint32 itemId, std::chrono::duration&lt; Type, Period &gt; cooldownDuration, bool perItemCooldown=false)</div><div class="ttdef"><b>Definition</b> SpellHistory.h:99</div></div>
@@ -666,7 +676,7 @@ Functions</h2></td></tr>
 <div class="ttc" id="aclassSpellHistory_html_ad143a536b64c2fd0f9ac2fcf9f4abf4b"><div class="ttname"><a href="../../de/d60/classSpellHistory.html#ad143a536b64c2fd0f9ac2fcf9f4abf4b">SpellHistory::ModifyCooldown</a></div><div class="ttdeci">void ModifyCooldown(uint32 spellId, int32 cooldownModMs)</div><div class="ttdef"><b>Definition</b> SpellHistory.cpp:601</div></div>
 <div class="ttc" id="anamespaceGameTime_html_a443eccf314fe436192278d425d6d8220"><div class="ttname"><a href="../../df/d3e/namespaceGameTime.html#a443eccf314fe436192278d425d6d8220">GameTime::GetSystemTime</a></div><div class="ttdeci">SystemTimePoint GetSystemTime()</div><div class="ttdoc">Current chrono system_clock time point.</div><div class="ttdef"><b>Definition</b> GameTime.cpp:49</div></div>
 </div><!-- fragment -->
-<p class="reference">References <a class="el" href="../../#l00099">SpellHistory::AddCooldown()</a>, <a class="el" href="../../#l00413">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="el" href="../../#l00414">CHAR_INS_CHAR_SPELL_COOLDOWN</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00135">SpellHistory::LoadFromDB()</a>, <a class="el" href="../../#l00601">SpellHistory::ModifyCooldown()</a>, <a class="el" href="../../#l00677">SpellHistory::ResetAllCooldowns()</a>, <a class="el" href="../../#l00653">SpellHistory::ResetCooldown()</a>, <a class="el" href="../../#l00183">SpellHistory::SaveToDB()</a>, and <a class="el" href="../../#l00227">SpellHistory::Update()</a>.</p>
+<p class="reference">References <a class="el" href="../../#l00099">SpellHistory::AddCooldown()</a>, <a class="el" href="../../#l00402">CHAR_DEL_CHAR_SPELL_COOLDOWN</a>, <a class="el" href="../../#l00403">CHAR_INS_CHAR_SPELL_COOLDOWN</a>, <a class="el" href="../../#l00021">CharacterDatabase</a>, <a class="el" href="../../#l00049">GameTime::GetSystemTime()</a>, <a class="el" href="../../#l00135">SpellHistory::LoadFromDB()</a>, <a class="el" href="../../#l00601">SpellHistory::ModifyCooldown()</a>, <a class="el" href="../../#l00677">SpellHistory::ResetAllCooldowns()</a>, <a class="el" href="../../#l00653">SpellHistory::ResetCooldown()</a>, <a class="el" href="../../#l00183">SpellHistory::SaveToDB()</a>, and <a class="el" href="../../#l00227">SpellHistory::Update()</a>.</p>
 
 </div>
 </div>
@@ -676,7 +686,7 @@ Functions</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="../../dir_f7e0c1f1a42fff32e0ff6393fb6a6d60.html">azerothcore-wotlk</a></li><li class="navelem"><a class="el" href="../../dir_ee82ee7794f367a672177b3bd595def7.html">src</a></li><li class="navelem"><a class="el" href="../../dir_1e2b35566ac0cf24ea791bcb2545ed2e.html">test</a></li><li class="navelem"><a class="el" href="../../dir_337bdd013191c9d548b6f28390c35d04.html">server</a></li><li class="navelem"><a class="el" href="../../dir_432bda28dad7986d3a1dc3010dcbb57c.html">game</a></li><li class="navelem"><a class="el" href="../../dir_aeb07b430c02e2e2c16696076a308f05.html">Entities</a></li><li class="navelem"><a class="el" href="../../d7/d84/PlayerSaveOptimizationTest_8cpp.html">PlayerSaveOptimizationTest.cpp</a></li>
-    <li class="footer">Generated on Fri Jan 1 2027 14:25:49 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+    <li class="footer">Generated on Sat Jan 2 2027 14:08:05 for AzerothCore by <a href="https://www.doxygen.org/index.html"><img class="footer" src="../../doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>
 </body>
